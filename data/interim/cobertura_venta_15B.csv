@@ -1,0 +1,23 @@
+id_serie,nivel,nombre,primera_fecha,ultima_fecha,meses_con_dato,cobertura_ventana
+CIUDAD,ciudad,Ciudad de Madrid,2007-01-01,2024-12-01,216,1.0
+D01,distrito,Centro,2008-01-01,2024-12-01,204,1.0
+D02,distrito,Arganzuela,2008-01-01,2024-12-01,204,1.0
+D03,distrito,Retiro,2008-03-01,2024-12-01,202,1.0
+D04,distrito,Salamanca,2008-01-01,2024-12-01,204,1.0
+D05,distrito,Chamartín,2008-01-01,2024-12-01,204,1.0
+D06,distrito,Tetuán,2008-01-01,2024-12-01,204,1.0
+D07,distrito,Chamberí,2008-01-01,2024-12-01,204,1.0
+D08,distrito,Fuencarral-El Pardo,2008-01-01,2024-12-01,204,1.0
+D09,distrito,Moncloa-Aravaca,2008-01-01,2024-12-01,204,1.0
+D10,distrito,Latina,2008-01-01,2024-12-01,204,1.0
+D11,distrito,Carabanchel,2008-01-01,2024-12-01,204,1.0
+D12,distrito,Usera,2008-01-01,2024-12-01,204,1.0
+D13,distrito,Puente de Vallecas,2008-01-01,2024-12-01,204,1.0
+D14,distrito,Moratalaz,2009-09-01,2024-12-01,184,1.0
+D15,distrito,Ciudad Lineal,2008-01-01,2024-12-01,204,1.0
+D16,distrito,Hortaleza,2008-01-01,2024-12-01,204,1.0
+D17,distrito,Villaverde,2008-01-01,2024-12-01,204,1.0
+D18,distrito,Villa de Vallecas,2008-05-01,2024-12-01,200,1.0
+D19,distrito,Vicálvaro,2010-02-01,2024-12-01,179,1.0
+D20,distrito,San Blas-Canillejas,2008-01-01,2024-12-01,204,1.0
+D21,distrito,Barajas,2008-05-01,2024-12-01,200,1.0

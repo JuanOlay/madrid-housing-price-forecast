@@ -1,0 +1,23 @@
+id_serie,nombre_distrito,primera_fecha,ultima_fecha,meses_con_dato,huecos_tras_inicio
+CIUDAD,Ciudad de Madrid,2007-01-01,2024-12-01,216,0
+D17,Villaverde,2008-01-01,2024-12-01,204,0
+D16,Hortaleza,2008-01-01,2024-12-01,204,0
+D15,Ciudad Lineal,2008-01-01,2024-12-01,204,0
+D13,Puente de Vallecas,2008-01-01,2024-12-01,204,0
+D12,Usera,2008-01-01,2024-12-01,204,0
+D11,Carabanchel,2008-01-01,2024-12-01,204,0
+D20,San Blas-Canillejas,2008-01-01,2024-12-01,204,0
+D09,Moncloa-Aravaca,2008-01-01,2024-12-01,204,0
+D10,Latina,2008-01-01,2024-12-01,204,0
+D07,Chamberí,2008-01-01,2024-12-01,204,0
+D06,Tetuán,2008-01-01,2024-12-01,204,0
+D05,Chamartín,2008-01-01,2024-12-01,204,0
+D04,Salamanca,2008-01-01,2024-12-01,204,0
+D02,Arganzuela,2008-01-01,2024-12-01,204,0
+D01,Centro,2008-01-01,2024-12-01,204,0
+D08,Fuencarral-El Pardo,2008-01-01,2024-12-01,204,0
+D03,Retiro,2008-03-01,2024-12-01,202,0
+D18,Villa de Vallecas,2008-05-01,2024-12-01,200,0
+D21,Barajas,2008-05-01,2024-12-01,200,0
+D14,Moratalaz,2009-09-01,2024-12-01,184,0
+D19,Vicálvaro,2010-02-01,2024-12-01,179,0

@@ -1,0 +1,154 @@
+id_serie,nivel,nombre_barrio,cobertura
+B027,barrio,Atocha,0.0
+B081,barrio,El Pardo,0.0
+B106,barrio,Cuatro Vientos,0.0
+B142,barrio,Horcajo,0.0
+B158,barrio,Atalaya,0.0
+B212,barrio,Aeropuerto,0.0
+B141,barrio,Pavones,0.023809523809523808
+B082,barrio,Fuentelarreina,0.23809523809523808
+B215,barrio,Corralejos,0.30952380952380953
+B214,barrio,Timón,0.35714285714285715
+B091,barrio,Casa de Campo,0.5714285714285714
+B213,barrio,Casco Histórico de Barajas,0.6190476190476191
+B193,barrio,Valderribas,0.6904761904761905
+B165,barrio,Apóstol Santiago,0.7380952380952381
+B105,barrio,Campamento,0.7380952380952381
+B101,barrio,Los Cármenes,0.8095238095238095
+B202,barrio,Hellín,0.8333333333333334
+B144,barrio,Media Legua,0.8333333333333334
+B096,barrio,El Plantío,0.8333333333333334
+B126,barrio,Zofío,0.8571428571428571
+B146,barrio,Vinateros,0.8571428571428571
+B194,barrio,El Cañaveral,0.8809523809523809
+B205,barrio,Rosas,0.9047619047619048
+B085,barrio,La Paz,0.9047619047619048
+B211,barrio,Alameda de Osuna,0.9285714285714286
+B122,barrio,Orcasur,0.9523809523809523
+B087,barrio,Mirasierra,0.9523809523809523
+B182,barrio,Santa Eugenia,0.9761904761904762
+B161,barrio,Palomas,0.9761904761904762
+B191,barrio,Casco Histórico de Vicálvaro,0.9761904761904762
+B208,barrio,El Salvador,0.9761904761904762
+B015,barrio,Universidad,1.0
+B061,barrio,Bellas Vistas,1.0
+B056,barrio,Castilla,1.0
+B055,barrio,Nueva España,1.0
+B054,barrio,Hispanoamérica,1.0
+B053,barrio,Ciudad Jardín,1.0
+B052,barrio,Prosperidad,1.0
+B051,barrio,El Viso,1.0
+B046,barrio,Castellana,1.0
+B045,barrio,Lista,1.0
+B072,barrio,Arapiles,1.0
+B073,barrio,Trafalgar,1.0
+B062,barrio,Cuatro Caminos,1.0
+B066,barrio,Berruguete,1.0
+B063,barrio,Castillejos,1.0
+B021,barrio,Imperial,1.0
+B012,barrio,Embajadores,1.0
+B034,barrio,Ibiza,1.0
+B035,barrio,Los Jerónimos,1.0
+B036,barrio,Niño Jesús,1.0
+B041,barrio,Recoletos,1.0
+B042,barrio,Goya,1.0
+B043,barrio,Fuente del Berro,1.0
+B044,barrio,Guindalera,1.0
+B014,barrio,Justicia,1.0
+B022,barrio,Acacias,1.0
+B023,barrio,Chopera,1.0
+B025,barrio,Delicias,1.0
+B024,barrio,Legazpi,1.0
+B026,barrio,Palos de la Frontera,1.0
+B016,barrio,Sol,1.0
+B013,barrio,Cortes,1.0
+B011,barrio,Palacio,1.0
+B103,barrio,Lucero,1.0
+B104,barrio,Aluche,1.0
+B097,barrio,Aravaca,1.0
+B102,barrio,Puerta del Ángel,1.0
+B092,barrio,Argüelles,1.0
+B093,barrio,Ciudad Universitaria,1.0
+B094,barrio,Valdezarza,1.0
+B095,barrio,Valdemarín,1.0
+B088,barrio,El Goloso,1.0
+B086,barrio,Valverde,1.0
+B071,barrio,Gaztambide,1.0
+B074,barrio,Almagro,1.0
+B076,barrio,Vallehermoso,1.0
+B075,barrio,Ríos Rosas,1.0
+B083,barrio,Peñagrande,1.0
+B084,barrio,Pilar,1.0
+B065,barrio,Valdeacederas,1.0
+B064,barrio,Almenara,1.0
+B125,barrio,Moscardó,1.0
+B124,barrio,Almendrales,1.0
+B131,barrio,Entrevías,1.0
+B127,barrio,Pradolongo,1.0
+B107,barrio,Águilas,1.0
+B111,barrio,Comillas,1.0
+B117,barrio,Abrantes,1.0
+B116,barrio,Buenavista,1.0
+B123,barrio,San Fermín,1.0
+B121,barrio,Orcasitas,1.0
+B114,barrio,Vista Alegre,1.0
+B115,barrio,Puerta Bonita,1.0
+B112,barrio,Opañel,1.0
+B113,barrio,San Isidro,1.0
+B155,barrio,San Pascual,1.0
+B154,barrio,La Concepción,1.0
+B153,barrio,Quintana,1.0
+B152,barrio,Pueblo Nuevo,1.0
+B151,barrio,Ventas,1.0
+B145,barrio,Fontarrón,1.0
+B136,barrio,Numancia,1.0
+B143,barrio,Marroquina,1.0
+B133,barrio,Palomeras Bajas,1.0
+B132,barrio,San Diego,1.0
+B134,barrio,Palomeras Sureste,1.0
+B135,barrio,Portazgo,1.0
+B159,barrio,Costillares,1.0
+B162,barrio,Piovera,1.0
+B163,barrio,Canillas,1.0
+B157,barrio,Colina,1.0
+B181,barrio,Casco Histórico de Vallecas,1.0
+B175,barrio,Ángeles,1.0
+B174,barrio,Los Rosales,1.0
+B173,barrio,Butarque,1.0
+B172,barrio,San Cristóbal,1.0
+B171,barrio,"Villaverde Alto, Casco Histórico de Villaverde",1.0
+B166,barrio,Valdefuentes,1.0
+B164,barrio,Pinar del Rey,1.0
+B156,barrio,San Juan Bautista,1.0
+B201,barrio,Simancas,1.0
+B183,barrio,Ensanche de Vallecas,1.0
+B192,barrio,Valdebernardo,1.0
+B206,barrio,Rejas,1.0
+B031,barrio,Pacífico,1.0
+B032,barrio,Adelfas,1.0
+B033,barrio,Estrella,1.0
+B207,barrio,Canillejas,1.0
+B203,barrio,Amposta,1.0
+B204,barrio,Arcos,1.0
+CIUDAD,ciudad,Ciudad de Madrid,1.0
+D01,distrito,Centro,1.0
+D02,distrito,Arganzuela,1.0
+D03,distrito,Retiro,1.0
+D04,distrito,Salamanca,1.0
+D05,distrito,Chamartín,1.0
+D06,distrito,Tetuán,1.0
+D07,distrito,Chamberí,1.0
+D08,distrito,Fuencarral-El Pardo,1.0
+D09,distrito,Moncloa-Aravaca,1.0
+D10,distrito,Latina,1.0
+D11,distrito,Carabanchel,1.0
+D12,distrito,Usera,1.0
+D13,distrito,Puente de Vallecas,1.0
+D14,distrito,Moratalaz,1.0
+D15,distrito,Ciudad Lineal,1.0
+D16,distrito,Hortaleza,1.0
+D17,distrito,Villaverde,1.0
+D18,distrito,Villa de Vallecas,1.0
+D19,distrito,Vicálvaro,1.0
+D20,distrito,San Blas-Canillejas,1.0
+D21,distrito,Barajas,1.0

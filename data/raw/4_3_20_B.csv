@@ -1,0 +1,967 @@
+﻿Distrito;Barrio;Año;Total
+Ciudad de Madrid;Ciudad de Madrid;2017;3.285
+Ciudad de Madrid;Ciudad de Madrid;2018;3.844
+Ciudad de Madrid;Ciudad de Madrid;2019;3.732
+Ciudad de Madrid;Ciudad de Madrid;2020;3.682
+Ciudad de Madrid;Ciudad de Madrid;2021;3.700
+Ciudad de Madrid;Ciudad de Madrid;2022;3.939
+01. Centro;01. Centro;2017;4.599
+01. Centro;01. Centro;2018;4.975
+01. Centro;01. Centro;2019;5.096
+01. Centro;01. Centro;2020;4.865
+01. Centro;01. Centro;2021;4.842
+01. Centro;01. Centro;2022;5.205
+01. Centro;011. Palacio;2017;4.474
+01. Centro;011. Palacio;2018;4.873
+01. Centro;011. Palacio;2019;4.852
+01. Centro;011. Palacio;2020;4.703
+01. Centro;011. Palacio;2021;4.714
+01. Centro;011. Palacio;2022;5.029
+01. Centro;012. Embajadores;2017;4.017
+01. Centro;012. Embajadores;2018;4.239
+01. Centro;012. Embajadores;2019;4.479
+01. Centro;012. Embajadores;2020;4.180
+01. Centro;012. Embajadores;2021;4.231
+01. Centro;012. Embajadores;2022;4.333
+01. Centro;013. Cortes;2017;4.842
+01. Centro;013. Cortes;2018;5.106
+01. Centro;013. Cortes;2019;5.272
+01. Centro;013. Cortes;2020;5.206
+01. Centro;013. Cortes;2021;5.041
+01. Centro;013. Cortes;2022;6.033
+01. Centro;014. Justicia;2017;5.252
+01. Centro;014. Justicia;2018;5.989
+01. Centro;014. Justicia;2019;5.893
+01. Centro;014. Justicia;2020;5.641
+01. Centro;014. Justicia;2021;5.773
+01. Centro;014. Justicia;2022;5.873
+01. Centro;015. Universidad;2017;4.639
+01. Centro;015. Universidad;2018;5.068
+01. Centro;015. Universidad;2019;5.282
+01. Centro;015. Universidad;2020;5.019
+01. Centro;015. Universidad;2021;5.144
+01. Centro;015. Universidad;2022;5.473
+01. Centro;016. Sol;2017;5.027
+01. Centro;016. Sol;2018;5.263
+01. Centro;016. Sol;2019;5.110
+01. Centro;016. Sol;2020;5.071
+01. Centro;016. Sol;2021;4.769
+01. Centro;016. Sol;2022;6.045
+02. Arganzuela;02. Arganzuela;2017;3.529
+02. Arganzuela;02. Arganzuela;2018;3.919
+02. Arganzuela;02. Arganzuela;2019;3.983
+02. Arganzuela;02. Arganzuela;2020;3.888
+02. Arganzuela;02. Arganzuela;2021;4.059
+02. Arganzuela;02. Arganzuela;2022;4.331
+02. Arganzuela;021. Imperial;2017;3.382
+02. Arganzuela;021. Imperial;2018;3.896
+02. Arganzuela;021. Imperial;2019;3.922
+02. Arganzuela;021. Imperial;2020;3.895
+02. Arganzuela;021. Imperial;2021;4.359
+02. Arganzuela;021. Imperial;2022;4.346
+02. Arganzuela;022. Acacias;2017;3.724
+02. Arganzuela;022. Acacias;2018;4.046
+02. Arganzuela;022. Acacias;2019;4.188
+02. Arganzuela;022. Acacias;2020;4.015
+02. Arganzuela;022. Acacias;2021;4.081
+02. Arganzuela;022. Acacias;2022;4.533
+02. Arganzuela;023. Chopera;2017;3.340
+02. Arganzuela;023. Chopera;2018;3.727
+02. Arganzuela;023. Chopera;2019;3.625
+02. Arganzuela;023. Chopera;2020;3.598
+02. Arganzuela;023. Chopera;2021;3.738
+02. Arganzuela;023. Chopera;2022;3.950
+02. Arganzuela;024. Legazpi;2017;-
+02. Arganzuela;024. Legazpi;2018;4.263
+02. Arganzuela;024. Legazpi;2019;4.394
+02. Arganzuela;024. Legazpi;2020;4.242
+02. Arganzuela;024. Legazpi;2021;4.539
+02. Arganzuela;024. Legazpi;2022;4.895
+02. Arganzuela;025. Delicias;2017;3.566
+02. Arganzuela;025. Delicias;2018;3.777
+02. Arganzuela;025. Delicias;2019;3.904
+02. Arganzuela;025. Delicias;2020;3.864
+02. Arganzuela;025. Delicias;2021;3.949
+02. Arganzuela;025. Delicias;2022;4.229
+02. Arganzuela;026. Palos de la Frontera;2017;3.565
+02. Arganzuela;026. Palos de la Frontera;2018;3.948
+02. Arganzuela;026. Palos de la Frontera;2019;3.943
+02. Arganzuela;026. Palos de la Frontera;2020;3.784
+02. Arganzuela;026. Palos de la Frontera;2021;3.931
+02. Arganzuela;026. Palos de la Frontera;2022;4.316
+02. Arganzuela;027. Atocha;2017;-
+02. Arganzuela;027. Atocha;2018;-
+02. Arganzuela;027. Atocha;2019;-
+02. Arganzuela;027. Atocha;2020;-
+02. Arganzuela;027. Atocha;2021;-
+02. Arganzuela;027. Atocha;2022;..
+03. Retiro;03. Retiro;2017;4.353
+03. Retiro;03. Retiro;2018;4.791
+03. Retiro;03. Retiro;2019;4.572
+03. Retiro;03. Retiro;2020;4.502
+03. Retiro;03. Retiro;2021;4.733
+03. Retiro;03. Retiro;2022;5.017
+03. Retiro;031. Pacífico;2017;3.555
+03. Retiro;031. Pacífico;2018;4.059
+03. Retiro;031. Pacífico;2019;4.149
+03. Retiro;031. Pacífico;2020;4.039
+03. Retiro;031. Pacífico;2021;4.194
+03. Retiro;031. Pacífico;2022;4.429
+03. Retiro;032. Adelfas;2017;3.621
+03. Retiro;032. Adelfas;2018;4.074
+03. Retiro;032. Adelfas;2019;4.213
+03. Retiro;032. Adelfas;2020;4.041
+03. Retiro;032. Adelfas;2021;4.079
+03. Retiro;032. Adelfas;2022;4.355
+03. Retiro;033. Estrella;2017;3.662
+03. Retiro;033. Estrella;2018;4.024
+03. Retiro;033. Estrella;2019;4.155
+03. Retiro;033. Estrella;2020;3.989
+03. Retiro;033. Estrella;2021;4.250
+03. Retiro;033. Estrella;2022;4.423
+03. Retiro;034. Ibiza;2017;4.884
+03. Retiro;034. Ibiza;2018;5.226
+03. Retiro;034. Ibiza;2019;5.433
+03. Retiro;034. Ibiza;2020;5.227
+03. Retiro;034. Ibiza;2021;5.358
+03. Retiro;034. Ibiza;2022;6.055
+03. Retiro;035. Los Jerónimos;2017;6.106
+03. Retiro;035. Los Jerónimos;2018;6.315
+03. Retiro;035. Los Jerónimos;2019;6.741
+03. Retiro;035. Los Jerónimos;2020;7.012
+03. Retiro;035. Los Jerónimos;2021;7.016
+03. Retiro;035. Los Jerónimos;2022;7.576
+03. Retiro;036. Niño Jesús;2017;3.983
+03. Retiro;036. Niño Jesús;2018;4.463
+03. Retiro;036. Niño Jesús;2019;4.792
+03. Retiro;036. Niño Jesús;2020;4.673
+03. Retiro;036. Niño Jesús;2021;4.965
+03. Retiro;036. Niño Jesús;2022;5.055
+04. Salamanca;04. Salamanca;2017;5.479
+04. Salamanca;04. Salamanca;2018;6.043
+04. Salamanca;04. Salamanca;2019;5.872
+04. Salamanca;04. Salamanca;2020;5.740
+04. Salamanca;04. Salamanca;2021;6.088
+04. Salamanca;04. Salamanca;2022;6.633
+04. Salamanca;041. Recoletos;2017;7.054
+04. Salamanca;041. Recoletos;2018;7.931
+04. Salamanca;041. Recoletos;2019;8.441
+04. Salamanca;041. Recoletos;2020;8.429
+04. Salamanca;041. Recoletos;2021;8.335
+04. Salamanca;041. Recoletos;2022;9.000
+04. Salamanca;042. Goya;2017;5.385
+04. Salamanca;042. Goya;2018;5.652
+04. Salamanca;042. Goya;2019;5.875
+04. Salamanca;042. Goya;2020;5.556
+04. Salamanca;042. Goya;2021;5.805
+04. Salamanca;042. Goya;2022;6.842
+04. Salamanca;043. Fuente del Berro;2017;3.793
+04. Salamanca;043. Fuente del Berro;2018;4.275
+04. Salamanca;043. Fuente del Berro;2019;4.474
+04. Salamanca;043. Fuente del Berro;2020;4.524
+04. Salamanca;043. Fuente del Berro;2021;4.527
+04. Salamanca;043. Fuente del Berro;2022;4.986
+04. Salamanca;044. Guindalera;2017;3.640
+04. Salamanca;044. Guindalera;2018;4.267
+04. Salamanca;044. Guindalera;2019;4.280
+04. Salamanca;044. Guindalera;2020;4.092
+04. Salamanca;044. Guindalera;2021;4.182
+04. Salamanca;044. Guindalera;2022;4.503
+04. Salamanca;045. Lista;2017;4.835
+04. Salamanca;045. Lista;2018;5.498
+04. Salamanca;045. Lista;2019;5.713
+04. Salamanca;045. Lista;2020;5.810
+04. Salamanca;045. Lista;2021;5.922
+04. Salamanca;045. Lista;2022;6.679
+04. Salamanca;046. Castellana;2017;6.448
+04. Salamanca;046. Castellana;2018;6.922
+04. Salamanca;046. Castellana;2019;7.118
+04. Salamanca;046. Castellana;2020;6.935
+04. Salamanca;046. Castellana;2021;6.919
+04. Salamanca;046. Castellana;2022;7.957
+05. Chamartín;05. Chamartín;2017;4.564
+05. Chamartín;05. Chamartín;2018;5.016
+05. Chamartín;05. Chamartín;2019;5.070
+05. Chamartín;05. Chamartín;2020;4.999
+05. Chamartín;05. Chamartín;2021;5.110
+05. Chamartín;05. Chamartín;2022;5.590
+05. Chamartín;051. El Viso;2017;5.241
+05. Chamartín;051. El Viso;2018;5.813
+05. Chamartín;051. El Viso;2019;6.263
+05. Chamartín;051. El Viso;2020;6.025
+05. Chamartín;051. El Viso;2021;6.485
+05. Chamartín;051. El Viso;2022;6.993
+05. Chamartín;052. Prosperidad;2017;3.730
+05. Chamartín;052. Prosperidad;2018;4.344
+05. Chamartín;052. Prosperidad;2019;4.288
+05. Chamartín;052. Prosperidad;2020;4.177
+05. Chamartín;052. Prosperidad;2021;4.375
+05. Chamartín;052. Prosperidad;2022;4.583
+05. Chamartín;053. Ciudad Jardín;2017;3.924
+05. Chamartín;053. Ciudad Jardín;2018;4.321
+05. Chamartín;053. Ciudad Jardín;2019;4.563
+05. Chamartín;053. Ciudad Jardín;2020;4.388
+05. Chamartín;053. Ciudad Jardín;2021;4.617
+05. Chamartín;053. Ciudad Jardín;2022;5.059
+05. Chamartín;054. Hispanoamérica;2017;4.473
+05. Chamartín;054. Hispanoamérica;2018;5.024
+05. Chamartín;054. Hispanoamérica;2019;5.173
+05. Chamartín;054. Hispanoamérica;2020;5.060
+05. Chamartín;054. Hispanoamérica;2021;5.400
+05. Chamartín;054. Hispanoamérica;2022;5.453
+05. Chamartín;055. Nueva España;2017;4.929
+05. Chamartín;055. Nueva España;2018;5.204
+05. Chamartín;055. Nueva España;2019;5.296
+05. Chamartín;055. Nueva España;2020;5.491
+05. Chamartín;055. Nueva España;2021;5.866
+05. Chamartín;055. Nueva España;2022;6.090
+05. Chamartín;056. Castilla;2017;3.590
+05. Chamartín;056. Castilla;2018;4.313
+05. Chamartín;056. Castilla;2019;4.376
+05. Chamartín;056. Castilla;2020;4.103
+05. Chamartín;056. Castilla;2021;4.332
+05. Chamartín;056. Castilla;2022;4.471
+06. Tetuán;06. Tetuán;2017;3.151
+06. Tetuán;06. Tetuán;2018;3.601
+06. Tetuán;06. Tetuán;2019;3.635
+06. Tetuán;06. Tetuán;2020;3.649
+06. Tetuán;06. Tetuán;2021;3.676
+06. Tetuán;06. Tetuán;2022;4.051
+06. Tetuán;061. Bellas Vistas;2017;2.753
+06. Tetuán;061. Bellas Vistas;2018;3.354
+06. Tetuán;061. Bellas Vistas;2019;3.365
+06. Tetuán;061. Bellas Vistas;2020;3.575
+06. Tetuán;061. Bellas Vistas;2021;3.358
+06. Tetuán;061. Bellas Vistas;2022;3.838
+06. Tetuán;062. Cuatro Caminos;2017;3.841
+06. Tetuán;062. Cuatro Caminos;2018;4.115
+06. Tetuán;062. Cuatro Caminos;2019;4.362
+06. Tetuán;062. Cuatro Caminos;2020;4.107
+06. Tetuán;062. Cuatro Caminos;2021;4.426
+06. Tetuán;062. Cuatro Caminos;2022;4.734
+06. Tetuán;063. Castillejos;2017;3.745
+06. Tetuán;063. Castillejos;2018;4.172
+06. Tetuán;063. Castillejos;2019;4.252
+06. Tetuán;063. Castillejos;2020;4.323
+06. Tetuán;063. Castillejos;2021;4.416
+06. Tetuán;063. Castillejos;2022;4.987
+06. Tetuán;064. Almenara;2017;2.729
+06. Tetuán;064. Almenara;2018;3.311
+06. Tetuán;064. Almenara;2019;3.419
+06. Tetuán;064. Almenara;2020;3.427
+06. Tetuán;064. Almenara;2021;3.317
+06. Tetuán;064. Almenara;2022;3.970
+06. Tetuán;065. Valdeacederas;2017;2.541
+06. Tetuán;065. Valdeacederas;2018;3.034
+06. Tetuán;065. Valdeacederas;2019;3.099
+06. Tetuán;065. Valdeacederas;2020;3.230
+06. Tetuán;065. Valdeacederas;2021;3.301
+06. Tetuán;065. Valdeacederas;2022;3.564
+06. Tetuán;066. Berruguete;2017;2.712
+06. Tetuán;066. Berruguete;2018;2.982
+06. Tetuán;066. Berruguete;2019;3.263
+06. Tetuán;066. Berruguete;2020;3.330
+06. Tetuán;066. Berruguete;2021;3.262
+06. Tetuán;066. Berruguete;2022;3.447
+07. Chamberí;07. Chamberí;2017;4.811
+07. Chamberí;07. Chamberí;2018;5.200
+07. Chamberí;07. Chamberí;2019;5.304
+07. Chamberí;07. Chamberí;2020;5.283
+07. Chamberí;07. Chamberí;2021;5.427
+07. Chamberí;07. Chamberí;2022;5.870
+07. Chamberí;071. Gaztambide;2017;3.929
+07. Chamberí;071. Gaztambide;2018;4.664
+07. Chamberí;071. Gaztambide;2019;4.894
+07. Chamberí;071. Gaztambide;2020;4.706
+07. Chamberí;071. Gaztambide;2021;4.582
+07. Chamberí;071. Gaztambide;2022;5.086
+07. Chamberí;072. Arapiles;2017;4.530
+07. Chamberí;072. Arapiles;2018;4.855
+07. Chamberí;072. Arapiles;2019;4.996
+07. Chamberí;072. Arapiles;2020;4.991
+07. Chamberí;072. Arapiles;2021;5.087
+07. Chamberí;072. Arapiles;2022;5.262
+07. Chamberí;073. Trafalgar;2017;4.855
+07. Chamberí;073. Trafalgar;2018;5.387
+07. Chamberí;073. Trafalgar;2019;5.569
+07. Chamberí;073. Trafalgar;2020;5.543
+07. Chamberí;073. Trafalgar;2021;5.402
+07. Chamberí;073. Trafalgar;2022;6.029
+07. Chamberí;074. Almagro;2017;5.676
+07. Chamberí;074. Almagro;2018;6.175
+07. Chamberí;074. Almagro;2019;6.728
+07. Chamberí;074. Almagro;2020;6.462
+07. Chamberí;074. Almagro;2021;6.451
+07. Chamberí;074. Almagro;2022;6.829
+07. Chamberí;075. Ríos Rosas;2017;4.726
+07. Chamberí;075. Ríos Rosas;2018;5.044
+07. Chamberí;075. Ríos Rosas;2019;5.001
+07. Chamberí;075. Ríos Rosas;2020;5.143
+07. Chamberí;075. Ríos Rosas;2021;5.301
+07. Chamberí;075. Ríos Rosas;2022;5.788
+07. Chamberí;076. Vallehermoso;2017;4.169
+07. Chamberí;076. Vallehermoso;2018;4.341
+07. Chamberí;076. Vallehermoso;2019;4.544
+07. Chamberí;076. Vallehermoso;2020;4.950
+07. Chamberí;076. Vallehermoso;2021;5.075
+07. Chamberí;076. Vallehermoso;2022;5.367
+08. Fuencarral-El Pardo;08. Fuencarral-El Pardo;2017;3.174
+08. Fuencarral-El Pardo;08. Fuencarral-El Pardo;2018;3.463
+08. Fuencarral-El Pardo;08. Fuencarral-El Pardo;2019;3.548
+08. Fuencarral-El Pardo;08. Fuencarral-El Pardo;2020;3.491
+08. Fuencarral-El Pardo;08. Fuencarral-El Pardo;2021;3.617
+08. Fuencarral-El Pardo;08. Fuencarral-El Pardo;2022;3.807
+08. Fuencarral-El Pardo;081. El Pardo;2017;-
+08. Fuencarral-El Pardo;081. El Pardo;2018;-
+08. Fuencarral-El Pardo;081. El Pardo;2019;-
+08. Fuencarral-El Pardo;081. El Pardo;2020;-
+08. Fuencarral-El Pardo;081. El Pardo;2021;-
+08. Fuencarral-El Pardo;081. El Pardo;2022;..
+08. Fuencarral-El Pardo;082. Fuentelarreina;2017;-
+08. Fuencarral-El Pardo;082. Fuentelarreina;2018;-
+08. Fuencarral-El Pardo;082. Fuentelarreina;2019;3.439
+08. Fuencarral-El Pardo;082. Fuentelarreina;2020;3.349
+08. Fuencarral-El Pardo;082. Fuentelarreina;2021;3.439
+08. Fuencarral-El Pardo;082. Fuentelarreina;2022;3.833
+08. Fuencarral-El Pardo;083. Peñagrande;2017;3.341
+08. Fuencarral-El Pardo;083. Peñagrande;2018;3.412
+08. Fuencarral-El Pardo;083. Peñagrande;2019;3.283
+08. Fuencarral-El Pardo;083. Peñagrande;2020;3.495
+08. Fuencarral-El Pardo;083. Peñagrande;2021;3.507
+08. Fuencarral-El Pardo;083. Peñagrande;2022;3.838
+08. Fuencarral-El Pardo;084. Pilar;2017;2.786
+08. Fuencarral-El Pardo;084. Pilar;2018;3.234
+08. Fuencarral-El Pardo;084. Pilar;2019;3.303
+08. Fuencarral-El Pardo;084. Pilar;2020;3.145
+08. Fuencarral-El Pardo;084. Pilar;2021;3.284
+08. Fuencarral-El Pardo;084. Pilar;2022;3.592
+08. Fuencarral-El Pardo;085. La Paz;2017;3.429
+08. Fuencarral-El Pardo;085. La Paz;2018;3.549
+08. Fuencarral-El Pardo;085. La Paz;2019;3.580
+08. Fuencarral-El Pardo;085. La Paz;2020;3.562
+08. Fuencarral-El Pardo;085. La Paz;2021;3.753
+08. Fuencarral-El Pardo;085. La Paz;2022;3.955
+08. Fuencarral-El Pardo;086. Valverde;2017;-
+08. Fuencarral-El Pardo;086. Valverde;2018;-
+08. Fuencarral-El Pardo;086. Valverde;2019;-
+08. Fuencarral-El Pardo;086. Valverde;2020;-
+08. Fuencarral-El Pardo;086. Valverde;2021;-
+08. Fuencarral-El Pardo;086. Valverde;2022;..
+08. Fuencarral-El Pardo;086. Valverde (Tres Olivos);2017;2.132
+08. Fuencarral-El Pardo;086. Valverde (Tres Olivos);2018;2.476
+08. Fuencarral-El Pardo;086. Valverde (Tres Olivos);2019;2.766
+08. Fuencarral-El Pardo;086. Valverde (Tres Olivos);2020;2.625
+08. Fuencarral-El Pardo;086. Valverde (Tres Olivos);2021;2.652
+08. Fuencarral-El Pardo;086. Valverde (Tres Olivos);2022;2.745
+08. Fuencarral-El Pardo;086. Valverde (PAU Las Tablas);2017;3.846
+08. Fuencarral-El Pardo;086. Valverde (PAU Las Tablas);2018;4.224
+08. Fuencarral-El Pardo;086. Valverde (PAU Las Tablas);2019;4.159
+08. Fuencarral-El Pardo;086. Valverde (PAU Las Tablas);2020;4.129
+08. Fuencarral-El Pardo;086. Valverde (PAU Las Tablas);2021;4.111
+08. Fuencarral-El Pardo;086. Valverde (PAU Las Tablas);2022;4.181
+08. Fuencarral-El Pardo;087. Mirasierra;2017;3.607
+08. Fuencarral-El Pardo;087. Mirasierra;2018;3.648
+08. Fuencarral-El Pardo;087. Mirasierra;2019;3.645
+08. Fuencarral-El Pardo;087. Mirasierra;2020;3.600
+08. Fuencarral-El Pardo;087. Mirasierra;2021;3.765
+08. Fuencarral-El Pardo;087. Mirasierra;2022;4.290
+08. Fuencarral-El Pardo;088. El Goloso;2017;-
+08. Fuencarral-El Pardo;088. El Goloso;2018;-
+08. Fuencarral-El Pardo;088. El Goloso;2019;-
+08. Fuencarral-El Pardo;088. El Goloso;2020;-
+08. Fuencarral-El Pardo;088. El Goloso;2021;-
+08. Fuencarral-El Pardo;088. El Goloso;2022;..
+08. Fuencarral-El Pardo;088. El Goloso (PAU Montecarmelo);2017;-
+08. Fuencarral-El Pardo;088. El Goloso (PAU Montecarmelo);2018;-
+08. Fuencarral-El Pardo;088. El Goloso (PAU Montecarmelo);2019;4.575
+08. Fuencarral-El Pardo;088. El Goloso (PAU Montecarmelo);2020;4.367
+08. Fuencarral-El Pardo;088. El Goloso (PAU Montecarmelo);2021;-
+08. Fuencarral-El Pardo;088. El Goloso (PAU Montecarmelo);2022;4.721
+09. Moncloa-Aravaca;09. Moncloa-Aravaca;2017;3.915
+09. Moncloa-Aravaca;09. Moncloa-Aravaca;2018;4.221
+09. Moncloa-Aravaca;09. Moncloa-Aravaca;2019;3.946
+09. Moncloa-Aravaca;09. Moncloa-Aravaca;2020;3.912
+09. Moncloa-Aravaca;09. Moncloa-Aravaca;2021;4.075
+09. Moncloa-Aravaca;09. Moncloa-Aravaca;2022;4.291
+09. Moncloa-Aravaca;091. Casa de Campo;2017;-
+09. Moncloa-Aravaca;091. Casa de Campo;2018;3.712
+09. Moncloa-Aravaca;091. Casa de Campo;2019;-
+09. Moncloa-Aravaca;091. Casa de Campo;2020;3.590
+09. Moncloa-Aravaca;091. Casa de Campo;2021;3.948
+09. Moncloa-Aravaca;091. Casa de Campo;2022;4.227
+09. Moncloa-Aravaca;092. Argüelles;2017;4.528
+09. Moncloa-Aravaca;092. Argüelles;2018;4.739
+09. Moncloa-Aravaca;092. Argüelles;2019;4.957
+09. Moncloa-Aravaca;092. Argüelles;2020;4.777
+09. Moncloa-Aravaca;092. Argüelles;2021;4.837
+09. Moncloa-Aravaca;092. Argüelles;2022;5.419
+09. Moncloa-Aravaca;093. Ciudad Universitaria;2017;3.470
+09. Moncloa-Aravaca;093. Ciudad Universitaria;2018;3.998
+09. Moncloa-Aravaca;093. Ciudad Universitaria;2019;3.652
+09. Moncloa-Aravaca;093. Ciudad Universitaria;2020;3.787
+09. Moncloa-Aravaca;093. Ciudad Universitaria;2021;3.857
+09. Moncloa-Aravaca;093. Ciudad Universitaria;2022;4.224
+09. Moncloa-Aravaca;094. Valdezarza;2017;2.503
+09. Moncloa-Aravaca;094. Valdezarza;2018;3.175
+09. Moncloa-Aravaca;094. Valdezarza;2019;2.989
+09. Moncloa-Aravaca;094. Valdezarza;2020;2.976
+09. Moncloa-Aravaca;094. Valdezarza;2021;2.971
+09. Moncloa-Aravaca;094. Valdezarza;2022;3.224
+09. Moncloa-Aravaca;095. Valdemarín;2017;4.238
+09. Moncloa-Aravaca;095. Valdemarín;2018;4.413
+09. Moncloa-Aravaca;095. Valdemarín;2019;4.404
+09. Moncloa-Aravaca;095. Valdemarín;2020;4.162
+09. Moncloa-Aravaca;095. Valdemarín;2021;4.084
+09. Moncloa-Aravaca;095. Valdemarín;2022;4.411
+09. Moncloa-Aravaca;096. El Plantío;2017;-
+09. Moncloa-Aravaca;096. El Plantío;2018;-
+09. Moncloa-Aravaca;096. El Plantío;2019;2.638
+09. Moncloa-Aravaca;096. El Plantío;2020;2.613
+09. Moncloa-Aravaca;096. El Plantío;2021;2.764
+09. Moncloa-Aravaca;096. El Plantío;2022;2.956
+09. Moncloa-Aravaca;097. Aravaca;2017;3.824
+09. Moncloa-Aravaca;097. Aravaca;2018;4.198
+09. Moncloa-Aravaca;097. Aravaca;2019;3.742
+09. Moncloa-Aravaca;097. Aravaca;2020;3.559
+09. Moncloa-Aravaca;097. Aravaca;2021;4.032
+09. Moncloa-Aravaca;097. Aravaca;2022;3.925
+10. Latina;10. Latina;2017;1.977
+10. Latina;10. Latina;2018;2.307
+10. Latina;10. Latina;2019;2.299
+10. Latina;10. Latina;2020;2.246
+10. Latina;10. Latina;2021;2.270
+10. Latina;10. Latina;2022;2.476
+10. Latina;101. Los Cármenes;2017;1.920
+10. Latina;101. Los Cármenes;2018;-
+10. Latina;101. Los Cármenes;2019;2.398
+10. Latina;101. Los Cármenes;2020;2.350
+10. Latina;101. Los Cármenes;2021;2.310
+10. Latina;101. Los Cármenes;2022;2.681
+10. Latina;102. Puerta del Ángel;2017;2.130
+10. Latina;102. Puerta del Ángel;2018;2.725
+10. Latina;102. Puerta del Ángel;2019;2.498
+10. Latina;102. Puerta del Ángel;2020;2.607
+10. Latina;102. Puerta del Ángel;2021;2.543
+10. Latina;102. Puerta del Ángel;2022;2.682
+10. Latina;103. Lucero;2017;1.940
+10. Latina;103. Lucero;2018;2.232
+10. Latina;103. Lucero;2019;2.380
+10. Latina;103. Lucero;2020;2.148
+10. Latina;103. Lucero;2021;2.209
+10. Latina;103. Lucero;2022;2.438
+10. Latina;104. Aluche;2017;1.953
+10. Latina;104. Aluche;2018;2.067
+10. Latina;104. Aluche;2019;2.212
+10. Latina;104. Aluche;2020;2.164
+10. Latina;104. Aluche;2021;2.192
+10. Latina;104. Aluche;2022;2.411
+10. Latina;105. Campamento;2017;1.949
+10. Latina;105. Campamento;2018;2.174
+10. Latina;105. Campamento;2019;2.237
+10. Latina;105. Campamento;2020;2.077
+10. Latina;105. Campamento;2021;2.132
+10. Latina;105. Campamento;2022;2.481
+10. Latina;106. Cuatro Vientos;2017;-
+10. Latina;106. Cuatro Vientos;2018;-
+10. Latina;106. Cuatro Vientos;2019;-
+10. Latina;106. Cuatro Vientos;2020;-
+10. Latina;106. Cuatro Vientos;2021;-
+10. Latina;106. Cuatro Vientos;2022;3.568
+10. Latina;107. Águilas;2017;1.861
+10. Latina;107. Águilas;2018;2.041
+10. Latina;107. Águilas;2019;2.125
+10. Latina;107. Águilas;2020;2.133
+10. Latina;107. Águilas;2021;2.186
+10. Latina;107. Águilas;2022;2.333
+11. Carabanchel;11. Carabanchel;2017;1.874
+11. Carabanchel;11. Carabanchel;2018;2.101
+11. Carabanchel;11. Carabanchel;2019;2.187
+11. Carabanchel;11. Carabanchel;2020;2.165
+11. Carabanchel;11. Carabanchel;2021;2.148
+11. Carabanchel;11. Carabanchel;2022;2.333
+11. Carabanchel;111. Comillas;2017;2.273
+11. Carabanchel;111. Comillas;2018;2.367
+11. Carabanchel;111. Comillas;2019;2.702
+11. Carabanchel;111. Comillas;2020;2.592
+11. Carabanchel;111. Comillas;2021;2.748
+11. Carabanchel;111. Comillas;2022;2.841
+11. Carabanchel;112. Opañel;2017;1.887
+11. Carabanchel;112. Opañel;2018;2.212
+11. Carabanchel;112. Opañel;2019;2.339
+11. Carabanchel;112. Opañel;2020;2.268
+11. Carabanchel;112. Opañel;2021;2.276
+11. Carabanchel;112. Opañel;2022;2.241
+11. Carabanchel;113. San Isidro;2017;1.801
+11. Carabanchel;113. San Isidro;2018;2.084
+11. Carabanchel;113. San Isidro;2019;2.303
+11. Carabanchel;113. San Isidro;2020;2.225
+11. Carabanchel;113. San Isidro;2021;2.223
+11. Carabanchel;113. San Isidro;2022;2.538
+11. Carabanchel;114. Vista Alegre;2017;1.837
+11. Carabanchel;114. Vista Alegre;2018;2.037
+11. Carabanchel;114. Vista Alegre;2019;2.044
+11. Carabanchel;114. Vista Alegre;2020;2.054
+11. Carabanchel;114. Vista Alegre;2021;2.087
+11. Carabanchel;114. Vista Alegre;2022;2.258
+11. Carabanchel;115. Puerta Bonita;2017;1.651
+11. Carabanchel;115. Puerta Bonita;2018;1.854
+11. Carabanchel;115. Puerta Bonita;2019;1.942
+11. Carabanchel;115. Puerta Bonita;2020;1.945
+11. Carabanchel;115. Puerta Bonita;2021;1.951
+11. Carabanchel;115. Puerta Bonita;2022;2.170
+11. Carabanchel;116. Buenavista;2017;1.643
+11. Carabanchel;116. Buenavista;2018;1.888
+11. Carabanchel;116. Buenavista;2019;1.982
+11. Carabanchel;116. Buenavista;2020;1.999
+11. Carabanchel;116. Buenavista;2021;1.943
+11. Carabanchel;116. Buenavista;2022;2.288
+11. Carabanchel;116. Buenavista (PAU de Carabanchel);2017;2.801
+11. Carabanchel;116. Buenavista (PAU de Carabanchel);2018;3.085
+11. Carabanchel;116. Buenavista (PAU de Carabanchel);2019;3.026
+11. Carabanchel;116. Buenavista (PAU de Carabanchel);2020;2.979
+11. Carabanchel;116. Buenavista (PAU de Carabanchel);2021;1.943
+11. Carabanchel;116. Buenavista (PAU de Carabanchel);2022;3.106
+11. Carabanchel;117. Abrantes;2017;1.644
+11. Carabanchel;117. Abrantes;2018;1.896
+11. Carabanchel;117. Abrantes;2019;1.883
+11. Carabanchel;117. Abrantes;2020;1.925
+11. Carabanchel;117. Abrantes;2021;1.897
+11. Carabanchel;117. Abrantes;2022;2.047
+12. Usera;12. Usera;2017;1.710
+12. Usera;12. Usera;2018;2.008
+12. Usera;12. Usera;2019;2.043
+12. Usera;12. Usera;2020;1.942
+12. Usera;12. Usera;2021;2.013
+12. Usera;12. Usera;2022;2.182
+12. Usera;121. Orcasitas;2017;1.702
+12. Usera;121. Orcasitas;2018;-
+12. Usera;121. Orcasitas;2019;1.809
+12. Usera;121. Orcasitas;2020;1.626
+12. Usera;121. Orcasitas;2021;1.821
+12. Usera;121. Orcasitas;2022;2.132
+12. Usera;122. Orcasur;2017;-
+12. Usera;122. Orcasur;2018;-
+12. Usera;122. Orcasur;2019;1.728
+12. Usera;122. Orcasur;2020;1.676
+12. Usera;122. Orcasur;2021;1.874
+12. Usera;122. Orcasur;2022;1.858
+12. Usera;123. San Fermín;2017;1.714
+12. Usera;123. San Fermín;2018;1.815
+12. Usera;123. San Fermín;2019;2.041
+12. Usera;123. San Fermín;2020;1.723
+12. Usera;123. San Fermín;2021;1.874
+12. Usera;123. San Fermín;2022;2.170
+12. Usera;124. Almendrales;2017;1.829
+12. Usera;124. Almendrales;2018;2.012
+12. Usera;124. Almendrales;2019;2.180
+12. Usera;124. Almendrales;2020;1.927
+12. Usera;124. Almendrales;2021;1.992
+12. Usera;124. Almendrales;2022;2.186
+12. Usera;125. Moscardó;2017;1.788
+12. Usera;125. Moscardó;2018;2.261
+12. Usera;125. Moscardó;2019;2.209
+12. Usera;125. Moscardó;2020;2.102
+12. Usera;125. Moscardó;2021;2.311
+12. Usera;125. Moscardó;2022;2.455
+12. Usera;126. Zofío;2017;1.624
+12. Usera;126. Zofío;2018;1.887
+12. Usera;126. Zofío;2019;1.889
+12. Usera;126. Zofío;2020;1.979
+12. Usera;126. Zofío;2021;1.964
+12. Usera;126. Zofío;2022;1.878
+12. Usera;127. Pradolongo;2017;1.677
+12. Usera;127. Pradolongo;2018;1.902
+12. Usera;127. Pradolongo;2019;2.097
+12. Usera;127. Pradolongo;2020;2.004
+12. Usera;127. Pradolongo;2021;1.940
+12. Usera;127. Pradolongo;2022;2.108
+13. Puente de Vallecas;13. Puente de Vallecas;2017;1.583
+13. Puente de Vallecas;13. Puente de Vallecas;2018;1.821
+13. Puente de Vallecas;13. Puente de Vallecas;2019;1.957
+13. Puente de Vallecas;13. Puente de Vallecas;2020;1.887
+13. Puente de Vallecas;13. Puente de Vallecas;2021;1.920
+13. Puente de Vallecas;13. Puente de Vallecas;2022;2.112
+13. Puente de Vallecas;131. Entrevías;2017;1.279
+13. Puente de Vallecas;131. Entrevías;2018;1.413
+13. Puente de Vallecas;131. Entrevías;2019;1.558
+13. Puente de Vallecas;131. Entrevías;2020;1.500
+13. Puente de Vallecas;131. Entrevías;2021;1.504
+13. Puente de Vallecas;131. Entrevías;2022;1.830
+13. Puente de Vallecas;132. San Diego;2017;1.564
+13. Puente de Vallecas;132. San Diego;2018;1.783
+13. Puente de Vallecas;132. San Diego;2019;1.928
+13. Puente de Vallecas;132. San Diego;2020;1.874
+13. Puente de Vallecas;132. San Diego;2021;1.942
+13. Puente de Vallecas;132. San Diego;2022;2.121
+13. Puente de Vallecas;133. Palomeras Bajas;2017;1.565
+13. Puente de Vallecas;133. Palomeras Bajas;2018;1.853
+13. Puente de Vallecas;133. Palomeras Bajas;2019;2.108
+13. Puente de Vallecas;133. Palomeras Bajas;2020;1.934
+13. Puente de Vallecas;133. Palomeras Bajas;2021;1.933
+13. Puente de Vallecas;133. Palomeras Bajas;2022;2.190
+13. Puente de Vallecas;134. Palomeras Sureste;2017;1.642
+13. Puente de Vallecas;134. Palomeras Sureste;2018;2.014
+13. Puente de Vallecas;134. Palomeras Sureste;2019;2.012
+13. Puente de Vallecas;134. Palomeras Sureste;2020;1.963
+13. Puente de Vallecas;134. Palomeras Sureste;2021;1.922
+13. Puente de Vallecas;134. Palomeras Sureste;2022;2.046
+13. Puente de Vallecas;135. Portazgo;2017;1.535
+13. Puente de Vallecas;135. Portazgo;2018;1.712
+13. Puente de Vallecas;135. Portazgo;2019;1.826
+13. Puente de Vallecas;135. Portazgo;2020;1.856
+13. Puente de Vallecas;135. Portazgo;2021;1.932
+13. Puente de Vallecas;135. Portazgo;2022;2.016
+13. Puente de Vallecas;136. Numancia;2017;1.783
+13. Puente de Vallecas;136. Numancia;2018;1.921
+13. Puente de Vallecas;136. Numancia;2019;2.082
+13. Puente de Vallecas;136. Numancia;2020;1.983
+13. Puente de Vallecas;136. Numancia;2021;2.105
+13. Puente de Vallecas;136. Numancia;2022;2.250
+14. Moratalaz;14. Moratalaz;2017;2.269
+14. Moratalaz;14. Moratalaz;2018;2.568
+14. Moratalaz;14. Moratalaz;2019;2.500
+14. Moratalaz;14. Moratalaz;2020;2.569
+14. Moratalaz;14. Moratalaz;2021;2.531
+14. Moratalaz;14. Moratalaz;2022;2.614
+14. Moratalaz;141. Pavones;2017;-
+14. Moratalaz;141. Pavones;2018;-
+14. Moratalaz;141. Pavones;2019;2.222
+14. Moratalaz;141. Pavones;2020;2.178
+14. Moratalaz;141. Pavones;2021;-
+14. Moratalaz;141. Pavones;2022;2.128
+14. Moratalaz;142. Horcajo;2017;-
+14. Moratalaz;142. Horcajo;2018;-
+14. Moratalaz;142. Horcajo;2019;-
+14. Moratalaz;142. Horcajo;2020;-
+14. Moratalaz;142. Horcajo;2021;-
+14. Moratalaz;142. Horcajo;2022;..
+14. Moratalaz;143. Marroquina;2017;-
+14. Moratalaz;143. Marroquina;2018;2.794
+14. Moratalaz;143. Marroquina;2019;2.868
+14. Moratalaz;143. Marroquina;2020;2.917
+14. Moratalaz;143. Marroquina;2021;2.903
+14. Moratalaz;143. Marroquina;2022;3.137
+14. Moratalaz;144. Media Legua;2017;-
+14. Moratalaz;144. Media Legua;2018;-
+14. Moratalaz;144. Media Legua;2019;2.664
+14. Moratalaz;144. Media Legua;2020;2.685
+14. Moratalaz;144. Media Legua;2021;2.625
+14. Moratalaz;144. Media Legua;2022;2.558
+14. Moratalaz;145. Fontarrón;2017;1.998
+14. Moratalaz;145. Fontarrón;2018;-
+14. Moratalaz;145. Fontarrón;2019;2.207
+14. Moratalaz;145. Fontarrón;2020;2.146
+14. Moratalaz;145. Fontarrón;2021;2.303
+14. Moratalaz;145. Fontarrón;2022;2.457
+14. Moratalaz;146. Vinateros;2017;-
+14. Moratalaz;146. Vinateros;2018;-
+14. Moratalaz;146. Vinateros;2019;2.500
+14. Moratalaz;146. Vinateros;2020;2.462
+14. Moratalaz;146. Vinateros;2021;2.515
+14. Moratalaz;146. Vinateros;2022;2.627
+15. Ciudad Lineal;15. Ciudad Lineal;2017;2.724
+15. Ciudad Lineal;15. Ciudad Lineal;2018;3.000
+15. Ciudad Lineal;15. Ciudad Lineal;2019;3.020
+15. Ciudad Lineal;15. Ciudad Lineal;2020;2.912
+15. Ciudad Lineal;15. Ciudad Lineal;2021;2.968
+15. Ciudad Lineal;15. Ciudad Lineal;2022;3.255
+15. Ciudad Lineal;151. Ventas;2017;2.277
+15. Ciudad Lineal;151. Ventas;2018;2.582
+15. Ciudad Lineal;151. Ventas;2019;2.665
+15. Ciudad Lineal;151. Ventas;2020;2.644
+15. Ciudad Lineal;151. Ventas;2021;2.559
+15. Ciudad Lineal;151. Ventas;2022;2.841
+15. Ciudad Lineal;152. Pueblo Nuevo;2017;2.228
+15. Ciudad Lineal;152. Pueblo Nuevo;2018;2.418
+15. Ciudad Lineal;152. Pueblo Nuevo;2019;2.496
+15. Ciudad Lineal;152. Pueblo Nuevo;2020;2.445
+15. Ciudad Lineal;152. Pueblo Nuevo;2021;2.537
+15. Ciudad Lineal;152. Pueblo Nuevo;2022;2.708
+15. Ciudad Lineal;153. Quintana;2017;2.478
+15. Ciudad Lineal;153. Quintana;2018;2.933
+15. Ciudad Lineal;153. Quintana;2019;2.828
+15. Ciudad Lineal;153. Quintana;2020;2.916
+15. Ciudad Lineal;153. Quintana;2021;2.913
+15. Ciudad Lineal;153. Quintana;2022;3.179
+15. Ciudad Lineal;154. La Concepción;2017;2.448
+15. Ciudad Lineal;154. La Concepción;2018;3.142
+15. Ciudad Lineal;154. La Concepción;2019;3.259
+15. Ciudad Lineal;154. La Concepción;2020;2.819
+15. Ciudad Lineal;154. La Concepción;2021;3.257
+15. Ciudad Lineal;154. La Concepción;2022;3.620
+15. Ciudad Lineal;155. San Pascual;2017;3.178
+15. Ciudad Lineal;155. San Pascual;2018;3.471
+15. Ciudad Lineal;155. San Pascual;2019;3.402
+15. Ciudad Lineal;155. San Pascual;2020;3.318
+15. Ciudad Lineal;155. San Pascual;2021;3.419
+15. Ciudad Lineal;155. San Pascual;2022;3.622
+15. Ciudad Lineal;156. San Juan Bautista;2017;3.747
+15. Ciudad Lineal;156. San Juan Bautista;2018;3.894
+15. Ciudad Lineal;156. San Juan Bautista;2019;4.288
+15. Ciudad Lineal;156. San Juan Bautista;2020;4.221
+15. Ciudad Lineal;156. San Juan Bautista;2021;4.346
+15. Ciudad Lineal;156. San Juan Bautista;2022;4.626
+15. Ciudad Lineal;157. Colina;2017;-
+15. Ciudad Lineal;157. Colina;2018;-
+15. Ciudad Lineal;157. Colina;2019;4.660
+15. Ciudad Lineal;157. Colina;2020;4.344
+15. Ciudad Lineal;157. Colina;2021;4.792
+15. Ciudad Lineal;157. Colina;2022;5.085
+15. Ciudad Lineal;158. Atalaya;2017;-
+15. Ciudad Lineal;158. Atalaya;2018;-
+15. Ciudad Lineal;158. Atalaya;2019;-
+15. Ciudad Lineal;158. Atalaya;2020;2.756
+15. Ciudad Lineal;158. Atalaya;2021;-
+15. Ciudad Lineal;158. Atalaya;2022;..
+15. Ciudad Lineal;159. Costillares;2017;3.648
+15. Ciudad Lineal;159. Costillares;2018;3.989
+15. Ciudad Lineal;159. Costillares;2019;4.267
+15. Ciudad Lineal;159. Costillares;2020;4.103
+15. Ciudad Lineal;159. Costillares;2021;4.228
+15. Ciudad Lineal;159. Costillares;2022;4.333
+16. Hortaleza;16. Hortaleza;2017;3.203
+16. Hortaleza;16. Hortaleza;2018;3.541
+16. Hortaleza;16. Hortaleza;2019;2.687
+16. Hortaleza;16. Hortaleza;2020;3.668
+16. Hortaleza;16. Hortaleza;2021;3.801
+16. Hortaleza;16. Hortaleza;2022;3.824
+16. Hortaleza;161. Palomas;2017;-
+16. Hortaleza;161. Palomas;2018;-
+16. Hortaleza;161. Palomas;2019;3.732
+16. Hortaleza;161. Palomas;2020;3.736
+16. Hortaleza;161. Palomas;2021;4.193
+16. Hortaleza;161. Palomas;2022;4.533
+16. Hortaleza;162. Piovera;2017;4.403
+16. Hortaleza;162. Piovera;2018;4.921
+16. Hortaleza;162. Piovera;2019;4.275
+16. Hortaleza;162. Piovera;2020;4.259
+16. Hortaleza;162. Piovera;2021;4.624
+16. Hortaleza;162. Piovera;2022;4.690
+16. Hortaleza;163. Canillas;2017;2.713
+16. Hortaleza;163. Canillas;2018;3.285
+16. Hortaleza;163. Canillas;2019;3.241
+16. Hortaleza;163. Canillas;2020;3.227
+16. Hortaleza;163. Canillas;2021;3.305
+16. Hortaleza;163. Canillas;2022;3.464
+16. Hortaleza;164. Pinar del Rey;2017;2.500
+16. Hortaleza;164. Pinar del Rey;2018;2.907
+16. Hortaleza;164. Pinar del Rey;2019;2.887
+16. Hortaleza;164. Pinar del Rey;2020;2.799
+16. Hortaleza;164. Pinar del Rey;2021;2.904
+16. Hortaleza;164. Pinar del Rey;2022;3.121
+16. Hortaleza;165. Apóstol Santiago;2017;2.269
+16. Hortaleza;165. Apóstol Santiago;2018;2.625
+16. Hortaleza;165. Apóstol Santiago;2019;2.850
+16. Hortaleza;165. Apóstol Santiago;2020;2.770
+16. Hortaleza;165. Apóstol Santiago;2021;2.995
+16. Hortaleza;165. Apóstol Santiago;2022;2.672
+16. Hortaleza;166. Valdefuentes;2017;-
+16. Hortaleza;166. Valdefuentes;2018;-
+16. Hortaleza;166. Valdefuentes;2019;-
+16. Hortaleza;166. Valdefuentes;2020;-
+16. Hortaleza;166. Valdefuentes;2021;-
+16. Hortaleza;166. Valdefuentes;2022;..
+16. Hortaleza;166. Valdefuentes (PAU Sanchinarro);2017;3.829
+16. Hortaleza;166. Valdefuentes (PAU Sanchinarro);2018;4.184
+16. Hortaleza;166. Valdefuentes (PAU Sanchinarro);2019;4.417
+16. Hortaleza;166. Valdefuentes (PAU Sanchinarro);2020;4.204
+16. Hortaleza;166. Valdefuentes (PAU Sanchinarro);2021;4.204
+16. Hortaleza;166. Valdefuentes (PAU Sanchinarro);2022;4.356
+16. Hortaleza;166. Valdefuentes (Valdebebas - Valdefuentes);2017;-
+16. Hortaleza;166. Valdefuentes (Valdebebas - Valdefuentes);2018;-
+16. Hortaleza;166. Valdefuentes (Valdebebas - Valdefuentes);2019;3.676
+16. Hortaleza;166. Valdefuentes (Valdebebas - Valdefuentes);2020;3.868
+16. Hortaleza;166. Valdefuentes (Valdebebas - Valdefuentes);2021;4.214
+16. Hortaleza;166. Valdefuentes (Valdebebas - Valdefuentes);2022;4.544
+16. Hortaleza;166. Valdefuentes (Virgen del Cortijo - Manoteras);2017;-
+16. Hortaleza;166. Valdefuentes (Virgen del Cortijo - Manoteras);2018;-
+16. Hortaleza;166. Valdefuentes (Virgen del Cortijo - Manoteras);2019;3.504
+16. Hortaleza;166. Valdefuentes (Virgen del Cortijo - Manoteras);2020;3.735
+16. Hortaleza;166. Valdefuentes (Virgen del Cortijo - Manoteras);2021;3.377
+16. Hortaleza;166. Valdefuentes (Virgen del Cortijo - Manoteras);2022;3.502
+16. Hortaleza;166. Valdefuentes (El Encinar de los Reyes);2017;-
+16. Hortaleza;166. Valdefuentes (El Encinar de los Reyes);2018;-
+16. Hortaleza;166. Valdefuentes (El Encinar de los Reyes);2019;-
+16. Hortaleza;166. Valdefuentes (El Encinar de los Reyes);2020;-
+16. Hortaleza;166. Valdefuentes (El Encinar de los Reyes);2021;-
+16. Hortaleza;166. Valdefuentes (El Encinar de los Reyes);2022;..
+17. Villaverde;17. Villaverde;2017;1.440
+17. Villaverde;17. Villaverde;2018;1.644
+17. Villaverde;17. Villaverde;2019;1.730
+17. Villaverde;17. Villaverde;2020;1.706
+17. Villaverde;17. Villaverde;2021;1.690
+17. Villaverde;17. Villaverde;2022;1.834
+17. Villaverde;171. Villaverde Alto, Casco Histórico de Villaverde;2017;1.390
+17. Villaverde;171. Villaverde Alto, Casco Histórico de Villaverde;2018;1.644
+17. Villaverde;171. Villaverde Alto, Casco Histórico de Villaverde;2019;1.614
+17. Villaverde;171. Villaverde Alto, Casco Histórico de Villaverde;2020;1.599
+17. Villaverde;171. Villaverde Alto, Casco Histórico de Villaverde;2021;-
+17. Villaverde;171. Villaverde Alto, Casco Histórico de Villaverde;2022;1.752
+17. Villaverde;172. San Cristóbal;2017;1.043
+17. Villaverde;172. San Cristóbal;2018;1.252
+17. Villaverde;172. San Cristóbal;2019;1.467
+17. Villaverde;172. San Cristóbal;2020;1.338
+17. Villaverde;172. San Cristóbal;2021;1.391
+17. Villaverde;172. San Cristóbal;2022;1.457
+17. Villaverde;173. Butarque;2017;1.840
+17. Villaverde;173. Butarque;2018;1.803
+17. Villaverde;173. Butarque;2019;2.143
+17. Villaverde;173. Butarque;2020;2.084
+17. Villaverde;173. Butarque;2021;2.208
+17. Villaverde;173. Butarque;2022;2.292
+17. Villaverde;174. Los Rosales;2017;1.438
+17. Villaverde;174. Los Rosales;2018;1.761
+17. Villaverde;174. Los Rosales;2019;1.869
+17. Villaverde;174. Los Rosales;2020;1.854
+17. Villaverde;174. Los Rosales;2021;1.785
+17. Villaverde;174. Los Rosales;2022;1.883
+17. Villaverde;175. Ángeles;2017;1.551
+17. Villaverde;175. Ángeles;2018;1.648
+17. Villaverde;175. Ángeles;2019;1.842
+17. Villaverde;175. Ángeles;2020;1.757
+17. Villaverde;175. Ángeles;2021;1.864
+17. Villaverde;175. Ángeles;2022;2.000
+18. Villa de Vallecas;18. Villa de Vallecas;2017;2.147
+18. Villa de Vallecas;18. Villa de Vallecas;2018;2.338
+18. Villa de Vallecas;18. Villa de Vallecas;2019;2.434
+18. Villa de Vallecas;18. Villa de Vallecas;2020;2.384
+18. Villa de Vallecas;18. Villa de Vallecas;2021;2.372
+18. Villa de Vallecas;18. Villa de Vallecas;2022;2.529
+18. Villa de Vallecas;181. Casco Histórico de Vallecas;2017;1.731
+18. Villa de Vallecas;181. Casco Histórico de Vallecas;2018;1.913
+18. Villa de Vallecas;181. Casco Histórico de Vallecas;2019;2.018
+18. Villa de Vallecas;181. Casco Histórico de Vallecas;2020;1.900
+18. Villa de Vallecas;181. Casco Histórico de Vallecas;2021;1.927
+18. Villa de Vallecas;181. Casco Histórico de Vallecas;2022;2.205
+18. Villa de Vallecas;181. Casco Histórico de Vallecas (Ensanche de Vallecas - Valdecarros- La Gavia);2017;2.506
+18. Villa de Vallecas;181. Casco Histórico de Vallecas (Ensanche de Vallecas - Valdecarros- La Gavia);2018;2.774
+18. Villa de Vallecas;181. Casco Histórico de Vallecas (Ensanche de Vallecas - Valdecarros- La Gavia);2019;2.695
+18. Villa de Vallecas;181. Casco Histórico de Vallecas (Ensanche de Vallecas - Valdecarros- La Gavia);2020;2.772
+18. Villa de Vallecas;181. Casco Histórico de Vallecas (Ensanche de Vallecas - Valdecarros- La Gavia);2021;2.301
+18. Villa de Vallecas;181. Casco Histórico de Vallecas (Ensanche de Vallecas - Valdecarros- La Gavia);2022;2.994
+18. Villa de Vallecas;182. Santa Eugenia;2017;1.915
+18. Villa de Vallecas;182. Santa Eugenia;2018;2.143
+18. Villa de Vallecas;182. Santa Eugenia;2019;2.285
+18. Villa de Vallecas;182. Santa Eugenia;2020;2.115
+18. Villa de Vallecas;182. Santa Eugenia;2021;2.913
+18. Villa de Vallecas;182. Santa Eugenia;2022;2.237
+19. Vicálvaro;19. Vicálvaro;2017;1.938
+19. Vicálvaro;19. Vicálvaro;2018;2.227
+19. Vicálvaro;19. Vicálvaro;2019;2.355
+19. Vicálvaro;19. Vicálvaro;2020;2.318
+19. Vicálvaro;19. Vicálvaro;2021;2.413
+19. Vicálvaro;19. Vicálvaro;2022;2.708
+19. Vicálvaro;191. Casco Histórico de Vicálvaro;2017;-
+19. Vicálvaro;191. Casco Histórico de Vicálvaro;2018;-
+19. Vicálvaro;191. Casco Histórico de Vicálvaro;2019;2.145
+19. Vicálvaro;191. Casco Histórico de Vicálvaro;2020;2.067
+19. Vicálvaro;191. Casco Histórico de Vicálvaro;2021;2.073
+19. Vicálvaro;191. Casco Histórico de Vicálvaro;2022;2.478
+19. Vicálvaro;191. Casco Histórico de Vicálvaro (Valdebernardo - Valderribas);2017;2.432
+19. Vicálvaro;191. Casco Histórico de Vicálvaro (Valdebernardo - Valderribas);2018;-
+19. Vicálvaro;191. Casco Histórico de Vicálvaro (Valdebernardo - Valderribas);2019;2.895
+19. Vicálvaro;191. Casco Histórico de Vicálvaro (Valdebernardo - Valderribas);2020;2.975
+19. Vicálvaro;191. Casco Histórico de Vicálvaro (Valdebernardo - Valderribas);2021;3.000
+19. Vicálvaro;191. Casco Histórico de Vicálvaro (Valdebernardo - Valderribas);2022;3.225
+19. Vicálvaro;191. Casco Histórico de Vicálvaro (El Cañaveral - Los Berrocales);2017;-
+19. Vicálvaro;191. Casco Histórico de Vicálvaro (El Cañaveral - Los Berrocales);2018;-
+19. Vicálvaro;191. Casco Histórico de Vicálvaro (El Cañaveral - Los Berrocales);2019;2.420
+19. Vicálvaro;191. Casco Histórico de Vicálvaro (El Cañaveral - Los Berrocales);2020;2.413
+19. Vicálvaro;191. Casco Histórico de Vicálvaro (El Cañaveral - Los Berrocales);2021;2.878
+19. Vicálvaro;191. Casco Histórico de Vicálvaro (El Cañaveral - Los Berrocales);2022;..
+19. Vicálvaro;192. Ambroz;2017;1.611
+19. Vicálvaro;192. Ambroz;2018;1.956
+19. Vicálvaro;192. Ambroz;2019;2.092
+19. Vicálvaro;192. Ambroz;2020;2.027
+19. Vicálvaro;192. Ambroz;2021;2.032
+19. Vicálvaro;192. Ambroz;2022;3.073
+20. San Blas-Canillejas;20. San Blas-Canillejas;2017;2.489
+20. San Blas-Canillejas;20. San Blas-Canillejas;2018;2.595
+20. San Blas-Canillejas;20. San Blas-Canillejas;2019;2.488
+20. San Blas-Canillejas;20. San Blas-Canillejas;2020;2.558
+20. San Blas-Canillejas;20. San Blas-Canillejas;2021;2.596
+20. San Blas-Canillejas;20. San Blas-Canillejas;2022;2.776
+20. San Blas-Canillejas;201. Simancas;2017;2.308
+20. San Blas-Canillejas;201. Simancas;2018;2.511
+20. San Blas-Canillejas;201. Simancas;2019;2.600
+20. San Blas-Canillejas;201. Simancas;2020;2.632
+20. San Blas-Canillejas;201. Simancas;2021;2.620
+20. San Blas-Canillejas;201. Simancas;2022;2.898
+20. San Blas-Canillejas;202. Hellín;2017;-
+20. San Blas-Canillejas;202. Hellín;2018;-
+20. San Blas-Canillejas;202. Hellín;2019;1.925
+20. San Blas-Canillejas;202. Hellín;2020;1.904
+20. San Blas-Canillejas;202. Hellín;2021;2.007
+20. San Blas-Canillejas;202. Hellín;2022;2.159
+20. San Blas-Canillejas;203. Amposta;2017;-
+20. San Blas-Canillejas;203. Amposta;2018;-
+20. San Blas-Canillejas;203. Amposta;2019;2.073
+20. San Blas-Canillejas;203. Amposta;2020;1.880
+20. San Blas-Canillejas;203. Amposta;2021;1.851
+20. San Blas-Canillejas;203. Amposta;2022;2.095
+20. San Blas-Canillejas;204. Arcos;2017;1.817
+20. San Blas-Canillejas;204. Arcos;2018;2.084
+20. San Blas-Canillejas;204. Arcos;2019;2.130
+20. San Blas-Canillejas;204. Arcos;2020;2.181
+20. San Blas-Canillejas;204. Arcos;2021;2.064
+20. San Blas-Canillejas;204. Arcos;2022;2.243
+20. San Blas-Canillejas;205. Rosas;2017;2.854
+20. San Blas-Canillejas;205. Rosas;2018;2.993
+20. San Blas-Canillejas;205. Rosas;2019;3.121
+20. San Blas-Canillejas;205. Rosas;2020;2.942
+20. San Blas-Canillejas;205. Rosas;2021;3.332
+20. San Blas-Canillejas;205. Rosas;2022;3.522
+20. San Blas-Canillejas;206. Rejas;2017;2.920
+20. San Blas-Canillejas;206. Rejas;2018;3.133
+20. San Blas-Canillejas;206. Rejas;2019;3.022
+20. San Blas-Canillejas;206. Rejas;2020;3.069
+20. San Blas-Canillejas;206. Rejas;2021;3.128
+20. San Blas-Canillejas;206. Rejas;2022;3.141
+20. San Blas-Canillejas;207. Canillejas;2017;2.033
+20. San Blas-Canillejas;207. Canillejas;2018;2.100
+20. San Blas-Canillejas;207. Canillejas;2019;2.360
+20. San Blas-Canillejas;207. Canillejas;2020;2.352
+20. San Blas-Canillejas;207. Canillejas;2021;2.355
+20. San Blas-Canillejas;207. Canillejas;2022;2.531
+20. San Blas-Canillejas;208. Salvador;2017;3.265
+20. San Blas-Canillejas;208. Salvador;2018;-
+20. San Blas-Canillejas;208. Salvador;2019;3.074
+20. San Blas-Canillejas;208. Salvador;2020;3.422
+20. San Blas-Canillejas;208. Salvador;2021;3.462
+20. San Blas-Canillejas;208. Salvador;2022;3.437
+21. Barajas;21. Barajas;2017;2.993
+21. Barajas;21. Barajas;2018;3.242
+21. Barajas;21. Barajas;2019;3.203
+21. Barajas;21. Barajas;2020;3.147
+21. Barajas;21. Barajas;2021;3.360
+21. Barajas;21. Barajas;2022;3.414
+21. Barajas;211. Alameda de Osuna;2017;2.884
+21. Barajas;211. Alameda de Osuna;2018;3.185
+21. Barajas;211. Alameda de Osuna;2019;3.273
+21. Barajas;211. Alameda de Osuna;2020;3.376
+21. Barajas;211. Alameda de Osuna;2021;3.542
+21. Barajas;211. Alameda de Osuna;2022;3.628
+21. Barajas;212. Aeropuerto;2017;-
+21. Barajas;212. Aeropuerto;2018;-
+21. Barajas;212. Aeropuerto;2019;-
+21. Barajas;212. Aeropuerto;2020;-
+21. Barajas;212. Aeropuerto;2021;-
+21. Barajas;212. Aeropuerto;2022;..
+21. Barajas;213. Casco Histórico de Barajas;2017;-
+21. Barajas;213. Casco Histórico de Barajas;2018;-
+21. Barajas;213. Casco Histórico de Barajas;2019;3.104
+21. Barajas;213. Casco Histórico de Barajas;2020;2.749
+21. Barajas;213. Casco Histórico de Barajas;2021;2.973
+21. Barajas;213. Casco Histórico de Barajas;2022;2.992
+21. Barajas;214. Timón;2017;-
+21. Barajas;214. Timón;2018;-
+21. Barajas;214. Timón;2019;3.088
+21. Barajas;214. Timón;2020;3.013
+21. Barajas;214. Timón;2021;3.013
+21. Barajas;214. Timón;2022;3.164
+21. Barajas;215. Corralejos;2017;-
+21. Barajas;215. Corralejos;2018;-
+21. Barajas;215. Corralejos;2019;3.476
+21. Barajas;215. Corralejos;2020;3.454
+21. Barajas;215. Corralejos;2021;3.688
+21. Barajas;215. Corralejos;2022;3.742

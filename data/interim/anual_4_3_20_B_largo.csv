@@ -1,0 +1,967 @@
+anio,id_serie,nivel,id_distrito,nombre_distrito,id_barrio,nombre_barrio,categoria,valor,repetido_anio_previo,valor_repetido_otro_anio
+2017,B011,barrio,01,Centro,011,Palacio,Precio vivienda (€/m2),4474.0,False,False
+2018,B011,barrio,01,Centro,011,Palacio,Precio vivienda (€/m2),4873.0,False,False
+2019,B011,barrio,01,Centro,011,Palacio,Precio vivienda (€/m2),4852.0,False,False
+2020,B011,barrio,01,Centro,011,Palacio,Precio vivienda (€/m2),4703.0,False,False
+2021,B011,barrio,01,Centro,011,Palacio,Precio vivienda (€/m2),4714.0,False,False
+2022,B011,barrio,01,Centro,011,Palacio,Precio vivienda (€/m2),5029.0,False,False
+2017,B012,barrio,01,Centro,012,Embajadores,Precio vivienda (€/m2),4017.0,False,False
+2018,B012,barrio,01,Centro,012,Embajadores,Precio vivienda (€/m2),4239.0,False,False
+2019,B012,barrio,01,Centro,012,Embajadores,Precio vivienda (€/m2),4479.0,False,False
+2020,B012,barrio,01,Centro,012,Embajadores,Precio vivienda (€/m2),4180.0,False,False
+2021,B012,barrio,01,Centro,012,Embajadores,Precio vivienda (€/m2),4231.0,False,False
+2022,B012,barrio,01,Centro,012,Embajadores,Precio vivienda (€/m2),4333.0,False,False
+2017,B013,barrio,01,Centro,013,Cortes,Precio vivienda (€/m2),4842.0,False,False
+2018,B013,barrio,01,Centro,013,Cortes,Precio vivienda (€/m2),5106.0,False,False
+2019,B013,barrio,01,Centro,013,Cortes,Precio vivienda (€/m2),5272.0,False,False
+2020,B013,barrio,01,Centro,013,Cortes,Precio vivienda (€/m2),5206.0,False,False
+2021,B013,barrio,01,Centro,013,Cortes,Precio vivienda (€/m2),5041.0,False,False
+2022,B013,barrio,01,Centro,013,Cortes,Precio vivienda (€/m2),6033.0,False,False
+2017,B014,barrio,01,Centro,014,Justicia,Precio vivienda (€/m2),5252.0,False,False
+2018,B014,barrio,01,Centro,014,Justicia,Precio vivienda (€/m2),5989.0,False,False
+2019,B014,barrio,01,Centro,014,Justicia,Precio vivienda (€/m2),5893.0,False,False
+2020,B014,barrio,01,Centro,014,Justicia,Precio vivienda (€/m2),5641.0,False,False
+2021,B014,barrio,01,Centro,014,Justicia,Precio vivienda (€/m2),5773.0,False,False
+2022,B014,barrio,01,Centro,014,Justicia,Precio vivienda (€/m2),5873.0,False,False
+2017,B015,barrio,01,Centro,015,Universidad,Precio vivienda (€/m2),4639.0,False,False
+2018,B015,barrio,01,Centro,015,Universidad,Precio vivienda (€/m2),5068.0,False,False
+2019,B015,barrio,01,Centro,015,Universidad,Precio vivienda (€/m2),5282.0,False,False
+2020,B015,barrio,01,Centro,015,Universidad,Precio vivienda (€/m2),5019.0,False,False
+2021,B015,barrio,01,Centro,015,Universidad,Precio vivienda (€/m2),5144.0,False,False
+2022,B015,barrio,01,Centro,015,Universidad,Precio vivienda (€/m2),5473.0,False,False
+2017,B016,barrio,01,Centro,016,Sol,Precio vivienda (€/m2),5027.0,False,False
+2018,B016,barrio,01,Centro,016,Sol,Precio vivienda (€/m2),5263.0,False,False
+2019,B016,barrio,01,Centro,016,Sol,Precio vivienda (€/m2),5110.0,False,False
+2020,B016,barrio,01,Centro,016,Sol,Precio vivienda (€/m2),5071.0,False,False
+2021,B016,barrio,01,Centro,016,Sol,Precio vivienda (€/m2),4769.0,False,False
+2022,B016,barrio,01,Centro,016,Sol,Precio vivienda (€/m2),6045.0,False,False
+2017,B021,barrio,02,Arganzuela,021,Imperial,Precio vivienda (€/m2),3382.0,False,False
+2018,B021,barrio,02,Arganzuela,021,Imperial,Precio vivienda (€/m2),3896.0,False,False
+2019,B021,barrio,02,Arganzuela,021,Imperial,Precio vivienda (€/m2),3922.0,False,False
+2020,B021,barrio,02,Arganzuela,021,Imperial,Precio vivienda (€/m2),3895.0,False,False
+2021,B021,barrio,02,Arganzuela,021,Imperial,Precio vivienda (€/m2),4359.0,False,False
+2022,B021,barrio,02,Arganzuela,021,Imperial,Precio vivienda (€/m2),4346.0,False,False
+2017,B022,barrio,02,Arganzuela,022,Acacias,Precio vivienda (€/m2),3724.0,False,False
+2018,B022,barrio,02,Arganzuela,022,Acacias,Precio vivienda (€/m2),4046.0,False,False
+2019,B022,barrio,02,Arganzuela,022,Acacias,Precio vivienda (€/m2),4188.0,False,False
+2020,B022,barrio,02,Arganzuela,022,Acacias,Precio vivienda (€/m2),4015.0,False,False
+2021,B022,barrio,02,Arganzuela,022,Acacias,Precio vivienda (€/m2),4081.0,False,False
+2022,B022,barrio,02,Arganzuela,022,Acacias,Precio vivienda (€/m2),4533.0,False,False
+2017,B023,barrio,02,Arganzuela,023,Chopera,Precio vivienda (€/m2),3340.0,False,False
+2018,B023,barrio,02,Arganzuela,023,Chopera,Precio vivienda (€/m2),3727.0,False,False
+2019,B023,barrio,02,Arganzuela,023,Chopera,Precio vivienda (€/m2),3625.0,False,False
+2020,B023,barrio,02,Arganzuela,023,Chopera,Precio vivienda (€/m2),3598.0,False,False
+2021,B023,barrio,02,Arganzuela,023,Chopera,Precio vivienda (€/m2),3738.0,False,False
+2022,B023,barrio,02,Arganzuela,023,Chopera,Precio vivienda (€/m2),3950.0,False,False
+2017,B024,barrio,02,Arganzuela,024,Legazpi,Precio vivienda (€/m2),,False,False
+2018,B024,barrio,02,Arganzuela,024,Legazpi,Precio vivienda (€/m2),4263.0,False,False
+2019,B024,barrio,02,Arganzuela,024,Legazpi,Precio vivienda (€/m2),4394.0,False,False
+2020,B024,barrio,02,Arganzuela,024,Legazpi,Precio vivienda (€/m2),4242.0,False,False
+2021,B024,barrio,02,Arganzuela,024,Legazpi,Precio vivienda (€/m2),4539.0,False,False
+2022,B024,barrio,02,Arganzuela,024,Legazpi,Precio vivienda (€/m2),4895.0,False,False
+2017,B025,barrio,02,Arganzuela,025,Delicias,Precio vivienda (€/m2),3566.0,False,False
+2018,B025,barrio,02,Arganzuela,025,Delicias,Precio vivienda (€/m2),3777.0,False,False
+2019,B025,barrio,02,Arganzuela,025,Delicias,Precio vivienda (€/m2),3904.0,False,False
+2020,B025,barrio,02,Arganzuela,025,Delicias,Precio vivienda (€/m2),3864.0,False,False
+2021,B025,barrio,02,Arganzuela,025,Delicias,Precio vivienda (€/m2),3949.0,False,False
+2022,B025,barrio,02,Arganzuela,025,Delicias,Precio vivienda (€/m2),4229.0,False,False
+2017,B026,barrio,02,Arganzuela,026,Palos de la Frontera,Precio vivienda (€/m2),3565.0,False,False
+2018,B026,barrio,02,Arganzuela,026,Palos de la Frontera,Precio vivienda (€/m2),3948.0,False,False
+2019,B026,barrio,02,Arganzuela,026,Palos de la Frontera,Precio vivienda (€/m2),3943.0,False,False
+2020,B026,barrio,02,Arganzuela,026,Palos de la Frontera,Precio vivienda (€/m2),3784.0,False,False
+2021,B026,barrio,02,Arganzuela,026,Palos de la Frontera,Precio vivienda (€/m2),3931.0,False,False
+2022,B026,barrio,02,Arganzuela,026,Palos de la Frontera,Precio vivienda (€/m2),4316.0,False,False
+2017,B027,barrio,02,Arganzuela,027,Atocha,Precio vivienda (€/m2),,False,False
+2018,B027,barrio,02,Arganzuela,027,Atocha,Precio vivienda (€/m2),,False,False
+2019,B027,barrio,02,Arganzuela,027,Atocha,Precio vivienda (€/m2),,False,False
+2020,B027,barrio,02,Arganzuela,027,Atocha,Precio vivienda (€/m2),,False,False
+2021,B027,barrio,02,Arganzuela,027,Atocha,Precio vivienda (€/m2),,False,False
+2022,B027,barrio,02,Arganzuela,027,Atocha,Precio vivienda (€/m2),,False,False
+2017,B031,barrio,03,Retiro,031,Pacífico,Precio vivienda (€/m2),3555.0,False,False
+2018,B031,barrio,03,Retiro,031,Pacífico,Precio vivienda (€/m2),4059.0,False,False
+2019,B031,barrio,03,Retiro,031,Pacífico,Precio vivienda (€/m2),4149.0,False,False
+2020,B031,barrio,03,Retiro,031,Pacífico,Precio vivienda (€/m2),4039.0,False,False
+2021,B031,barrio,03,Retiro,031,Pacífico,Precio vivienda (€/m2),4194.0,False,False
+2022,B031,barrio,03,Retiro,031,Pacífico,Precio vivienda (€/m2),4429.0,False,False
+2017,B032,barrio,03,Retiro,032,Adelfas,Precio vivienda (€/m2),3621.0,False,False
+2018,B032,barrio,03,Retiro,032,Adelfas,Precio vivienda (€/m2),4074.0,False,False
+2019,B032,barrio,03,Retiro,032,Adelfas,Precio vivienda (€/m2),4213.0,False,False
+2020,B032,barrio,03,Retiro,032,Adelfas,Precio vivienda (€/m2),4041.0,False,False
+2021,B032,barrio,03,Retiro,032,Adelfas,Precio vivienda (€/m2),4079.0,False,False
+2022,B032,barrio,03,Retiro,032,Adelfas,Precio vivienda (€/m2),4355.0,False,False
+2017,B033,barrio,03,Retiro,033,Estrella,Precio vivienda (€/m2),3662.0,False,False
+2018,B033,barrio,03,Retiro,033,Estrella,Precio vivienda (€/m2),4024.0,False,False
+2019,B033,barrio,03,Retiro,033,Estrella,Precio vivienda (€/m2),4155.0,False,False
+2020,B033,barrio,03,Retiro,033,Estrella,Precio vivienda (€/m2),3989.0,False,False
+2021,B033,barrio,03,Retiro,033,Estrella,Precio vivienda (€/m2),4250.0,False,False
+2022,B033,barrio,03,Retiro,033,Estrella,Precio vivienda (€/m2),4423.0,False,False
+2017,B034,barrio,03,Retiro,034,Ibiza,Precio vivienda (€/m2),4884.0,False,False
+2018,B034,barrio,03,Retiro,034,Ibiza,Precio vivienda (€/m2),5226.0,False,False
+2019,B034,barrio,03,Retiro,034,Ibiza,Precio vivienda (€/m2),5433.0,False,False
+2020,B034,barrio,03,Retiro,034,Ibiza,Precio vivienda (€/m2),5227.0,False,False
+2021,B034,barrio,03,Retiro,034,Ibiza,Precio vivienda (€/m2),5358.0,False,False
+2022,B034,barrio,03,Retiro,034,Ibiza,Precio vivienda (€/m2),6055.0,False,False
+2017,B035,barrio,03,Retiro,035,Los Jerónimos,Precio vivienda (€/m2),6106.0,False,False
+2018,B035,barrio,03,Retiro,035,Los Jerónimos,Precio vivienda (€/m2),6315.0,False,False
+2019,B035,barrio,03,Retiro,035,Los Jerónimos,Precio vivienda (€/m2),6741.0,False,False
+2020,B035,barrio,03,Retiro,035,Los Jerónimos,Precio vivienda (€/m2),7012.0,False,False
+2021,B035,barrio,03,Retiro,035,Los Jerónimos,Precio vivienda (€/m2),7016.0,False,False
+2022,B035,barrio,03,Retiro,035,Los Jerónimos,Precio vivienda (€/m2),7576.0,False,False
+2017,B036,barrio,03,Retiro,036,Niño Jesús,Precio vivienda (€/m2),3983.0,False,False
+2018,B036,barrio,03,Retiro,036,Niño Jesús,Precio vivienda (€/m2),4463.0,False,False
+2019,B036,barrio,03,Retiro,036,Niño Jesús,Precio vivienda (€/m2),4792.0,False,False
+2020,B036,barrio,03,Retiro,036,Niño Jesús,Precio vivienda (€/m2),4673.0,False,False
+2021,B036,barrio,03,Retiro,036,Niño Jesús,Precio vivienda (€/m2),4965.0,False,False
+2022,B036,barrio,03,Retiro,036,Niño Jesús,Precio vivienda (€/m2),5055.0,False,False
+2017,B041,barrio,04,Salamanca,041,Recoletos,Precio vivienda (€/m2),7054.0,False,False
+2018,B041,barrio,04,Salamanca,041,Recoletos,Precio vivienda (€/m2),7931.0,False,False
+2019,B041,barrio,04,Salamanca,041,Recoletos,Precio vivienda (€/m2),8441.0,False,False
+2020,B041,barrio,04,Salamanca,041,Recoletos,Precio vivienda (€/m2),8429.0,False,False
+2021,B041,barrio,04,Salamanca,041,Recoletos,Precio vivienda (€/m2),8335.0,False,False
+2022,B041,barrio,04,Salamanca,041,Recoletos,Precio vivienda (€/m2),9000.0,False,False
+2017,B042,barrio,04,Salamanca,042,Goya,Precio vivienda (€/m2),5385.0,False,False
+2018,B042,barrio,04,Salamanca,042,Goya,Precio vivienda (€/m2),5652.0,False,False
+2019,B042,barrio,04,Salamanca,042,Goya,Precio vivienda (€/m2),5875.0,False,False
+2020,B042,barrio,04,Salamanca,042,Goya,Precio vivienda (€/m2),5556.0,False,False
+2021,B042,barrio,04,Salamanca,042,Goya,Precio vivienda (€/m2),5805.0,False,False
+2022,B042,barrio,04,Salamanca,042,Goya,Precio vivienda (€/m2),6842.0,False,False
+2017,B043,barrio,04,Salamanca,043,Fuente del Berro,Precio vivienda (€/m2),3793.0,False,False
+2018,B043,barrio,04,Salamanca,043,Fuente del Berro,Precio vivienda (€/m2),4275.0,False,False
+2019,B043,barrio,04,Salamanca,043,Fuente del Berro,Precio vivienda (€/m2),4474.0,False,False
+2020,B043,barrio,04,Salamanca,043,Fuente del Berro,Precio vivienda (€/m2),4524.0,False,False
+2021,B043,barrio,04,Salamanca,043,Fuente del Berro,Precio vivienda (€/m2),4527.0,False,False
+2022,B043,barrio,04,Salamanca,043,Fuente del Berro,Precio vivienda (€/m2),4986.0,False,False
+2017,B044,barrio,04,Salamanca,044,Guindalera,Precio vivienda (€/m2),3640.0,False,False
+2018,B044,barrio,04,Salamanca,044,Guindalera,Precio vivienda (€/m2),4267.0,False,False
+2019,B044,barrio,04,Salamanca,044,Guindalera,Precio vivienda (€/m2),4280.0,False,False
+2020,B044,barrio,04,Salamanca,044,Guindalera,Precio vivienda (€/m2),4092.0,False,False
+2021,B044,barrio,04,Salamanca,044,Guindalera,Precio vivienda (€/m2),4182.0,False,False
+2022,B044,barrio,04,Salamanca,044,Guindalera,Precio vivienda (€/m2),4503.0,False,False
+2017,B045,barrio,04,Salamanca,045,Lista,Precio vivienda (€/m2),4835.0,False,False
+2018,B045,barrio,04,Salamanca,045,Lista,Precio vivienda (€/m2),5498.0,False,False
+2019,B045,barrio,04,Salamanca,045,Lista,Precio vivienda (€/m2),5713.0,False,False
+2020,B045,barrio,04,Salamanca,045,Lista,Precio vivienda (€/m2),5810.0,False,False
+2021,B045,barrio,04,Salamanca,045,Lista,Precio vivienda (€/m2),5922.0,False,False
+2022,B045,barrio,04,Salamanca,045,Lista,Precio vivienda (€/m2),6679.0,False,False
+2017,B046,barrio,04,Salamanca,046,Castellana,Precio vivienda (€/m2),6448.0,False,False
+2018,B046,barrio,04,Salamanca,046,Castellana,Precio vivienda (€/m2),6922.0,False,False
+2019,B046,barrio,04,Salamanca,046,Castellana,Precio vivienda (€/m2),7118.0,False,False
+2020,B046,barrio,04,Salamanca,046,Castellana,Precio vivienda (€/m2),6935.0,False,False
+2021,B046,barrio,04,Salamanca,046,Castellana,Precio vivienda (€/m2),6919.0,False,False
+2022,B046,barrio,04,Salamanca,046,Castellana,Precio vivienda (€/m2),7957.0,False,False
+2017,B051,barrio,05,Chamartín,051,El Viso,Precio vivienda (€/m2),5241.0,False,False
+2018,B051,barrio,05,Chamartín,051,El Viso,Precio vivienda (€/m2),5813.0,False,False
+2019,B051,barrio,05,Chamartín,051,El Viso,Precio vivienda (€/m2),6263.0,False,False
+2020,B051,barrio,05,Chamartín,051,El Viso,Precio vivienda (€/m2),6025.0,False,False
+2021,B051,barrio,05,Chamartín,051,El Viso,Precio vivienda (€/m2),6485.0,False,False
+2022,B051,barrio,05,Chamartín,051,El Viso,Precio vivienda (€/m2),6993.0,False,False
+2017,B052,barrio,05,Chamartín,052,Prosperidad,Precio vivienda (€/m2),3730.0,False,False
+2018,B052,barrio,05,Chamartín,052,Prosperidad,Precio vivienda (€/m2),4344.0,False,False
+2019,B052,barrio,05,Chamartín,052,Prosperidad,Precio vivienda (€/m2),4288.0,False,False
+2020,B052,barrio,05,Chamartín,052,Prosperidad,Precio vivienda (€/m2),4177.0,False,False
+2021,B052,barrio,05,Chamartín,052,Prosperidad,Precio vivienda (€/m2),4375.0,False,False
+2022,B052,barrio,05,Chamartín,052,Prosperidad,Precio vivienda (€/m2),4583.0,False,False
+2017,B053,barrio,05,Chamartín,053,Ciudad Jardín,Precio vivienda (€/m2),3924.0,False,False
+2018,B053,barrio,05,Chamartín,053,Ciudad Jardín,Precio vivienda (€/m2),4321.0,False,False
+2019,B053,barrio,05,Chamartín,053,Ciudad Jardín,Precio vivienda (€/m2),4563.0,False,False
+2020,B053,barrio,05,Chamartín,053,Ciudad Jardín,Precio vivienda (€/m2),4388.0,False,False
+2021,B053,barrio,05,Chamartín,053,Ciudad Jardín,Precio vivienda (€/m2),4617.0,False,False
+2022,B053,barrio,05,Chamartín,053,Ciudad Jardín,Precio vivienda (€/m2),5059.0,False,False
+2017,B054,barrio,05,Chamartín,054,Hispanoamérica,Precio vivienda (€/m2),4473.0,False,False
+2018,B054,barrio,05,Chamartín,054,Hispanoamérica,Precio vivienda (€/m2),5024.0,False,False
+2019,B054,barrio,05,Chamartín,054,Hispanoamérica,Precio vivienda (€/m2),5173.0,False,False
+2020,B054,barrio,05,Chamartín,054,Hispanoamérica,Precio vivienda (€/m2),5060.0,False,False
+2021,B054,barrio,05,Chamartín,054,Hispanoamérica,Precio vivienda (€/m2),5400.0,False,False
+2022,B054,barrio,05,Chamartín,054,Hispanoamérica,Precio vivienda (€/m2),5453.0,False,False
+2017,B055,barrio,05,Chamartín,055,Nueva España,Precio vivienda (€/m2),4929.0,False,False
+2018,B055,barrio,05,Chamartín,055,Nueva España,Precio vivienda (€/m2),5204.0,False,False
+2019,B055,barrio,05,Chamartín,055,Nueva España,Precio vivienda (€/m2),5296.0,False,False
+2020,B055,barrio,05,Chamartín,055,Nueva España,Precio vivienda (€/m2),5491.0,False,False
+2021,B055,barrio,05,Chamartín,055,Nueva España,Precio vivienda (€/m2),5866.0,False,False
+2022,B055,barrio,05,Chamartín,055,Nueva España,Precio vivienda (€/m2),6090.0,False,False
+2017,B056,barrio,05,Chamartín,056,Castilla,Precio vivienda (€/m2),3590.0,False,False
+2018,B056,barrio,05,Chamartín,056,Castilla,Precio vivienda (€/m2),4313.0,False,False
+2019,B056,barrio,05,Chamartín,056,Castilla,Precio vivienda (€/m2),4376.0,False,False
+2020,B056,barrio,05,Chamartín,056,Castilla,Precio vivienda (€/m2),4103.0,False,False
+2021,B056,barrio,05,Chamartín,056,Castilla,Precio vivienda (€/m2),4332.0,False,False
+2022,B056,barrio,05,Chamartín,056,Castilla,Precio vivienda (€/m2),4471.0,False,False
+2017,B061,barrio,06,Tetuán,061,Bellas Vistas,Precio vivienda (€/m2),2753.0,False,False
+2018,B061,barrio,06,Tetuán,061,Bellas Vistas,Precio vivienda (€/m2),3354.0,False,False
+2019,B061,barrio,06,Tetuán,061,Bellas Vistas,Precio vivienda (€/m2),3365.0,False,False
+2020,B061,barrio,06,Tetuán,061,Bellas Vistas,Precio vivienda (€/m2),3575.0,False,False
+2021,B061,barrio,06,Tetuán,061,Bellas Vistas,Precio vivienda (€/m2),3358.0,False,False
+2022,B061,barrio,06,Tetuán,061,Bellas Vistas,Precio vivienda (€/m2),3838.0,False,False
+2017,B062,barrio,06,Tetuán,062,Cuatro Caminos,Precio vivienda (€/m2),3841.0,False,False
+2018,B062,barrio,06,Tetuán,062,Cuatro Caminos,Precio vivienda (€/m2),4115.0,False,False
+2019,B062,barrio,06,Tetuán,062,Cuatro Caminos,Precio vivienda (€/m2),4362.0,False,False
+2020,B062,barrio,06,Tetuán,062,Cuatro Caminos,Precio vivienda (€/m2),4107.0,False,False
+2021,B062,barrio,06,Tetuán,062,Cuatro Caminos,Precio vivienda (€/m2),4426.0,False,False
+2022,B062,barrio,06,Tetuán,062,Cuatro Caminos,Precio vivienda (€/m2),4734.0,False,False
+2017,B063,barrio,06,Tetuán,063,Castillejos,Precio vivienda (€/m2),3745.0,False,False
+2018,B063,barrio,06,Tetuán,063,Castillejos,Precio vivienda (€/m2),4172.0,False,False
+2019,B063,barrio,06,Tetuán,063,Castillejos,Precio vivienda (€/m2),4252.0,False,False
+2020,B063,barrio,06,Tetuán,063,Castillejos,Precio vivienda (€/m2),4323.0,False,False
+2021,B063,barrio,06,Tetuán,063,Castillejos,Precio vivienda (€/m2),4416.0,False,False
+2022,B063,barrio,06,Tetuán,063,Castillejos,Precio vivienda (€/m2),4987.0,False,False
+2017,B064,barrio,06,Tetuán,064,Almenara,Precio vivienda (€/m2),2729.0,False,False
+2018,B064,barrio,06,Tetuán,064,Almenara,Precio vivienda (€/m2),3311.0,False,False
+2019,B064,barrio,06,Tetuán,064,Almenara,Precio vivienda (€/m2),3419.0,False,False
+2020,B064,barrio,06,Tetuán,064,Almenara,Precio vivienda (€/m2),3427.0,False,False
+2021,B064,barrio,06,Tetuán,064,Almenara,Precio vivienda (€/m2),3317.0,False,False
+2022,B064,barrio,06,Tetuán,064,Almenara,Precio vivienda (€/m2),3970.0,False,False
+2017,B065,barrio,06,Tetuán,065,Valdeacederas,Precio vivienda (€/m2),2541.0,False,False
+2018,B065,barrio,06,Tetuán,065,Valdeacederas,Precio vivienda (€/m2),3034.0,False,False
+2019,B065,barrio,06,Tetuán,065,Valdeacederas,Precio vivienda (€/m2),3099.0,False,False
+2020,B065,barrio,06,Tetuán,065,Valdeacederas,Precio vivienda (€/m2),3230.0,False,False
+2021,B065,barrio,06,Tetuán,065,Valdeacederas,Precio vivienda (€/m2),3301.0,False,False
+2022,B065,barrio,06,Tetuán,065,Valdeacederas,Precio vivienda (€/m2),3564.0,False,False
+2017,B066,barrio,06,Tetuán,066,Berruguete,Precio vivienda (€/m2),2712.0,False,False
+2018,B066,barrio,06,Tetuán,066,Berruguete,Precio vivienda (€/m2),2982.0,False,False
+2019,B066,barrio,06,Tetuán,066,Berruguete,Precio vivienda (€/m2),3263.0,False,False
+2020,B066,barrio,06,Tetuán,066,Berruguete,Precio vivienda (€/m2),3330.0,False,False
+2021,B066,barrio,06,Tetuán,066,Berruguete,Precio vivienda (€/m2),3262.0,False,False
+2022,B066,barrio,06,Tetuán,066,Berruguete,Precio vivienda (€/m2),3447.0,False,False
+2017,B071,barrio,07,Chamberí,071,Gaztambide,Precio vivienda (€/m2),3929.0,False,False
+2018,B071,barrio,07,Chamberí,071,Gaztambide,Precio vivienda (€/m2),4664.0,False,False
+2019,B071,barrio,07,Chamberí,071,Gaztambide,Precio vivienda (€/m2),4894.0,False,False
+2020,B071,barrio,07,Chamberí,071,Gaztambide,Precio vivienda (€/m2),4706.0,False,False
+2021,B071,barrio,07,Chamberí,071,Gaztambide,Precio vivienda (€/m2),4582.0,False,False
+2022,B071,barrio,07,Chamberí,071,Gaztambide,Precio vivienda (€/m2),5086.0,False,False
+2017,B072,barrio,07,Chamberí,072,Arapiles,Precio vivienda (€/m2),4530.0,False,False
+2018,B072,barrio,07,Chamberí,072,Arapiles,Precio vivienda (€/m2),4855.0,False,False
+2019,B072,barrio,07,Chamberí,072,Arapiles,Precio vivienda (€/m2),4996.0,False,False
+2020,B072,barrio,07,Chamberí,072,Arapiles,Precio vivienda (€/m2),4991.0,False,False
+2021,B072,barrio,07,Chamberí,072,Arapiles,Precio vivienda (€/m2),5087.0,False,False
+2022,B072,barrio,07,Chamberí,072,Arapiles,Precio vivienda (€/m2),5262.0,False,False
+2017,B073,barrio,07,Chamberí,073,Trafalgar,Precio vivienda (€/m2),4855.0,False,False
+2018,B073,barrio,07,Chamberí,073,Trafalgar,Precio vivienda (€/m2),5387.0,False,False
+2019,B073,barrio,07,Chamberí,073,Trafalgar,Precio vivienda (€/m2),5569.0,False,False
+2020,B073,barrio,07,Chamberí,073,Trafalgar,Precio vivienda (€/m2),5543.0,False,False
+2021,B073,barrio,07,Chamberí,073,Trafalgar,Precio vivienda (€/m2),5402.0,False,False
+2022,B073,barrio,07,Chamberí,073,Trafalgar,Precio vivienda (€/m2),6029.0,False,False
+2017,B074,barrio,07,Chamberí,074,Almagro,Precio vivienda (€/m2),5676.0,False,False
+2018,B074,barrio,07,Chamberí,074,Almagro,Precio vivienda (€/m2),6175.0,False,False
+2019,B074,barrio,07,Chamberí,074,Almagro,Precio vivienda (€/m2),6728.0,False,False
+2020,B074,barrio,07,Chamberí,074,Almagro,Precio vivienda (€/m2),6462.0,False,False
+2021,B074,barrio,07,Chamberí,074,Almagro,Precio vivienda (€/m2),6451.0,False,False
+2022,B074,barrio,07,Chamberí,074,Almagro,Precio vivienda (€/m2),6829.0,False,False
+2017,B075,barrio,07,Chamberí,075,Ríos Rosas,Precio vivienda (€/m2),4726.0,False,False
+2018,B075,barrio,07,Chamberí,075,Ríos Rosas,Precio vivienda (€/m2),5044.0,False,False
+2019,B075,barrio,07,Chamberí,075,Ríos Rosas,Precio vivienda (€/m2),5001.0,False,False
+2020,B075,barrio,07,Chamberí,075,Ríos Rosas,Precio vivienda (€/m2),5143.0,False,False
+2021,B075,barrio,07,Chamberí,075,Ríos Rosas,Precio vivienda (€/m2),5301.0,False,False
+2022,B075,barrio,07,Chamberí,075,Ríos Rosas,Precio vivienda (€/m2),5788.0,False,False
+2017,B076,barrio,07,Chamberí,076,Vallehermoso,Precio vivienda (€/m2),4169.0,False,False
+2018,B076,barrio,07,Chamberí,076,Vallehermoso,Precio vivienda (€/m2),4341.0,False,False
+2019,B076,barrio,07,Chamberí,076,Vallehermoso,Precio vivienda (€/m2),4544.0,False,False
+2020,B076,barrio,07,Chamberí,076,Vallehermoso,Precio vivienda (€/m2),4950.0,False,False
+2021,B076,barrio,07,Chamberí,076,Vallehermoso,Precio vivienda (€/m2),5075.0,False,False
+2022,B076,barrio,07,Chamberí,076,Vallehermoso,Precio vivienda (€/m2),5367.0,False,False
+2017,B081,barrio,08,Fuencarral-El Pardo,081,El Pardo,Precio vivienda (€/m2),,False,False
+2018,B081,barrio,08,Fuencarral-El Pardo,081,El Pardo,Precio vivienda (€/m2),,False,False
+2019,B081,barrio,08,Fuencarral-El Pardo,081,El Pardo,Precio vivienda (€/m2),,False,False
+2020,B081,barrio,08,Fuencarral-El Pardo,081,El Pardo,Precio vivienda (€/m2),,False,False
+2021,B081,barrio,08,Fuencarral-El Pardo,081,El Pardo,Precio vivienda (€/m2),,False,False
+2022,B081,barrio,08,Fuencarral-El Pardo,081,El Pardo,Precio vivienda (€/m2),,False,False
+2017,B082,barrio,08,Fuencarral-El Pardo,082,Fuentelarreina,Precio vivienda (€/m2),,False,False
+2018,B082,barrio,08,Fuencarral-El Pardo,082,Fuentelarreina,Precio vivienda (€/m2),,False,False
+2019,B082,barrio,08,Fuencarral-El Pardo,082,Fuentelarreina,Precio vivienda (€/m2),3439.0,False,True
+2020,B082,barrio,08,Fuencarral-El Pardo,082,Fuentelarreina,Precio vivienda (€/m2),3349.0,False,False
+2021,B082,barrio,08,Fuencarral-El Pardo,082,Fuentelarreina,Precio vivienda (€/m2),3439.0,False,True
+2022,B082,barrio,08,Fuencarral-El Pardo,082,Fuentelarreina,Precio vivienda (€/m2),3833.0,False,False
+2017,B083,barrio,08,Fuencarral-El Pardo,083,Peñagrande,Precio vivienda (€/m2),3341.0,False,False
+2018,B083,barrio,08,Fuencarral-El Pardo,083,Peñagrande,Precio vivienda (€/m2),3412.0,False,False
+2019,B083,barrio,08,Fuencarral-El Pardo,083,Peñagrande,Precio vivienda (€/m2),3283.0,False,False
+2020,B083,barrio,08,Fuencarral-El Pardo,083,Peñagrande,Precio vivienda (€/m2),3495.0,False,False
+2021,B083,barrio,08,Fuencarral-El Pardo,083,Peñagrande,Precio vivienda (€/m2),3507.0,False,False
+2022,B083,barrio,08,Fuencarral-El Pardo,083,Peñagrande,Precio vivienda (€/m2),3838.0,False,False
+2017,B084,barrio,08,Fuencarral-El Pardo,084,Pilar,Precio vivienda (€/m2),2786.0,False,False
+2018,B084,barrio,08,Fuencarral-El Pardo,084,Pilar,Precio vivienda (€/m2),3234.0,False,False
+2019,B084,barrio,08,Fuencarral-El Pardo,084,Pilar,Precio vivienda (€/m2),3303.0,False,False
+2020,B084,barrio,08,Fuencarral-El Pardo,084,Pilar,Precio vivienda (€/m2),3145.0,False,False
+2021,B084,barrio,08,Fuencarral-El Pardo,084,Pilar,Precio vivienda (€/m2),3284.0,False,False
+2022,B084,barrio,08,Fuencarral-El Pardo,084,Pilar,Precio vivienda (€/m2),3592.0,False,False
+2017,B085,barrio,08,Fuencarral-El Pardo,085,La Paz,Precio vivienda (€/m2),3429.0,False,False
+2018,B085,barrio,08,Fuencarral-El Pardo,085,La Paz,Precio vivienda (€/m2),3549.0,False,False
+2019,B085,barrio,08,Fuencarral-El Pardo,085,La Paz,Precio vivienda (€/m2),3580.0,False,False
+2020,B085,barrio,08,Fuencarral-El Pardo,085,La Paz,Precio vivienda (€/m2),3562.0,False,False
+2021,B085,barrio,08,Fuencarral-El Pardo,085,La Paz,Precio vivienda (€/m2),3753.0,False,False
+2022,B085,barrio,08,Fuencarral-El Pardo,085,La Paz,Precio vivienda (€/m2),3955.0,False,False
+2017,B086,barrio,08,Fuencarral-El Pardo,086,Valverde,Precio vivienda (€/m2),,False,False
+2017,B086,barrio,08,Fuencarral-El Pardo,086,Valverde (Tres Olivos),Precio vivienda (€/m2),2132.0,False,False
+2017,B086,barrio,08,Fuencarral-El Pardo,086,Valverde (PAU Las Tablas),Precio vivienda (€/m2),3846.0,False,False
+2018,B086,barrio,08,Fuencarral-El Pardo,086,Valverde,Precio vivienda (€/m2),,False,False
+2018,B086,barrio,08,Fuencarral-El Pardo,086,Valverde (Tres Olivos),Precio vivienda (€/m2),2476.0,False,False
+2018,B086,barrio,08,Fuencarral-El Pardo,086,Valverde (PAU Las Tablas),Precio vivienda (€/m2),4224.0,False,False
+2019,B086,barrio,08,Fuencarral-El Pardo,086,Valverde,Precio vivienda (€/m2),,False,False
+2019,B086,barrio,08,Fuencarral-El Pardo,086,Valverde (Tres Olivos),Precio vivienda (€/m2),2766.0,False,False
+2019,B086,barrio,08,Fuencarral-El Pardo,086,Valverde (PAU Las Tablas),Precio vivienda (€/m2),4159.0,False,False
+2020,B086,barrio,08,Fuencarral-El Pardo,086,Valverde,Precio vivienda (€/m2),,False,False
+2020,B086,barrio,08,Fuencarral-El Pardo,086,Valverde (Tres Olivos),Precio vivienda (€/m2),2625.0,False,False
+2020,B086,barrio,08,Fuencarral-El Pardo,086,Valverde (PAU Las Tablas),Precio vivienda (€/m2),4129.0,False,False
+2021,B086,barrio,08,Fuencarral-El Pardo,086,Valverde,Precio vivienda (€/m2),,False,False
+2021,B086,barrio,08,Fuencarral-El Pardo,086,Valverde (Tres Olivos),Precio vivienda (€/m2),2652.0,False,False
+2021,B086,barrio,08,Fuencarral-El Pardo,086,Valverde (PAU Las Tablas),Precio vivienda (€/m2),4111.0,False,False
+2022,B086,barrio,08,Fuencarral-El Pardo,086,Valverde,Precio vivienda (€/m2),,False,False
+2022,B086,barrio,08,Fuencarral-El Pardo,086,Valverde (Tres Olivos),Precio vivienda (€/m2),2745.0,False,False
+2022,B086,barrio,08,Fuencarral-El Pardo,086,Valverde (PAU Las Tablas),Precio vivienda (€/m2),4181.0,False,False
+2017,B087,barrio,08,Fuencarral-El Pardo,087,Mirasierra,Precio vivienda (€/m2),3607.0,False,False
+2018,B087,barrio,08,Fuencarral-El Pardo,087,Mirasierra,Precio vivienda (€/m2),3648.0,False,False
+2019,B087,barrio,08,Fuencarral-El Pardo,087,Mirasierra,Precio vivienda (€/m2),3645.0,False,False
+2020,B087,barrio,08,Fuencarral-El Pardo,087,Mirasierra,Precio vivienda (€/m2),3600.0,False,False
+2021,B087,barrio,08,Fuencarral-El Pardo,087,Mirasierra,Precio vivienda (€/m2),3765.0,False,False
+2022,B087,barrio,08,Fuencarral-El Pardo,087,Mirasierra,Precio vivienda (€/m2),4290.0,False,False
+2017,B088,barrio,08,Fuencarral-El Pardo,088,El Goloso,Precio vivienda (€/m2),,False,False
+2017,B088,barrio,08,Fuencarral-El Pardo,088,El Goloso (PAU Montecarmelo),Precio vivienda (€/m2),,False,False
+2018,B088,barrio,08,Fuencarral-El Pardo,088,El Goloso,Precio vivienda (€/m2),,False,False
+2018,B088,barrio,08,Fuencarral-El Pardo,088,El Goloso (PAU Montecarmelo),Precio vivienda (€/m2),,False,False
+2019,B088,barrio,08,Fuencarral-El Pardo,088,El Goloso,Precio vivienda (€/m2),,False,False
+2019,B088,barrio,08,Fuencarral-El Pardo,088,El Goloso (PAU Montecarmelo),Precio vivienda (€/m2),4575.0,False,False
+2020,B088,barrio,08,Fuencarral-El Pardo,088,El Goloso,Precio vivienda (€/m2),,False,False
+2020,B088,barrio,08,Fuencarral-El Pardo,088,El Goloso (PAU Montecarmelo),Precio vivienda (€/m2),4367.0,False,False
+2021,B088,barrio,08,Fuencarral-El Pardo,088,El Goloso,Precio vivienda (€/m2),,False,False
+2021,B088,barrio,08,Fuencarral-El Pardo,088,El Goloso (PAU Montecarmelo),Precio vivienda (€/m2),,False,False
+2022,B088,barrio,08,Fuencarral-El Pardo,088,El Goloso,Precio vivienda (€/m2),,False,False
+2022,B088,barrio,08,Fuencarral-El Pardo,088,El Goloso (PAU Montecarmelo),Precio vivienda (€/m2),4721.0,False,False
+2017,B091,barrio,09,Moncloa-Aravaca,091,Casa de Campo,Precio vivienda (€/m2),,False,False
+2018,B091,barrio,09,Moncloa-Aravaca,091,Casa de Campo,Precio vivienda (€/m2),3712.0,False,False
+2019,B091,barrio,09,Moncloa-Aravaca,091,Casa de Campo,Precio vivienda (€/m2),,False,False
+2020,B091,barrio,09,Moncloa-Aravaca,091,Casa de Campo,Precio vivienda (€/m2),3590.0,False,False
+2021,B091,barrio,09,Moncloa-Aravaca,091,Casa de Campo,Precio vivienda (€/m2),3948.0,False,False
+2022,B091,barrio,09,Moncloa-Aravaca,091,Casa de Campo,Precio vivienda (€/m2),4227.0,False,False
+2017,B092,barrio,09,Moncloa-Aravaca,092,Argüelles,Precio vivienda (€/m2),4528.0,False,False
+2018,B092,barrio,09,Moncloa-Aravaca,092,Argüelles,Precio vivienda (€/m2),4739.0,False,False
+2019,B092,barrio,09,Moncloa-Aravaca,092,Argüelles,Precio vivienda (€/m2),4957.0,False,False
+2020,B092,barrio,09,Moncloa-Aravaca,092,Argüelles,Precio vivienda (€/m2),4777.0,False,False
+2021,B092,barrio,09,Moncloa-Aravaca,092,Argüelles,Precio vivienda (€/m2),4837.0,False,False
+2022,B092,barrio,09,Moncloa-Aravaca,092,Argüelles,Precio vivienda (€/m2),5419.0,False,False
+2017,B093,barrio,09,Moncloa-Aravaca,093,Ciudad Universitaria,Precio vivienda (€/m2),3470.0,False,False
+2018,B093,barrio,09,Moncloa-Aravaca,093,Ciudad Universitaria,Precio vivienda (€/m2),3998.0,False,False
+2019,B093,barrio,09,Moncloa-Aravaca,093,Ciudad Universitaria,Precio vivienda (€/m2),3652.0,False,False
+2020,B093,barrio,09,Moncloa-Aravaca,093,Ciudad Universitaria,Precio vivienda (€/m2),3787.0,False,False
+2021,B093,barrio,09,Moncloa-Aravaca,093,Ciudad Universitaria,Precio vivienda (€/m2),3857.0,False,False
+2022,B093,barrio,09,Moncloa-Aravaca,093,Ciudad Universitaria,Precio vivienda (€/m2),4224.0,False,False
+2017,B094,barrio,09,Moncloa-Aravaca,094,Valdezarza,Precio vivienda (€/m2),2503.0,False,False
+2018,B094,barrio,09,Moncloa-Aravaca,094,Valdezarza,Precio vivienda (€/m2),3175.0,False,False
+2019,B094,barrio,09,Moncloa-Aravaca,094,Valdezarza,Precio vivienda (€/m2),2989.0,False,False
+2020,B094,barrio,09,Moncloa-Aravaca,094,Valdezarza,Precio vivienda (€/m2),2976.0,False,False
+2021,B094,barrio,09,Moncloa-Aravaca,094,Valdezarza,Precio vivienda (€/m2),2971.0,False,False
+2022,B094,barrio,09,Moncloa-Aravaca,094,Valdezarza,Precio vivienda (€/m2),3224.0,False,False
+2017,B095,barrio,09,Moncloa-Aravaca,095,Valdemarín,Precio vivienda (€/m2),4238.0,False,False
+2018,B095,barrio,09,Moncloa-Aravaca,095,Valdemarín,Precio vivienda (€/m2),4413.0,False,False
+2019,B095,barrio,09,Moncloa-Aravaca,095,Valdemarín,Precio vivienda (€/m2),4404.0,False,False
+2020,B095,barrio,09,Moncloa-Aravaca,095,Valdemarín,Precio vivienda (€/m2),4162.0,False,False
+2021,B095,barrio,09,Moncloa-Aravaca,095,Valdemarín,Precio vivienda (€/m2),4084.0,False,False
+2022,B095,barrio,09,Moncloa-Aravaca,095,Valdemarín,Precio vivienda (€/m2),4411.0,False,False
+2017,B096,barrio,09,Moncloa-Aravaca,096,El Plantío,Precio vivienda (€/m2),,False,False
+2018,B096,barrio,09,Moncloa-Aravaca,096,El Plantío,Precio vivienda (€/m2),,False,False
+2019,B096,barrio,09,Moncloa-Aravaca,096,El Plantío,Precio vivienda (€/m2),2638.0,False,False
+2020,B096,barrio,09,Moncloa-Aravaca,096,El Plantío,Precio vivienda (€/m2),2613.0,False,False
+2021,B096,barrio,09,Moncloa-Aravaca,096,El Plantío,Precio vivienda (€/m2),2764.0,False,False
+2022,B096,barrio,09,Moncloa-Aravaca,096,El Plantío,Precio vivienda (€/m2),2956.0,False,False
+2017,B097,barrio,09,Moncloa-Aravaca,097,Aravaca,Precio vivienda (€/m2),3824.0,False,False
+2018,B097,barrio,09,Moncloa-Aravaca,097,Aravaca,Precio vivienda (€/m2),4198.0,False,False
+2019,B097,barrio,09,Moncloa-Aravaca,097,Aravaca,Precio vivienda (€/m2),3742.0,False,False
+2020,B097,barrio,09,Moncloa-Aravaca,097,Aravaca,Precio vivienda (€/m2),3559.0,False,False
+2021,B097,barrio,09,Moncloa-Aravaca,097,Aravaca,Precio vivienda (€/m2),4032.0,False,False
+2022,B097,barrio,09,Moncloa-Aravaca,097,Aravaca,Precio vivienda (€/m2),3925.0,False,False
+2017,B101,barrio,10,Latina,101,Los Cármenes,Precio vivienda (€/m2),1920.0,False,False
+2018,B101,barrio,10,Latina,101,Los Cármenes,Precio vivienda (€/m2),,False,False
+2019,B101,barrio,10,Latina,101,Los Cármenes,Precio vivienda (€/m2),2398.0,False,False
+2020,B101,barrio,10,Latina,101,Los Cármenes,Precio vivienda (€/m2),2350.0,False,False
+2021,B101,barrio,10,Latina,101,Los Cármenes,Precio vivienda (€/m2),2310.0,False,False
+2022,B101,barrio,10,Latina,101,Los Cármenes,Precio vivienda (€/m2),2681.0,False,False
+2017,B102,barrio,10,Latina,102,Puerta del Ángel,Precio vivienda (€/m2),2130.0,False,False
+2018,B102,barrio,10,Latina,102,Puerta del Ángel,Precio vivienda (€/m2),2725.0,False,False
+2019,B102,barrio,10,Latina,102,Puerta del Ángel,Precio vivienda (€/m2),2498.0,False,False
+2020,B102,barrio,10,Latina,102,Puerta del Ángel,Precio vivienda (€/m2),2607.0,False,False
+2021,B102,barrio,10,Latina,102,Puerta del Ángel,Precio vivienda (€/m2),2543.0,False,False
+2022,B102,barrio,10,Latina,102,Puerta del Ángel,Precio vivienda (€/m2),2682.0,False,False
+2017,B103,barrio,10,Latina,103,Lucero,Precio vivienda (€/m2),1940.0,False,False
+2018,B103,barrio,10,Latina,103,Lucero,Precio vivienda (€/m2),2232.0,False,False
+2019,B103,barrio,10,Latina,103,Lucero,Precio vivienda (€/m2),2380.0,False,False
+2020,B103,barrio,10,Latina,103,Lucero,Precio vivienda (€/m2),2148.0,False,False
+2021,B103,barrio,10,Latina,103,Lucero,Precio vivienda (€/m2),2209.0,False,False
+2022,B103,barrio,10,Latina,103,Lucero,Precio vivienda (€/m2),2438.0,False,False
+2017,B104,barrio,10,Latina,104,Aluche,Precio vivienda (€/m2),1953.0,False,False
+2018,B104,barrio,10,Latina,104,Aluche,Precio vivienda (€/m2),2067.0,False,False
+2019,B104,barrio,10,Latina,104,Aluche,Precio vivienda (€/m2),2212.0,False,False
+2020,B104,barrio,10,Latina,104,Aluche,Precio vivienda (€/m2),2164.0,False,False
+2021,B104,barrio,10,Latina,104,Aluche,Precio vivienda (€/m2),2192.0,False,False
+2022,B104,barrio,10,Latina,104,Aluche,Precio vivienda (€/m2),2411.0,False,False
+2017,B105,barrio,10,Latina,105,Campamento,Precio vivienda (€/m2),1949.0,False,False
+2018,B105,barrio,10,Latina,105,Campamento,Precio vivienda (€/m2),2174.0,False,False
+2019,B105,barrio,10,Latina,105,Campamento,Precio vivienda (€/m2),2237.0,False,False
+2020,B105,barrio,10,Latina,105,Campamento,Precio vivienda (€/m2),2077.0,False,False
+2021,B105,barrio,10,Latina,105,Campamento,Precio vivienda (€/m2),2132.0,False,False
+2022,B105,barrio,10,Latina,105,Campamento,Precio vivienda (€/m2),2481.0,False,False
+2017,B106,barrio,10,Latina,106,Cuatro Vientos,Precio vivienda (€/m2),,False,False
+2018,B106,barrio,10,Latina,106,Cuatro Vientos,Precio vivienda (€/m2),,False,False
+2019,B106,barrio,10,Latina,106,Cuatro Vientos,Precio vivienda (€/m2),,False,False
+2020,B106,barrio,10,Latina,106,Cuatro Vientos,Precio vivienda (€/m2),,False,False
+2021,B106,barrio,10,Latina,106,Cuatro Vientos,Precio vivienda (€/m2),,False,False
+2022,B106,barrio,10,Latina,106,Cuatro Vientos,Precio vivienda (€/m2),3568.0,False,False
+2017,B107,barrio,10,Latina,107,Águilas,Precio vivienda (€/m2),1861.0,False,False
+2018,B107,barrio,10,Latina,107,Águilas,Precio vivienda (€/m2),2041.0,False,False
+2019,B107,barrio,10,Latina,107,Águilas,Precio vivienda (€/m2),2125.0,False,False
+2020,B107,barrio,10,Latina,107,Águilas,Precio vivienda (€/m2),2133.0,False,False
+2021,B107,barrio,10,Latina,107,Águilas,Precio vivienda (€/m2),2186.0,False,False
+2022,B107,barrio,10,Latina,107,Águilas,Precio vivienda (€/m2),2333.0,False,False
+2017,B111,barrio,11,Carabanchel,111,Comillas,Precio vivienda (€/m2),2273.0,False,False
+2018,B111,barrio,11,Carabanchel,111,Comillas,Precio vivienda (€/m2),2367.0,False,False
+2019,B111,barrio,11,Carabanchel,111,Comillas,Precio vivienda (€/m2),2702.0,False,False
+2020,B111,barrio,11,Carabanchel,111,Comillas,Precio vivienda (€/m2),2592.0,False,False
+2021,B111,barrio,11,Carabanchel,111,Comillas,Precio vivienda (€/m2),2748.0,False,False
+2022,B111,barrio,11,Carabanchel,111,Comillas,Precio vivienda (€/m2),2841.0,False,False
+2017,B112,barrio,11,Carabanchel,112,Opañel,Precio vivienda (€/m2),1887.0,False,False
+2018,B112,barrio,11,Carabanchel,112,Opañel,Precio vivienda (€/m2),2212.0,False,False
+2019,B112,barrio,11,Carabanchel,112,Opañel,Precio vivienda (€/m2),2339.0,False,False
+2020,B112,barrio,11,Carabanchel,112,Opañel,Precio vivienda (€/m2),2268.0,False,False
+2021,B112,barrio,11,Carabanchel,112,Opañel,Precio vivienda (€/m2),2276.0,False,False
+2022,B112,barrio,11,Carabanchel,112,Opañel,Precio vivienda (€/m2),2241.0,False,False
+2017,B113,barrio,11,Carabanchel,113,San Isidro,Precio vivienda (€/m2),1801.0,False,False
+2018,B113,barrio,11,Carabanchel,113,San Isidro,Precio vivienda (€/m2),2084.0,False,False
+2019,B113,barrio,11,Carabanchel,113,San Isidro,Precio vivienda (€/m2),2303.0,False,False
+2020,B113,barrio,11,Carabanchel,113,San Isidro,Precio vivienda (€/m2),2225.0,False,False
+2021,B113,barrio,11,Carabanchel,113,San Isidro,Precio vivienda (€/m2),2223.0,False,False
+2022,B113,barrio,11,Carabanchel,113,San Isidro,Precio vivienda (€/m2),2538.0,False,False
+2017,B114,barrio,11,Carabanchel,114,Vista Alegre,Precio vivienda (€/m2),1837.0,False,False
+2018,B114,barrio,11,Carabanchel,114,Vista Alegre,Precio vivienda (€/m2),2037.0,False,False
+2019,B114,barrio,11,Carabanchel,114,Vista Alegre,Precio vivienda (€/m2),2044.0,False,False
+2020,B114,barrio,11,Carabanchel,114,Vista Alegre,Precio vivienda (€/m2),2054.0,False,False
+2021,B114,barrio,11,Carabanchel,114,Vista Alegre,Precio vivienda (€/m2),2087.0,False,False
+2022,B114,barrio,11,Carabanchel,114,Vista Alegre,Precio vivienda (€/m2),2258.0,False,False
+2017,B115,barrio,11,Carabanchel,115,Puerta Bonita,Precio vivienda (€/m2),1651.0,False,False
+2018,B115,barrio,11,Carabanchel,115,Puerta Bonita,Precio vivienda (€/m2),1854.0,False,False
+2019,B115,barrio,11,Carabanchel,115,Puerta Bonita,Precio vivienda (€/m2),1942.0,False,False
+2020,B115,barrio,11,Carabanchel,115,Puerta Bonita,Precio vivienda (€/m2),1945.0,False,False
+2021,B115,barrio,11,Carabanchel,115,Puerta Bonita,Precio vivienda (€/m2),1951.0,False,False
+2022,B115,barrio,11,Carabanchel,115,Puerta Bonita,Precio vivienda (€/m2),2170.0,False,False
+2017,B116,barrio,11,Carabanchel,116,Buenavista,Precio vivienda (€/m2),1643.0,False,False
+2017,B116,barrio,11,Carabanchel,116,Buenavista (PAU de Carabanchel),Precio vivienda (€/m2),2801.0,False,False
+2018,B116,barrio,11,Carabanchel,116,Buenavista,Precio vivienda (€/m2),1888.0,False,False
+2018,B116,barrio,11,Carabanchel,116,Buenavista (PAU de Carabanchel),Precio vivienda (€/m2),3085.0,False,False
+2019,B116,barrio,11,Carabanchel,116,Buenavista,Precio vivienda (€/m2),1982.0,False,False
+2019,B116,barrio,11,Carabanchel,116,Buenavista (PAU de Carabanchel),Precio vivienda (€/m2),3026.0,False,False
+2020,B116,barrio,11,Carabanchel,116,Buenavista,Precio vivienda (€/m2),1999.0,False,False
+2020,B116,barrio,11,Carabanchel,116,Buenavista (PAU de Carabanchel),Precio vivienda (€/m2),2979.0,False,False
+2021,B116,barrio,11,Carabanchel,116,Buenavista,Precio vivienda (€/m2),1943.0,False,True
+2021,B116,barrio,11,Carabanchel,116,Buenavista (PAU de Carabanchel),Precio vivienda (€/m2),1943.0,False,True
+2022,B116,barrio,11,Carabanchel,116,Buenavista,Precio vivienda (€/m2),2288.0,False,False
+2022,B116,barrio,11,Carabanchel,116,Buenavista (PAU de Carabanchel),Precio vivienda (€/m2),3106.0,False,False
+2017,B117,barrio,11,Carabanchel,117,Abrantes,Precio vivienda (€/m2),1644.0,False,False
+2018,B117,barrio,11,Carabanchel,117,Abrantes,Precio vivienda (€/m2),1896.0,False,False
+2019,B117,barrio,11,Carabanchel,117,Abrantes,Precio vivienda (€/m2),1883.0,False,False
+2020,B117,barrio,11,Carabanchel,117,Abrantes,Precio vivienda (€/m2),1925.0,False,False
+2021,B117,barrio,11,Carabanchel,117,Abrantes,Precio vivienda (€/m2),1897.0,False,False
+2022,B117,barrio,11,Carabanchel,117,Abrantes,Precio vivienda (€/m2),2047.0,False,False
+2017,B121,barrio,12,Usera,121,Orcasitas,Precio vivienda (€/m2),1702.0,False,False
+2018,B121,barrio,12,Usera,121,Orcasitas,Precio vivienda (€/m2),,False,False
+2019,B121,barrio,12,Usera,121,Orcasitas,Precio vivienda (€/m2),1809.0,False,False
+2020,B121,barrio,12,Usera,121,Orcasitas,Precio vivienda (€/m2),1626.0,False,False
+2021,B121,barrio,12,Usera,121,Orcasitas,Precio vivienda (€/m2),1821.0,False,False
+2022,B121,barrio,12,Usera,121,Orcasitas,Precio vivienda (€/m2),2132.0,False,False
+2017,B122,barrio,12,Usera,122,Orcasur,Precio vivienda (€/m2),,False,False
+2018,B122,barrio,12,Usera,122,Orcasur,Precio vivienda (€/m2),,False,False
+2019,B122,barrio,12,Usera,122,Orcasur,Precio vivienda (€/m2),1728.0,False,False
+2020,B122,barrio,12,Usera,122,Orcasur,Precio vivienda (€/m2),1676.0,False,False
+2021,B122,barrio,12,Usera,122,Orcasur,Precio vivienda (€/m2),1874.0,False,False
+2022,B122,barrio,12,Usera,122,Orcasur,Precio vivienda (€/m2),1858.0,False,False
+2017,B123,barrio,12,Usera,123,San Fermín,Precio vivienda (€/m2),1714.0,False,False
+2018,B123,barrio,12,Usera,123,San Fermín,Precio vivienda (€/m2),1815.0,False,False
+2019,B123,barrio,12,Usera,123,San Fermín,Precio vivienda (€/m2),2041.0,False,False
+2020,B123,barrio,12,Usera,123,San Fermín,Precio vivienda (€/m2),1723.0,False,False
+2021,B123,barrio,12,Usera,123,San Fermín,Precio vivienda (€/m2),1874.0,False,False
+2022,B123,barrio,12,Usera,123,San Fermín,Precio vivienda (€/m2),2170.0,False,False
+2017,B124,barrio,12,Usera,124,Almendrales,Precio vivienda (€/m2),1829.0,False,False
+2018,B124,barrio,12,Usera,124,Almendrales,Precio vivienda (€/m2),2012.0,False,False
+2019,B124,barrio,12,Usera,124,Almendrales,Precio vivienda (€/m2),2180.0,False,False
+2020,B124,barrio,12,Usera,124,Almendrales,Precio vivienda (€/m2),1927.0,False,False
+2021,B124,barrio,12,Usera,124,Almendrales,Precio vivienda (€/m2),1992.0,False,False
+2022,B124,barrio,12,Usera,124,Almendrales,Precio vivienda (€/m2),2186.0,False,False
+2017,B125,barrio,12,Usera,125,Moscardó,Precio vivienda (€/m2),1788.0,False,False
+2018,B125,barrio,12,Usera,125,Moscardó,Precio vivienda (€/m2),2261.0,False,False
+2019,B125,barrio,12,Usera,125,Moscardó,Precio vivienda (€/m2),2209.0,False,False
+2020,B125,barrio,12,Usera,125,Moscardó,Precio vivienda (€/m2),2102.0,False,False
+2021,B125,barrio,12,Usera,125,Moscardó,Precio vivienda (€/m2),2311.0,False,False
+2022,B125,barrio,12,Usera,125,Moscardó,Precio vivienda (€/m2),2455.0,False,False
+2017,B126,barrio,12,Usera,126,Zofío,Precio vivienda (€/m2),1624.0,False,False
+2018,B126,barrio,12,Usera,126,Zofío,Precio vivienda (€/m2),1887.0,False,False
+2019,B126,barrio,12,Usera,126,Zofío,Precio vivienda (€/m2),1889.0,False,False
+2020,B126,barrio,12,Usera,126,Zofío,Precio vivienda (€/m2),1979.0,False,False
+2021,B126,barrio,12,Usera,126,Zofío,Precio vivienda (€/m2),1964.0,False,False
+2022,B126,barrio,12,Usera,126,Zofío,Precio vivienda (€/m2),1878.0,False,False
+2017,B127,barrio,12,Usera,127,Pradolongo,Precio vivienda (€/m2),1677.0,False,False
+2018,B127,barrio,12,Usera,127,Pradolongo,Precio vivienda (€/m2),1902.0,False,False
+2019,B127,barrio,12,Usera,127,Pradolongo,Precio vivienda (€/m2),2097.0,False,False
+2020,B127,barrio,12,Usera,127,Pradolongo,Precio vivienda (€/m2),2004.0,False,False
+2021,B127,barrio,12,Usera,127,Pradolongo,Precio vivienda (€/m2),1940.0,False,False
+2022,B127,barrio,12,Usera,127,Pradolongo,Precio vivienda (€/m2),2108.0,False,False
+2017,B131,barrio,13,Puente de Vallecas,131,Entrevías,Precio vivienda (€/m2),1279.0,False,False
+2018,B131,barrio,13,Puente de Vallecas,131,Entrevías,Precio vivienda (€/m2),1413.0,False,False
+2019,B131,barrio,13,Puente de Vallecas,131,Entrevías,Precio vivienda (€/m2),1558.0,False,False
+2020,B131,barrio,13,Puente de Vallecas,131,Entrevías,Precio vivienda (€/m2),1500.0,False,False
+2021,B131,barrio,13,Puente de Vallecas,131,Entrevías,Precio vivienda (€/m2),1504.0,False,False
+2022,B131,barrio,13,Puente de Vallecas,131,Entrevías,Precio vivienda (€/m2),1830.0,False,False
+2017,B132,barrio,13,Puente de Vallecas,132,San Diego,Precio vivienda (€/m2),1564.0,False,False
+2018,B132,barrio,13,Puente de Vallecas,132,San Diego,Precio vivienda (€/m2),1783.0,False,False
+2019,B132,barrio,13,Puente de Vallecas,132,San Diego,Precio vivienda (€/m2),1928.0,False,False
+2020,B132,barrio,13,Puente de Vallecas,132,San Diego,Precio vivienda (€/m2),1874.0,False,False
+2021,B132,barrio,13,Puente de Vallecas,132,San Diego,Precio vivienda (€/m2),1942.0,False,False
+2022,B132,barrio,13,Puente de Vallecas,132,San Diego,Precio vivienda (€/m2),2121.0,False,False
+2017,B133,barrio,13,Puente de Vallecas,133,Palomeras Bajas,Precio vivienda (€/m2),1565.0,False,False
+2018,B133,barrio,13,Puente de Vallecas,133,Palomeras Bajas,Precio vivienda (€/m2),1853.0,False,False
+2019,B133,barrio,13,Puente de Vallecas,133,Palomeras Bajas,Precio vivienda (€/m2),2108.0,False,False
+2020,B133,barrio,13,Puente de Vallecas,133,Palomeras Bajas,Precio vivienda (€/m2),1934.0,False,False
+2021,B133,barrio,13,Puente de Vallecas,133,Palomeras Bajas,Precio vivienda (€/m2),1933.0,False,False
+2022,B133,barrio,13,Puente de Vallecas,133,Palomeras Bajas,Precio vivienda (€/m2),2190.0,False,False
+2017,B134,barrio,13,Puente de Vallecas,134,Palomeras Sureste,Precio vivienda (€/m2),1642.0,False,False
+2018,B134,barrio,13,Puente de Vallecas,134,Palomeras Sureste,Precio vivienda (€/m2),2014.0,False,False
+2019,B134,barrio,13,Puente de Vallecas,134,Palomeras Sureste,Precio vivienda (€/m2),2012.0,False,False
+2020,B134,barrio,13,Puente de Vallecas,134,Palomeras Sureste,Precio vivienda (€/m2),1963.0,False,False
+2021,B134,barrio,13,Puente de Vallecas,134,Palomeras Sureste,Precio vivienda (€/m2),1922.0,False,False
+2022,B134,barrio,13,Puente de Vallecas,134,Palomeras Sureste,Precio vivienda (€/m2),2046.0,False,False
+2017,B135,barrio,13,Puente de Vallecas,135,Portazgo,Precio vivienda (€/m2),1535.0,False,False
+2018,B135,barrio,13,Puente de Vallecas,135,Portazgo,Precio vivienda (€/m2),1712.0,False,False
+2019,B135,barrio,13,Puente de Vallecas,135,Portazgo,Precio vivienda (€/m2),1826.0,False,False
+2020,B135,barrio,13,Puente de Vallecas,135,Portazgo,Precio vivienda (€/m2),1856.0,False,False
+2021,B135,barrio,13,Puente de Vallecas,135,Portazgo,Precio vivienda (€/m2),1932.0,False,False
+2022,B135,barrio,13,Puente de Vallecas,135,Portazgo,Precio vivienda (€/m2),2016.0,False,False
+2017,B136,barrio,13,Puente de Vallecas,136,Numancia,Precio vivienda (€/m2),1783.0,False,False
+2018,B136,barrio,13,Puente de Vallecas,136,Numancia,Precio vivienda (€/m2),1921.0,False,False
+2019,B136,barrio,13,Puente de Vallecas,136,Numancia,Precio vivienda (€/m2),2082.0,False,False
+2020,B136,barrio,13,Puente de Vallecas,136,Numancia,Precio vivienda (€/m2),1983.0,False,False
+2021,B136,barrio,13,Puente de Vallecas,136,Numancia,Precio vivienda (€/m2),2105.0,False,False
+2022,B136,barrio,13,Puente de Vallecas,136,Numancia,Precio vivienda (€/m2),2250.0,False,False
+2017,B141,barrio,14,Moratalaz,141,Pavones,Precio vivienda (€/m2),,False,False
+2018,B141,barrio,14,Moratalaz,141,Pavones,Precio vivienda (€/m2),,False,False
+2019,B141,barrio,14,Moratalaz,141,Pavones,Precio vivienda (€/m2),2222.0,False,False
+2020,B141,barrio,14,Moratalaz,141,Pavones,Precio vivienda (€/m2),2178.0,False,False
+2021,B141,barrio,14,Moratalaz,141,Pavones,Precio vivienda (€/m2),,False,False
+2022,B141,barrio,14,Moratalaz,141,Pavones,Precio vivienda (€/m2),2128.0,False,False
+2017,B142,barrio,14,Moratalaz,142,Horcajo,Precio vivienda (€/m2),,False,False
+2018,B142,barrio,14,Moratalaz,142,Horcajo,Precio vivienda (€/m2),,False,False
+2019,B142,barrio,14,Moratalaz,142,Horcajo,Precio vivienda (€/m2),,False,False
+2020,B142,barrio,14,Moratalaz,142,Horcajo,Precio vivienda (€/m2),,False,False
+2021,B142,barrio,14,Moratalaz,142,Horcajo,Precio vivienda (€/m2),,False,False
+2022,B142,barrio,14,Moratalaz,142,Horcajo,Precio vivienda (€/m2),,False,False
+2017,B143,barrio,14,Moratalaz,143,Marroquina,Precio vivienda (€/m2),,False,False
+2018,B143,barrio,14,Moratalaz,143,Marroquina,Precio vivienda (€/m2),2794.0,False,False
+2019,B143,barrio,14,Moratalaz,143,Marroquina,Precio vivienda (€/m2),2868.0,False,False
+2020,B143,barrio,14,Moratalaz,143,Marroquina,Precio vivienda (€/m2),2917.0,False,False
+2021,B143,barrio,14,Moratalaz,143,Marroquina,Precio vivienda (€/m2),2903.0,False,False
+2022,B143,barrio,14,Moratalaz,143,Marroquina,Precio vivienda (€/m2),3137.0,False,False
+2017,B144,barrio,14,Moratalaz,144,Media Legua,Precio vivienda (€/m2),,False,False
+2018,B144,barrio,14,Moratalaz,144,Media Legua,Precio vivienda (€/m2),,False,False
+2019,B144,barrio,14,Moratalaz,144,Media Legua,Precio vivienda (€/m2),2664.0,False,False
+2020,B144,barrio,14,Moratalaz,144,Media Legua,Precio vivienda (€/m2),2685.0,False,False
+2021,B144,barrio,14,Moratalaz,144,Media Legua,Precio vivienda (€/m2),2625.0,False,False
+2022,B144,barrio,14,Moratalaz,144,Media Legua,Precio vivienda (€/m2),2558.0,False,False
+2017,B145,barrio,14,Moratalaz,145,Fontarrón,Precio vivienda (€/m2),1998.0,False,False
+2018,B145,barrio,14,Moratalaz,145,Fontarrón,Precio vivienda (€/m2),,False,False
+2019,B145,barrio,14,Moratalaz,145,Fontarrón,Precio vivienda (€/m2),2207.0,False,False
+2020,B145,barrio,14,Moratalaz,145,Fontarrón,Precio vivienda (€/m2),2146.0,False,False
+2021,B145,barrio,14,Moratalaz,145,Fontarrón,Precio vivienda (€/m2),2303.0,False,False
+2022,B145,barrio,14,Moratalaz,145,Fontarrón,Precio vivienda (€/m2),2457.0,False,False
+2017,B146,barrio,14,Moratalaz,146,Vinateros,Precio vivienda (€/m2),,False,False
+2018,B146,barrio,14,Moratalaz,146,Vinateros,Precio vivienda (€/m2),,False,False
+2019,B146,barrio,14,Moratalaz,146,Vinateros,Precio vivienda (€/m2),2500.0,False,False
+2020,B146,barrio,14,Moratalaz,146,Vinateros,Precio vivienda (€/m2),2462.0,False,False
+2021,B146,barrio,14,Moratalaz,146,Vinateros,Precio vivienda (€/m2),2515.0,False,False
+2022,B146,barrio,14,Moratalaz,146,Vinateros,Precio vivienda (€/m2),2627.0,False,False
+2017,B151,barrio,15,Ciudad Lineal,151,Ventas,Precio vivienda (€/m2),2277.0,False,False
+2018,B151,barrio,15,Ciudad Lineal,151,Ventas,Precio vivienda (€/m2),2582.0,False,False
+2019,B151,barrio,15,Ciudad Lineal,151,Ventas,Precio vivienda (€/m2),2665.0,False,False
+2020,B151,barrio,15,Ciudad Lineal,151,Ventas,Precio vivienda (€/m2),2644.0,False,False
+2021,B151,barrio,15,Ciudad Lineal,151,Ventas,Precio vivienda (€/m2),2559.0,False,False
+2022,B151,barrio,15,Ciudad Lineal,151,Ventas,Precio vivienda (€/m2),2841.0,False,False
+2017,B152,barrio,15,Ciudad Lineal,152,Pueblo Nuevo,Precio vivienda (€/m2),2228.0,False,False
+2018,B152,barrio,15,Ciudad Lineal,152,Pueblo Nuevo,Precio vivienda (€/m2),2418.0,False,False
+2019,B152,barrio,15,Ciudad Lineal,152,Pueblo Nuevo,Precio vivienda (€/m2),2496.0,False,False
+2020,B152,barrio,15,Ciudad Lineal,152,Pueblo Nuevo,Precio vivienda (€/m2),2445.0,False,False
+2021,B152,barrio,15,Ciudad Lineal,152,Pueblo Nuevo,Precio vivienda (€/m2),2537.0,False,False
+2022,B152,barrio,15,Ciudad Lineal,152,Pueblo Nuevo,Precio vivienda (€/m2),2708.0,False,False
+2017,B153,barrio,15,Ciudad Lineal,153,Quintana,Precio vivienda (€/m2),2478.0,False,False
+2018,B153,barrio,15,Ciudad Lineal,153,Quintana,Precio vivienda (€/m2),2933.0,False,False
+2019,B153,barrio,15,Ciudad Lineal,153,Quintana,Precio vivienda (€/m2),2828.0,False,False
+2020,B153,barrio,15,Ciudad Lineal,153,Quintana,Precio vivienda (€/m2),2916.0,False,False
+2021,B153,barrio,15,Ciudad Lineal,153,Quintana,Precio vivienda (€/m2),2913.0,False,False
+2022,B153,barrio,15,Ciudad Lineal,153,Quintana,Precio vivienda (€/m2),3179.0,False,False
+2017,B154,barrio,15,Ciudad Lineal,154,La Concepción,Precio vivienda (€/m2),2448.0,False,False
+2018,B154,barrio,15,Ciudad Lineal,154,La Concepción,Precio vivienda (€/m2),3142.0,False,False
+2019,B154,barrio,15,Ciudad Lineal,154,La Concepción,Precio vivienda (€/m2),3259.0,False,False
+2020,B154,barrio,15,Ciudad Lineal,154,La Concepción,Precio vivienda (€/m2),2819.0,False,False
+2021,B154,barrio,15,Ciudad Lineal,154,La Concepción,Precio vivienda (€/m2),3257.0,False,False
+2022,B154,barrio,15,Ciudad Lineal,154,La Concepción,Precio vivienda (€/m2),3620.0,False,False
+2017,B155,barrio,15,Ciudad Lineal,155,San Pascual,Precio vivienda (€/m2),3178.0,False,False
+2018,B155,barrio,15,Ciudad Lineal,155,San Pascual,Precio vivienda (€/m2),3471.0,False,False
+2019,B155,barrio,15,Ciudad Lineal,155,San Pascual,Precio vivienda (€/m2),3402.0,False,False
+2020,B155,barrio,15,Ciudad Lineal,155,San Pascual,Precio vivienda (€/m2),3318.0,False,False
+2021,B155,barrio,15,Ciudad Lineal,155,San Pascual,Precio vivienda (€/m2),3419.0,False,False
+2022,B155,barrio,15,Ciudad Lineal,155,San Pascual,Precio vivienda (€/m2),3622.0,False,False
+2017,B156,barrio,15,Ciudad Lineal,156,San Juan Bautista,Precio vivienda (€/m2),3747.0,False,False
+2018,B156,barrio,15,Ciudad Lineal,156,San Juan Bautista,Precio vivienda (€/m2),3894.0,False,False
+2019,B156,barrio,15,Ciudad Lineal,156,San Juan Bautista,Precio vivienda (€/m2),4288.0,False,False
+2020,B156,barrio,15,Ciudad Lineal,156,San Juan Bautista,Precio vivienda (€/m2),4221.0,False,False
+2021,B156,barrio,15,Ciudad Lineal,156,San Juan Bautista,Precio vivienda (€/m2),4346.0,False,False
+2022,B156,barrio,15,Ciudad Lineal,156,San Juan Bautista,Precio vivienda (€/m2),4626.0,False,False
+2017,B157,barrio,15,Ciudad Lineal,157,Colina,Precio vivienda (€/m2),,False,False
+2018,B157,barrio,15,Ciudad Lineal,157,Colina,Precio vivienda (€/m2),,False,False
+2019,B157,barrio,15,Ciudad Lineal,157,Colina,Precio vivienda (€/m2),4660.0,False,False
+2020,B157,barrio,15,Ciudad Lineal,157,Colina,Precio vivienda (€/m2),4344.0,False,False
+2021,B157,barrio,15,Ciudad Lineal,157,Colina,Precio vivienda (€/m2),4792.0,False,False
+2022,B157,barrio,15,Ciudad Lineal,157,Colina,Precio vivienda (€/m2),5085.0,False,False
+2017,B158,barrio,15,Ciudad Lineal,158,Atalaya,Precio vivienda (€/m2),,False,False
+2018,B158,barrio,15,Ciudad Lineal,158,Atalaya,Precio vivienda (€/m2),,False,False
+2019,B158,barrio,15,Ciudad Lineal,158,Atalaya,Precio vivienda (€/m2),,False,False
+2020,B158,barrio,15,Ciudad Lineal,158,Atalaya,Precio vivienda (€/m2),2756.0,False,False
+2021,B158,barrio,15,Ciudad Lineal,158,Atalaya,Precio vivienda (€/m2),,False,False
+2022,B158,barrio,15,Ciudad Lineal,158,Atalaya,Precio vivienda (€/m2),,False,False
+2017,B159,barrio,15,Ciudad Lineal,159,Costillares,Precio vivienda (€/m2),3648.0,False,False
+2018,B159,barrio,15,Ciudad Lineal,159,Costillares,Precio vivienda (€/m2),3989.0,False,False
+2019,B159,barrio,15,Ciudad Lineal,159,Costillares,Precio vivienda (€/m2),4267.0,False,False
+2020,B159,barrio,15,Ciudad Lineal,159,Costillares,Precio vivienda (€/m2),4103.0,False,False
+2021,B159,barrio,15,Ciudad Lineal,159,Costillares,Precio vivienda (€/m2),4228.0,False,False
+2022,B159,barrio,15,Ciudad Lineal,159,Costillares,Precio vivienda (€/m2),4333.0,False,False
+2017,B161,barrio,16,Hortaleza,161,Palomas,Precio vivienda (€/m2),,False,False
+2018,B161,barrio,16,Hortaleza,161,Palomas,Precio vivienda (€/m2),,False,False
+2019,B161,barrio,16,Hortaleza,161,Palomas,Precio vivienda (€/m2),3732.0,False,False
+2020,B161,barrio,16,Hortaleza,161,Palomas,Precio vivienda (€/m2),3736.0,False,False
+2021,B161,barrio,16,Hortaleza,161,Palomas,Precio vivienda (€/m2),4193.0,False,False
+2022,B161,barrio,16,Hortaleza,161,Palomas,Precio vivienda (€/m2),4533.0,False,False
+2017,B162,barrio,16,Hortaleza,162,Piovera,Precio vivienda (€/m2),4403.0,False,False
+2018,B162,barrio,16,Hortaleza,162,Piovera,Precio vivienda (€/m2),4921.0,False,False
+2019,B162,barrio,16,Hortaleza,162,Piovera,Precio vivienda (€/m2),4275.0,False,False
+2020,B162,barrio,16,Hortaleza,162,Piovera,Precio vivienda (€/m2),4259.0,False,False
+2021,B162,barrio,16,Hortaleza,162,Piovera,Precio vivienda (€/m2),4624.0,False,False
+2022,B162,barrio,16,Hortaleza,162,Piovera,Precio vivienda (€/m2),4690.0,False,False
+2017,B163,barrio,16,Hortaleza,163,Canillas,Precio vivienda (€/m2),2713.0,False,False
+2018,B163,barrio,16,Hortaleza,163,Canillas,Precio vivienda (€/m2),3285.0,False,False
+2019,B163,barrio,16,Hortaleza,163,Canillas,Precio vivienda (€/m2),3241.0,False,False
+2020,B163,barrio,16,Hortaleza,163,Canillas,Precio vivienda (€/m2),3227.0,False,False
+2021,B163,barrio,16,Hortaleza,163,Canillas,Precio vivienda (€/m2),3305.0,False,False
+2022,B163,barrio,16,Hortaleza,163,Canillas,Precio vivienda (€/m2),3464.0,False,False
+2017,B164,barrio,16,Hortaleza,164,Pinar del Rey,Precio vivienda (€/m2),2500.0,False,False
+2018,B164,barrio,16,Hortaleza,164,Pinar del Rey,Precio vivienda (€/m2),2907.0,False,False
+2019,B164,barrio,16,Hortaleza,164,Pinar del Rey,Precio vivienda (€/m2),2887.0,False,False
+2020,B164,barrio,16,Hortaleza,164,Pinar del Rey,Precio vivienda (€/m2),2799.0,False,False
+2021,B164,barrio,16,Hortaleza,164,Pinar del Rey,Precio vivienda (€/m2),2904.0,False,False
+2022,B164,barrio,16,Hortaleza,164,Pinar del Rey,Precio vivienda (€/m2),3121.0,False,False
+2017,B165,barrio,16,Hortaleza,165,Apóstol Santiago,Precio vivienda (€/m2),2269.0,False,False
+2018,B165,barrio,16,Hortaleza,165,Apóstol Santiago,Precio vivienda (€/m2),2625.0,False,False
+2019,B165,barrio,16,Hortaleza,165,Apóstol Santiago,Precio vivienda (€/m2),2850.0,False,False
+2020,B165,barrio,16,Hortaleza,165,Apóstol Santiago,Precio vivienda (€/m2),2770.0,False,False
+2021,B165,barrio,16,Hortaleza,165,Apóstol Santiago,Precio vivienda (€/m2),2995.0,False,False
+2022,B165,barrio,16,Hortaleza,165,Apóstol Santiago,Precio vivienda (€/m2),2672.0,False,False
+2017,B166,barrio,16,Hortaleza,166,Valdefuentes,Precio vivienda (€/m2),,False,False
+2017,B166,barrio,16,Hortaleza,166,Valdefuentes (PAU Sanchinarro),Precio vivienda (€/m2),3829.0,False,False
+2017,B166,barrio,16,Hortaleza,166,Valdefuentes (Valdebebas - Valdefuentes),Precio vivienda (€/m2),,False,False
+2017,B166,barrio,16,Hortaleza,166,Valdefuentes (Virgen del Cortijo - Manoteras),Precio vivienda (€/m2),,False,False
+2017,B166,barrio,16,Hortaleza,166,Valdefuentes (El Encinar de los Reyes),Precio vivienda (€/m2),,False,False
+2018,B166,barrio,16,Hortaleza,166,Valdefuentes,Precio vivienda (€/m2),,False,False
+2018,B166,barrio,16,Hortaleza,166,Valdefuentes (PAU Sanchinarro),Precio vivienda (€/m2),4184.0,False,False
+2018,B166,barrio,16,Hortaleza,166,Valdefuentes (Valdebebas - Valdefuentes),Precio vivienda (€/m2),,False,False
+2018,B166,barrio,16,Hortaleza,166,Valdefuentes (Virgen del Cortijo - Manoteras),Precio vivienda (€/m2),,False,False
+2018,B166,barrio,16,Hortaleza,166,Valdefuentes (El Encinar de los Reyes),Precio vivienda (€/m2),,False,False
+2019,B166,barrio,16,Hortaleza,166,Valdefuentes,Precio vivienda (€/m2),,False,False
+2019,B166,barrio,16,Hortaleza,166,Valdefuentes (PAU Sanchinarro),Precio vivienda (€/m2),4417.0,False,False
+2019,B166,barrio,16,Hortaleza,166,Valdefuentes (Valdebebas - Valdefuentes),Precio vivienda (€/m2),3676.0,False,False
+2019,B166,barrio,16,Hortaleza,166,Valdefuentes (Virgen del Cortijo - Manoteras),Precio vivienda (€/m2),3504.0,False,False
+2019,B166,barrio,16,Hortaleza,166,Valdefuentes (El Encinar de los Reyes),Precio vivienda (€/m2),,False,False
+2020,B166,barrio,16,Hortaleza,166,Valdefuentes,Precio vivienda (€/m2),,False,False
+2020,B166,barrio,16,Hortaleza,166,Valdefuentes (PAU Sanchinarro),Precio vivienda (€/m2),4204.0,False,True
+2020,B166,barrio,16,Hortaleza,166,Valdefuentes (Valdebebas - Valdefuentes),Precio vivienda (€/m2),3868.0,False,False
+2020,B166,barrio,16,Hortaleza,166,Valdefuentes (Virgen del Cortijo - Manoteras),Precio vivienda (€/m2),3735.0,False,False
+2020,B166,barrio,16,Hortaleza,166,Valdefuentes (El Encinar de los Reyes),Precio vivienda (€/m2),,False,False
+2021,B166,barrio,16,Hortaleza,166,Valdefuentes,Precio vivienda (€/m2),,False,False
+2021,B166,barrio,16,Hortaleza,166,Valdefuentes (PAU Sanchinarro),Precio vivienda (€/m2),4204.0,False,True
+2021,B166,barrio,16,Hortaleza,166,Valdefuentes (Valdebebas - Valdefuentes),Precio vivienda (€/m2),4214.0,False,False
+2021,B166,barrio,16,Hortaleza,166,Valdefuentes (Virgen del Cortijo - Manoteras),Precio vivienda (€/m2),3377.0,False,False
+2021,B166,barrio,16,Hortaleza,166,Valdefuentes (El Encinar de los Reyes),Precio vivienda (€/m2),,False,False
+2022,B166,barrio,16,Hortaleza,166,Valdefuentes,Precio vivienda (€/m2),,False,False
+2022,B166,barrio,16,Hortaleza,166,Valdefuentes (PAU Sanchinarro),Precio vivienda (€/m2),4356.0,False,False
+2022,B166,barrio,16,Hortaleza,166,Valdefuentes (Valdebebas - Valdefuentes),Precio vivienda (€/m2),4544.0,False,False
+2022,B166,barrio,16,Hortaleza,166,Valdefuentes (Virgen del Cortijo - Manoteras),Precio vivienda (€/m2),3502.0,False,False
+2022,B166,barrio,16,Hortaleza,166,Valdefuentes (El Encinar de los Reyes),Precio vivienda (€/m2),,False,False
+2017,B171,barrio,17,Villaverde,171,"Villaverde Alto, Casco Histórico de Villaverde",Precio vivienda (€/m2),1390.0,False,False
+2018,B171,barrio,17,Villaverde,171,"Villaverde Alto, Casco Histórico de Villaverde",Precio vivienda (€/m2),1644.0,False,False
+2019,B171,barrio,17,Villaverde,171,"Villaverde Alto, Casco Histórico de Villaverde",Precio vivienda (€/m2),1614.0,False,False
+2020,B171,barrio,17,Villaverde,171,"Villaverde Alto, Casco Histórico de Villaverde",Precio vivienda (€/m2),1599.0,False,False
+2021,B171,barrio,17,Villaverde,171,"Villaverde Alto, Casco Histórico de Villaverde",Precio vivienda (€/m2),,False,False
+2022,B171,barrio,17,Villaverde,171,"Villaverde Alto, Casco Histórico de Villaverde",Precio vivienda (€/m2),1752.0,False,False
+2017,B172,barrio,17,Villaverde,172,San Cristóbal,Precio vivienda (€/m2),1043.0,False,False
+2018,B172,barrio,17,Villaverde,172,San Cristóbal,Precio vivienda (€/m2),1252.0,False,False
+2019,B172,barrio,17,Villaverde,172,San Cristóbal,Precio vivienda (€/m2),1467.0,False,False
+2020,B172,barrio,17,Villaverde,172,San Cristóbal,Precio vivienda (€/m2),1338.0,False,False
+2021,B172,barrio,17,Villaverde,172,San Cristóbal,Precio vivienda (€/m2),1391.0,False,False
+2022,B172,barrio,17,Villaverde,172,San Cristóbal,Precio vivienda (€/m2),1457.0,False,False
+2017,B173,barrio,17,Villaverde,173,Butarque,Precio vivienda (€/m2),1840.0,False,False
+2018,B173,barrio,17,Villaverde,173,Butarque,Precio vivienda (€/m2),1803.0,False,False
+2019,B173,barrio,17,Villaverde,173,Butarque,Precio vivienda (€/m2),2143.0,False,False
+2020,B173,barrio,17,Villaverde,173,Butarque,Precio vivienda (€/m2),2084.0,False,False
+2021,B173,barrio,17,Villaverde,173,Butarque,Precio vivienda (€/m2),2208.0,False,False
+2022,B173,barrio,17,Villaverde,173,Butarque,Precio vivienda (€/m2),2292.0,False,False
+2017,B174,barrio,17,Villaverde,174,Los Rosales,Precio vivienda (€/m2),1438.0,False,False
+2018,B174,barrio,17,Villaverde,174,Los Rosales,Precio vivienda (€/m2),1761.0,False,False
+2019,B174,barrio,17,Villaverde,174,Los Rosales,Precio vivienda (€/m2),1869.0,False,False
+2020,B174,barrio,17,Villaverde,174,Los Rosales,Precio vivienda (€/m2),1854.0,False,False
+2021,B174,barrio,17,Villaverde,174,Los Rosales,Precio vivienda (€/m2),1785.0,False,False
+2022,B174,barrio,17,Villaverde,174,Los Rosales,Precio vivienda (€/m2),1883.0,False,False
+2017,B175,barrio,17,Villaverde,175,Ángeles,Precio vivienda (€/m2),1551.0,False,False
+2018,B175,barrio,17,Villaverde,175,Ángeles,Precio vivienda (€/m2),1648.0,False,False
+2019,B175,barrio,17,Villaverde,175,Ángeles,Precio vivienda (€/m2),1842.0,False,False
+2020,B175,barrio,17,Villaverde,175,Ángeles,Precio vivienda (€/m2),1757.0,False,False
+2021,B175,barrio,17,Villaverde,175,Ángeles,Precio vivienda (€/m2),1864.0,False,False
+2022,B175,barrio,17,Villaverde,175,Ángeles,Precio vivienda (€/m2),2000.0,False,False
+2017,B181,barrio,18,Villa de Vallecas,181,Casco Histórico de Vallecas,Precio vivienda (€/m2),1731.0,False,False
+2017,B181,barrio,18,Villa de Vallecas,181,Casco Histórico de Vallecas (Ensanche de Vallecas - Valdecarros- La Gavia),Precio vivienda (€/m2),2506.0,False,False
+2018,B181,barrio,18,Villa de Vallecas,181,Casco Histórico de Vallecas,Precio vivienda (€/m2),1913.0,False,False
+2018,B181,barrio,18,Villa de Vallecas,181,Casco Histórico de Vallecas (Ensanche de Vallecas - Valdecarros- La Gavia),Precio vivienda (€/m2),2774.0,False,False
+2019,B181,barrio,18,Villa de Vallecas,181,Casco Histórico de Vallecas,Precio vivienda (€/m2),2018.0,False,False
+2019,B181,barrio,18,Villa de Vallecas,181,Casco Histórico de Vallecas (Ensanche de Vallecas - Valdecarros- La Gavia),Precio vivienda (€/m2),2695.0,False,False
+2020,B181,barrio,18,Villa de Vallecas,181,Casco Histórico de Vallecas,Precio vivienda (€/m2),1900.0,False,False
+2020,B181,barrio,18,Villa de Vallecas,181,Casco Histórico de Vallecas (Ensanche de Vallecas - Valdecarros- La Gavia),Precio vivienda (€/m2),2772.0,False,False
+2021,B181,barrio,18,Villa de Vallecas,181,Casco Histórico de Vallecas,Precio vivienda (€/m2),1927.0,False,False
+2021,B181,barrio,18,Villa de Vallecas,181,Casco Histórico de Vallecas (Ensanche de Vallecas - Valdecarros- La Gavia),Precio vivienda (€/m2),2301.0,False,False
+2022,B181,barrio,18,Villa de Vallecas,181,Casco Histórico de Vallecas,Precio vivienda (€/m2),2205.0,False,False
+2022,B181,barrio,18,Villa de Vallecas,181,Casco Histórico de Vallecas (Ensanche de Vallecas - Valdecarros- La Gavia),Precio vivienda (€/m2),2994.0,False,False
+2017,B182,barrio,18,Villa de Vallecas,182,Santa Eugenia,Precio vivienda (€/m2),1915.0,False,False
+2018,B182,barrio,18,Villa de Vallecas,182,Santa Eugenia,Precio vivienda (€/m2),2143.0,False,False
+2019,B182,barrio,18,Villa de Vallecas,182,Santa Eugenia,Precio vivienda (€/m2),2285.0,False,False
+2020,B182,barrio,18,Villa de Vallecas,182,Santa Eugenia,Precio vivienda (€/m2),2115.0,False,False
+2021,B182,barrio,18,Villa de Vallecas,182,Santa Eugenia,Precio vivienda (€/m2),2913.0,False,False
+2022,B182,barrio,18,Villa de Vallecas,182,Santa Eugenia,Precio vivienda (€/m2),2237.0,False,False
+2017,B191,barrio,19,Vicálvaro,191,Casco Histórico de Vicálvaro,Precio vivienda (€/m2),,False,False
+2017,B191,barrio,19,Vicálvaro,191,Casco Histórico de Vicálvaro (Valdebernardo - Valderribas),Precio vivienda (€/m2),2432.0,False,False
+2017,B191,barrio,19,Vicálvaro,191,Casco Histórico de Vicálvaro (El Cañaveral - Los Berrocales),Precio vivienda (€/m2),,False,False
+2018,B191,barrio,19,Vicálvaro,191,Casco Histórico de Vicálvaro,Precio vivienda (€/m2),,False,False
+2018,B191,barrio,19,Vicálvaro,191,Casco Histórico de Vicálvaro (Valdebernardo - Valderribas),Precio vivienda (€/m2),,False,False
+2018,B191,barrio,19,Vicálvaro,191,Casco Histórico de Vicálvaro (El Cañaveral - Los Berrocales),Precio vivienda (€/m2),,False,False
+2019,B191,barrio,19,Vicálvaro,191,Casco Histórico de Vicálvaro,Precio vivienda (€/m2),2145.0,False,False
+2019,B191,barrio,19,Vicálvaro,191,Casco Histórico de Vicálvaro (Valdebernardo - Valderribas),Precio vivienda (€/m2),2895.0,False,False
+2019,B191,barrio,19,Vicálvaro,191,Casco Histórico de Vicálvaro (El Cañaveral - Los Berrocales),Precio vivienda (€/m2),2420.0,False,False
+2020,B191,barrio,19,Vicálvaro,191,Casco Histórico de Vicálvaro,Precio vivienda (€/m2),2067.0,False,False
+2020,B191,barrio,19,Vicálvaro,191,Casco Histórico de Vicálvaro (Valdebernardo - Valderribas),Precio vivienda (€/m2),2975.0,False,False
+2020,B191,barrio,19,Vicálvaro,191,Casco Histórico de Vicálvaro (El Cañaveral - Los Berrocales),Precio vivienda (€/m2),2413.0,False,False
+2021,B191,barrio,19,Vicálvaro,191,Casco Histórico de Vicálvaro,Precio vivienda (€/m2),2073.0,False,False
+2021,B191,barrio,19,Vicálvaro,191,Casco Histórico de Vicálvaro (Valdebernardo - Valderribas),Precio vivienda (€/m2),3000.0,False,False
+2021,B191,barrio,19,Vicálvaro,191,Casco Histórico de Vicálvaro (El Cañaveral - Los Berrocales),Precio vivienda (€/m2),2878.0,False,False
+2022,B191,barrio,19,Vicálvaro,191,Casco Histórico de Vicálvaro,Precio vivienda (€/m2),2478.0,False,False
+2022,B191,barrio,19,Vicálvaro,191,Casco Histórico de Vicálvaro (Valdebernardo - Valderribas),Precio vivienda (€/m2),3225.0,False,False
+2022,B191,barrio,19,Vicálvaro,191,Casco Histórico de Vicálvaro (El Cañaveral - Los Berrocales),Precio vivienda (€/m2),,False,False
+2017,B192,barrio,19,Vicálvaro,192,Ambroz,Precio vivienda (€/m2),1611.0,False,False
+2018,B192,barrio,19,Vicálvaro,192,Ambroz,Precio vivienda (€/m2),1956.0,False,False
+2019,B192,barrio,19,Vicálvaro,192,Ambroz,Precio vivienda (€/m2),2092.0,False,False
+2020,B192,barrio,19,Vicálvaro,192,Ambroz,Precio vivienda (€/m2),2027.0,False,False
+2021,B192,barrio,19,Vicálvaro,192,Ambroz,Precio vivienda (€/m2),2032.0,False,False
+2022,B192,barrio,19,Vicálvaro,192,Ambroz,Precio vivienda (€/m2),3073.0,False,False
+2017,B201,barrio,20,San Blas-Canillejas,201,Simancas,Precio vivienda (€/m2),2308.0,False,False
+2018,B201,barrio,20,San Blas-Canillejas,201,Simancas,Precio vivienda (€/m2),2511.0,False,False
+2019,B201,barrio,20,San Blas-Canillejas,201,Simancas,Precio vivienda (€/m2),2600.0,False,False
+2020,B201,barrio,20,San Blas-Canillejas,201,Simancas,Precio vivienda (€/m2),2632.0,False,False
+2021,B201,barrio,20,San Blas-Canillejas,201,Simancas,Precio vivienda (€/m2),2620.0,False,False
+2022,B201,barrio,20,San Blas-Canillejas,201,Simancas,Precio vivienda (€/m2),2898.0,False,False
+2017,B202,barrio,20,San Blas-Canillejas,202,Hellín,Precio vivienda (€/m2),,False,False
+2018,B202,barrio,20,San Blas-Canillejas,202,Hellín,Precio vivienda (€/m2),,False,False
+2019,B202,barrio,20,San Blas-Canillejas,202,Hellín,Precio vivienda (€/m2),1925.0,False,False
+2020,B202,barrio,20,San Blas-Canillejas,202,Hellín,Precio vivienda (€/m2),1904.0,False,False
+2021,B202,barrio,20,San Blas-Canillejas,202,Hellín,Precio vivienda (€/m2),2007.0,False,False
+2022,B202,barrio,20,San Blas-Canillejas,202,Hellín,Precio vivienda (€/m2),2159.0,False,False
+2017,B203,barrio,20,San Blas-Canillejas,203,Amposta,Precio vivienda (€/m2),,False,False
+2018,B203,barrio,20,San Blas-Canillejas,203,Amposta,Precio vivienda (€/m2),,False,False
+2019,B203,barrio,20,San Blas-Canillejas,203,Amposta,Precio vivienda (€/m2),2073.0,False,False
+2020,B203,barrio,20,San Blas-Canillejas,203,Amposta,Precio vivienda (€/m2),1880.0,False,False
+2021,B203,barrio,20,San Blas-Canillejas,203,Amposta,Precio vivienda (€/m2),1851.0,False,False
+2022,B203,barrio,20,San Blas-Canillejas,203,Amposta,Precio vivienda (€/m2),2095.0,False,False
+2017,B204,barrio,20,San Blas-Canillejas,204,Arcos,Precio vivienda (€/m2),1817.0,False,False
+2018,B204,barrio,20,San Blas-Canillejas,204,Arcos,Precio vivienda (€/m2),2084.0,False,False
+2019,B204,barrio,20,San Blas-Canillejas,204,Arcos,Precio vivienda (€/m2),2130.0,False,False
+2020,B204,barrio,20,San Blas-Canillejas,204,Arcos,Precio vivienda (€/m2),2181.0,False,False
+2021,B204,barrio,20,San Blas-Canillejas,204,Arcos,Precio vivienda (€/m2),2064.0,False,False
+2022,B204,barrio,20,San Blas-Canillejas,204,Arcos,Precio vivienda (€/m2),2243.0,False,False
+2017,B205,barrio,20,San Blas-Canillejas,205,Rosas,Precio vivienda (€/m2),2854.0,False,False
+2018,B205,barrio,20,San Blas-Canillejas,205,Rosas,Precio vivienda (€/m2),2993.0,False,False
+2019,B205,barrio,20,San Blas-Canillejas,205,Rosas,Precio vivienda (€/m2),3121.0,False,False
+2020,B205,barrio,20,San Blas-Canillejas,205,Rosas,Precio vivienda (€/m2),2942.0,False,False
+2021,B205,barrio,20,San Blas-Canillejas,205,Rosas,Precio vivienda (€/m2),3332.0,False,False
+2022,B205,barrio,20,San Blas-Canillejas,205,Rosas,Precio vivienda (€/m2),3522.0,False,False
+2017,B206,barrio,20,San Blas-Canillejas,206,Rejas,Precio vivienda (€/m2),2920.0,False,False
+2018,B206,barrio,20,San Blas-Canillejas,206,Rejas,Precio vivienda (€/m2),3133.0,False,False
+2019,B206,barrio,20,San Blas-Canillejas,206,Rejas,Precio vivienda (€/m2),3022.0,False,False
+2020,B206,barrio,20,San Blas-Canillejas,206,Rejas,Precio vivienda (€/m2),3069.0,False,False
+2021,B206,barrio,20,San Blas-Canillejas,206,Rejas,Precio vivienda (€/m2),3128.0,False,False
+2022,B206,barrio,20,San Blas-Canillejas,206,Rejas,Precio vivienda (€/m2),3141.0,False,False
+2017,B207,barrio,20,San Blas-Canillejas,207,Canillejas,Precio vivienda (€/m2),2033.0,False,False
+2018,B207,barrio,20,San Blas-Canillejas,207,Canillejas,Precio vivienda (€/m2),2100.0,False,False
+2019,B207,barrio,20,San Blas-Canillejas,207,Canillejas,Precio vivienda (€/m2),2360.0,False,False
+2020,B207,barrio,20,San Blas-Canillejas,207,Canillejas,Precio vivienda (€/m2),2352.0,False,False
+2021,B207,barrio,20,San Blas-Canillejas,207,Canillejas,Precio vivienda (€/m2),2355.0,False,False
+2022,B207,barrio,20,San Blas-Canillejas,207,Canillejas,Precio vivienda (€/m2),2531.0,False,False
+2017,B208,barrio,20,San Blas-Canillejas,208,Salvador,Precio vivienda (€/m2),3265.0,False,False
+2018,B208,barrio,20,San Blas-Canillejas,208,Salvador,Precio vivienda (€/m2),,False,False
+2019,B208,barrio,20,San Blas-Canillejas,208,Salvador,Precio vivienda (€/m2),3074.0,False,False
+2020,B208,barrio,20,San Blas-Canillejas,208,Salvador,Precio vivienda (€/m2),3422.0,False,False
+2021,B208,barrio,20,San Blas-Canillejas,208,Salvador,Precio vivienda (€/m2),3462.0,False,False
+2022,B208,barrio,20,San Blas-Canillejas,208,Salvador,Precio vivienda (€/m2),3437.0,False,False
+2017,B211,barrio,21,Barajas,211,Alameda de Osuna,Precio vivienda (€/m2),2884.0,False,False
+2018,B211,barrio,21,Barajas,211,Alameda de Osuna,Precio vivienda (€/m2),3185.0,False,False
+2019,B211,barrio,21,Barajas,211,Alameda de Osuna,Precio vivienda (€/m2),3273.0,False,False
+2020,B211,barrio,21,Barajas,211,Alameda de Osuna,Precio vivienda (€/m2),3376.0,False,False
+2021,B211,barrio,21,Barajas,211,Alameda de Osuna,Precio vivienda (€/m2),3542.0,False,False
+2022,B211,barrio,21,Barajas,211,Alameda de Osuna,Precio vivienda (€/m2),3628.0,False,False
+2017,B212,barrio,21,Barajas,212,Aeropuerto,Precio vivienda (€/m2),,False,False
+2018,B212,barrio,21,Barajas,212,Aeropuerto,Precio vivienda (€/m2),,False,False
+2019,B212,barrio,21,Barajas,212,Aeropuerto,Precio vivienda (€/m2),,False,False
+2020,B212,barrio,21,Barajas,212,Aeropuerto,Precio vivienda (€/m2),,False,False
+2021,B212,barrio,21,Barajas,212,Aeropuerto,Precio vivienda (€/m2),,False,False
+2022,B212,barrio,21,Barajas,212,Aeropuerto,Precio vivienda (€/m2),,False,False
+2017,B213,barrio,21,Barajas,213,Casco Histórico de Barajas,Precio vivienda (€/m2),,False,False
+2018,B213,barrio,21,Barajas,213,Casco Histórico de Barajas,Precio vivienda (€/m2),,False,False
+2019,B213,barrio,21,Barajas,213,Casco Histórico de Barajas,Precio vivienda (€/m2),3104.0,False,False
+2020,B213,barrio,21,Barajas,213,Casco Histórico de Barajas,Precio vivienda (€/m2),2749.0,False,False
+2021,B213,barrio,21,Barajas,213,Casco Histórico de Barajas,Precio vivienda (€/m2),2973.0,False,False
+2022,B213,barrio,21,Barajas,213,Casco Histórico de Barajas,Precio vivienda (€/m2),2992.0,False,False
+2017,B214,barrio,21,Barajas,214,Timón,Precio vivienda (€/m2),,False,False
+2018,B214,barrio,21,Barajas,214,Timón,Precio vivienda (€/m2),,False,False
+2019,B214,barrio,21,Barajas,214,Timón,Precio vivienda (€/m2),3088.0,False,False
+2020,B214,barrio,21,Barajas,214,Timón,Precio vivienda (€/m2),3013.0,False,True
+2021,B214,barrio,21,Barajas,214,Timón,Precio vivienda (€/m2),3013.0,True,True
+2022,B214,barrio,21,Barajas,214,Timón,Precio vivienda (€/m2),3164.0,False,False
+2017,B215,barrio,21,Barajas,215,Corralejos,Precio vivienda (€/m2),,False,False
+2018,B215,barrio,21,Barajas,215,Corralejos,Precio vivienda (€/m2),,False,False
+2019,B215,barrio,21,Barajas,215,Corralejos,Precio vivienda (€/m2),3476.0,False,False
+2020,B215,barrio,21,Barajas,215,Corralejos,Precio vivienda (€/m2),3454.0,False,False
+2021,B215,barrio,21,Barajas,215,Corralejos,Precio vivienda (€/m2),3688.0,False,False
+2022,B215,barrio,21,Barajas,215,Corralejos,Precio vivienda (€/m2),3742.0,False,False
+2017,CIUDAD,ciudad,,Ciudad de Madrid,,,Precio vivienda (€/m2),3285.0,False,False
+2018,CIUDAD,ciudad,,Ciudad de Madrid,,,Precio vivienda (€/m2),3844.0,False,False
+2019,CIUDAD,ciudad,,Ciudad de Madrid,,,Precio vivienda (€/m2),3732.0,False,False
+2020,CIUDAD,ciudad,,Ciudad de Madrid,,,Precio vivienda (€/m2),3682.0,False,False
+2021,CIUDAD,ciudad,,Ciudad de Madrid,,,Precio vivienda (€/m2),3700.0,False,False
+2022,CIUDAD,ciudad,,Ciudad de Madrid,,,Precio vivienda (€/m2),3939.0,False,False
+2017,D01,distrito,01,Centro,,,Precio vivienda (€/m2),4599.0,False,False
+2018,D01,distrito,01,Centro,,,Precio vivienda (€/m2),4975.0,False,False
+2019,D01,distrito,01,Centro,,,Precio vivienda (€/m2),5096.0,False,False
+2020,D01,distrito,01,Centro,,,Precio vivienda (€/m2),4865.0,False,False
+2021,D01,distrito,01,Centro,,,Precio vivienda (€/m2),4842.0,False,False
+2022,D01,distrito,01,Centro,,,Precio vivienda (€/m2),5205.0,False,False
+2017,D02,distrito,02,Arganzuela,,,Precio vivienda (€/m2),3529.0,False,False
+2018,D02,distrito,02,Arganzuela,,,Precio vivienda (€/m2),3919.0,False,False
+2019,D02,distrito,02,Arganzuela,,,Precio vivienda (€/m2),3983.0,False,False
+2020,D02,distrito,02,Arganzuela,,,Precio vivienda (€/m2),3888.0,False,False
+2021,D02,distrito,02,Arganzuela,,,Precio vivienda (€/m2),4059.0,False,False
+2022,D02,distrito,02,Arganzuela,,,Precio vivienda (€/m2),4331.0,False,False
+2017,D03,distrito,03,Retiro,,,Precio vivienda (€/m2),4353.0,False,False
+2018,D03,distrito,03,Retiro,,,Precio vivienda (€/m2),4791.0,False,False
+2019,D03,distrito,03,Retiro,,,Precio vivienda (€/m2),4572.0,False,False
+2020,D03,distrito,03,Retiro,,,Precio vivienda (€/m2),4502.0,False,False
+2021,D03,distrito,03,Retiro,,,Precio vivienda (€/m2),4733.0,False,False
+2022,D03,distrito,03,Retiro,,,Precio vivienda (€/m2),5017.0,False,False
+2017,D04,distrito,04,Salamanca,,,Precio vivienda (€/m2),5479.0,False,False
+2018,D04,distrito,04,Salamanca,,,Precio vivienda (€/m2),6043.0,False,False
+2019,D04,distrito,04,Salamanca,,,Precio vivienda (€/m2),5872.0,False,False
+2020,D04,distrito,04,Salamanca,,,Precio vivienda (€/m2),5740.0,False,False
+2021,D04,distrito,04,Salamanca,,,Precio vivienda (€/m2),6088.0,False,False
+2022,D04,distrito,04,Salamanca,,,Precio vivienda (€/m2),6633.0,False,False
+2017,D05,distrito,05,Chamartín,,,Precio vivienda (€/m2),4564.0,False,False
+2018,D05,distrito,05,Chamartín,,,Precio vivienda (€/m2),5016.0,False,False
+2019,D05,distrito,05,Chamartín,,,Precio vivienda (€/m2),5070.0,False,False
+2020,D05,distrito,05,Chamartín,,,Precio vivienda (€/m2),4999.0,False,False
+2021,D05,distrito,05,Chamartín,,,Precio vivienda (€/m2),5110.0,False,False
+2022,D05,distrito,05,Chamartín,,,Precio vivienda (€/m2),5590.0,False,False
+2017,D06,distrito,06,Tetuán,,,Precio vivienda (€/m2),3151.0,False,False
+2018,D06,distrito,06,Tetuán,,,Precio vivienda (€/m2),3601.0,False,False
+2019,D06,distrito,06,Tetuán,,,Precio vivienda (€/m2),3635.0,False,False
+2020,D06,distrito,06,Tetuán,,,Precio vivienda (€/m2),3649.0,False,False
+2021,D06,distrito,06,Tetuán,,,Precio vivienda (€/m2),3676.0,False,False
+2022,D06,distrito,06,Tetuán,,,Precio vivienda (€/m2),4051.0,False,False
+2017,D07,distrito,07,Chamberí,,,Precio vivienda (€/m2),4811.0,False,False
+2018,D07,distrito,07,Chamberí,,,Precio vivienda (€/m2),5200.0,False,False
+2019,D07,distrito,07,Chamberí,,,Precio vivienda (€/m2),5304.0,False,False
+2020,D07,distrito,07,Chamberí,,,Precio vivienda (€/m2),5283.0,False,False
+2021,D07,distrito,07,Chamberí,,,Precio vivienda (€/m2),5427.0,False,False
+2022,D07,distrito,07,Chamberí,,,Precio vivienda (€/m2),5870.0,False,False
+2017,D08,distrito,08,Fuencarral-El Pardo,,,Precio vivienda (€/m2),3174.0,False,False
+2018,D08,distrito,08,Fuencarral-El Pardo,,,Precio vivienda (€/m2),3463.0,False,False
+2019,D08,distrito,08,Fuencarral-El Pardo,,,Precio vivienda (€/m2),3548.0,False,False
+2020,D08,distrito,08,Fuencarral-El Pardo,,,Precio vivienda (€/m2),3491.0,False,False
+2021,D08,distrito,08,Fuencarral-El Pardo,,,Precio vivienda (€/m2),3617.0,False,False
+2022,D08,distrito,08,Fuencarral-El Pardo,,,Precio vivienda (€/m2),3807.0,False,False
+2017,D09,distrito,09,Moncloa-Aravaca,,,Precio vivienda (€/m2),3915.0,False,False
+2018,D09,distrito,09,Moncloa-Aravaca,,,Precio vivienda (€/m2),4221.0,False,False
+2019,D09,distrito,09,Moncloa-Aravaca,,,Precio vivienda (€/m2),3946.0,False,False
+2020,D09,distrito,09,Moncloa-Aravaca,,,Precio vivienda (€/m2),3912.0,False,False
+2021,D09,distrito,09,Moncloa-Aravaca,,,Precio vivienda (€/m2),4075.0,False,False
+2022,D09,distrito,09,Moncloa-Aravaca,,,Precio vivienda (€/m2),4291.0,False,False
+2017,D10,distrito,10,Latina,,,Precio vivienda (€/m2),1977.0,False,False
+2018,D10,distrito,10,Latina,,,Precio vivienda (€/m2),2307.0,False,False
+2019,D10,distrito,10,Latina,,,Precio vivienda (€/m2),2299.0,False,False
+2020,D10,distrito,10,Latina,,,Precio vivienda (€/m2),2246.0,False,False
+2021,D10,distrito,10,Latina,,,Precio vivienda (€/m2),2270.0,False,False
+2022,D10,distrito,10,Latina,,,Precio vivienda (€/m2),2476.0,False,False
+2017,D11,distrito,11,Carabanchel,,,Precio vivienda (€/m2),1874.0,False,False
+2018,D11,distrito,11,Carabanchel,,,Precio vivienda (€/m2),2101.0,False,False
+2019,D11,distrito,11,Carabanchel,,,Precio vivienda (€/m2),2187.0,False,False
+2020,D11,distrito,11,Carabanchel,,,Precio vivienda (€/m2),2165.0,False,False
+2021,D11,distrito,11,Carabanchel,,,Precio vivienda (€/m2),2148.0,False,False
+2022,D11,distrito,11,Carabanchel,,,Precio vivienda (€/m2),2333.0,False,False
+2017,D12,distrito,12,Usera,,,Precio vivienda (€/m2),1710.0,False,False
+2018,D12,distrito,12,Usera,,,Precio vivienda (€/m2),2008.0,False,False
+2019,D12,distrito,12,Usera,,,Precio vivienda (€/m2),2043.0,False,False
+2020,D12,distrito,12,Usera,,,Precio vivienda (€/m2),1942.0,False,False
+2021,D12,distrito,12,Usera,,,Precio vivienda (€/m2),2013.0,False,False
+2022,D12,distrito,12,Usera,,,Precio vivienda (€/m2),2182.0,False,False
+2017,D13,distrito,13,Puente de Vallecas,,,Precio vivienda (€/m2),1583.0,False,False
+2018,D13,distrito,13,Puente de Vallecas,,,Precio vivienda (€/m2),1821.0,False,False
+2019,D13,distrito,13,Puente de Vallecas,,,Precio vivienda (€/m2),1957.0,False,False
+2020,D13,distrito,13,Puente de Vallecas,,,Precio vivienda (€/m2),1887.0,False,False
+2021,D13,distrito,13,Puente de Vallecas,,,Precio vivienda (€/m2),1920.0,False,False
+2022,D13,distrito,13,Puente de Vallecas,,,Precio vivienda (€/m2),2112.0,False,False
+2017,D14,distrito,14,Moratalaz,,,Precio vivienda (€/m2),2269.0,False,False
+2018,D14,distrito,14,Moratalaz,,,Precio vivienda (€/m2),2568.0,False,False
+2019,D14,distrito,14,Moratalaz,,,Precio vivienda (€/m2),2500.0,False,False
+2020,D14,distrito,14,Moratalaz,,,Precio vivienda (€/m2),2569.0,False,False
+2021,D14,distrito,14,Moratalaz,,,Precio vivienda (€/m2),2531.0,False,False
+2022,D14,distrito,14,Moratalaz,,,Precio vivienda (€/m2),2614.0,False,False
+2017,D15,distrito,15,Ciudad Lineal,,,Precio vivienda (€/m2),2724.0,False,False
+2018,D15,distrito,15,Ciudad Lineal,,,Precio vivienda (€/m2),3000.0,False,False
+2019,D15,distrito,15,Ciudad Lineal,,,Precio vivienda (€/m2),3020.0,False,False
+2020,D15,distrito,15,Ciudad Lineal,,,Precio vivienda (€/m2),2912.0,False,False
+2021,D15,distrito,15,Ciudad Lineal,,,Precio vivienda (€/m2),2968.0,False,False
+2022,D15,distrito,15,Ciudad Lineal,,,Precio vivienda (€/m2),3255.0,False,False
+2017,D16,distrito,16,Hortaleza,,,Precio vivienda (€/m2),3203.0,False,False
+2018,D16,distrito,16,Hortaleza,,,Precio vivienda (€/m2),3541.0,False,False
+2019,D16,distrito,16,Hortaleza,,,Precio vivienda (€/m2),2687.0,False,False
+2020,D16,distrito,16,Hortaleza,,,Precio vivienda (€/m2),3668.0,False,False
+2021,D16,distrito,16,Hortaleza,,,Precio vivienda (€/m2),3801.0,False,False
+2022,D16,distrito,16,Hortaleza,,,Precio vivienda (€/m2),3824.0,False,False
+2017,D17,distrito,17,Villaverde,,,Precio vivienda (€/m2),1440.0,False,False
+2018,D17,distrito,17,Villaverde,,,Precio vivienda (€/m2),1644.0,False,False
+2019,D17,distrito,17,Villaverde,,,Precio vivienda (€/m2),1730.0,False,False
+2020,D17,distrito,17,Villaverde,,,Precio vivienda (€/m2),1706.0,False,False
+2021,D17,distrito,17,Villaverde,,,Precio vivienda (€/m2),1690.0,False,False
+2022,D17,distrito,17,Villaverde,,,Precio vivienda (€/m2),1834.0,False,False
+2017,D18,distrito,18,Villa de Vallecas,,,Precio vivienda (€/m2),2147.0,False,False
+2018,D18,distrito,18,Villa de Vallecas,,,Precio vivienda (€/m2),2338.0,False,False
+2019,D18,distrito,18,Villa de Vallecas,,,Precio vivienda (€/m2),2434.0,False,False
+2020,D18,distrito,18,Villa de Vallecas,,,Precio vivienda (€/m2),2384.0,False,False
+2021,D18,distrito,18,Villa de Vallecas,,,Precio vivienda (€/m2),2372.0,False,False
+2022,D18,distrito,18,Villa de Vallecas,,,Precio vivienda (€/m2),2529.0,False,False
+2017,D19,distrito,19,Vicálvaro,,,Precio vivienda (€/m2),1938.0,False,False
+2018,D19,distrito,19,Vicálvaro,,,Precio vivienda (€/m2),2227.0,False,False
+2019,D19,distrito,19,Vicálvaro,,,Precio vivienda (€/m2),2355.0,False,False
+2020,D19,distrito,19,Vicálvaro,,,Precio vivienda (€/m2),2318.0,False,False
+2021,D19,distrito,19,Vicálvaro,,,Precio vivienda (€/m2),2413.0,False,False
+2022,D19,distrito,19,Vicálvaro,,,Precio vivienda (€/m2),2708.0,False,False
+2017,D20,distrito,20,San Blas-Canillejas,,,Precio vivienda (€/m2),2489.0,False,False
+2018,D20,distrito,20,San Blas-Canillejas,,,Precio vivienda (€/m2),2595.0,False,False
+2019,D20,distrito,20,San Blas-Canillejas,,,Precio vivienda (€/m2),2488.0,False,False
+2020,D20,distrito,20,San Blas-Canillejas,,,Precio vivienda (€/m2),2558.0,False,False
+2021,D20,distrito,20,San Blas-Canillejas,,,Precio vivienda (€/m2),2596.0,False,False
+2022,D20,distrito,20,San Blas-Canillejas,,,Precio vivienda (€/m2),2776.0,False,False
+2017,D21,distrito,21,Barajas,,,Precio vivienda (€/m2),2993.0,False,False
+2018,D21,distrito,21,Barajas,,,Precio vivienda (€/m2),3242.0,False,False
+2019,D21,distrito,21,Barajas,,,Precio vivienda (€/m2),3203.0,False,False
+2020,D21,distrito,21,Barajas,,,Precio vivienda (€/m2),3147.0,False,False
+2021,D21,distrito,21,Barajas,,,Precio vivienda (€/m2),3360.0,False,False
+2022,D21,distrito,21,Barajas,,,Precio vivienda (€/m2),3414.0,False,False
