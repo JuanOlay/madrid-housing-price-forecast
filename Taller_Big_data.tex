@@ -1,0 +1,687 @@
+% =====================================================================
+% PLANTILLA IEEE - Proyecto: Predicción del alza de precios de vivienda
+%                             en Madrid mediante Big Data
+% =====================================================================
+% Compilar DOS VECES seguidas para que las citas [1], [2] y las
+% referencias cruzadas (Tabla, Fig.) dejen de aparecer como "?".
+%   pdflatex proyecto_prediccion_vivienda_madrid.tex
+%   pdflatex proyecto_prediccion_vivienda_madrid.tex
+% =====================================================================
+
+\documentclass[10pt,conference]{IEEEtran}
+
+% ------------------------- PAQUETES -------------------------
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{url}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit}
+
+\begin{document}
+
+% ------------------------- TÍTULO -------------------------
+\title{Predicción del Alza de Precios de Vivienda en Madrid mediante\\
+Técnicas de Big Data}
+
+% ------------------------- AUTORES -------------------------
+\author{\IEEEauthorblockN{Juan Felipe Guevara Olaya}
+\IEEEauthorblockA{\textit{Facultad de Ingeniería / Planeación de Proyectos y Big Data} \\
+\textit{Universidad Distrital Francisco José de Caldas}
+}}
+
+\maketitle
+
+\begin{abstract}
+Este documento presenta la planeación y la construcción de un sistema de
+software que predice, mes a mes y hasta un horizonte de doce meses, la
+evolución del precio de venta de la vivienda por distrito y por barrio de
+Madrid. El \textit{data pipeline} se diseña siguiendo la guía del curso
+AWS Data Engineering (módulos 1 a 6): se definen las decisiones que el
+sistema debe apoyar, se caracterizan los datos mediante las cinco V, se
+selecciona el patrón de movimiento de datos, se documentan las decisiones
+de seguridad y escalado, y se describen las etapas de ingesta y de
+\textit{data wrangling} que producen los conjuntos limpios que alimentan
+los modelos de aprendizaje automático y la visualización. La evaluación se
+realiza con validación temporal frente a líneas base simples. Los modelos
+de aprendizaje automático evaluados (Ridge y XGBoost) no superaron a las
+reglas simples a doce meses, por lo que el pronóstico por barrio se basa en
+reglas y el modelo se presenta como un escenario adicional.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Big Data, aprendizaje automático, predicción de precios, mercado
+inmobiliario, Madrid, \textit{data pipeline}, ingeniería de datos,
+planeación de proyectos de software
+\end{IEEEkeywords}
+
+\section{Introducción}
+
+La escalada sostenida de los precios de la vivienda en las grandes ciudades
+se ha consolidado como uno de los fenómenos socioeconómicos más relevantes
+de las últimas dos décadas. Diversos estudios han demostrado que este
+incremento no obedece a una causa aislada, sino a la convergencia de varios
+factores estructurales. Findeisen \cite{findeisen2022} argumenta que el
+auge de las economías de aglomeración concentra empleos de alta
+remuneración en zonas metropolitanas centrales, atrayendo a trabajadores
+altamente calificados dispuestos a pagar sumas cada vez mayores por vivir
+cerca de esas oportunidades, lo cual convierte a la propiedad residencial
+en un activo cuya revalorización resulta atractiva para inversionistas. En
+la misma línea, Wetzstein \cite{wetzstein2017} señala que el gasto asociado
+a la vivienda ha crecido más rápido que los salarios en numerosos centros
+urbanos del mundo, un desequilibrio impulsado por la reurbanización
+acelerada de capital y personas, el acceso a crédito barato y el aumento de
+la desigualdad social tras la crisis financiera global.
+
+En el contexto específico de España, esta problemática adquiere matices
+particulares. Garcia-López et al. \cite{garcialopez2020} documentaron, a
+partir de datos de plataformas como Idealista e Inside Airbnb, cómo el
+auge del alquiler turístico de corta duración desplaza unidades del
+mercado de alquiler tradicional en Barcelona, elevando los precios en los
+barrios con mayor atractivo turístico. De manera complementaria, Cró y
+Martins \cite{cro2024} confirmaron mediante pruebas de causalidad de
+Granger que la actividad turística incide de forma significativa sobre los
+precios de la vivienda tanto a corto como a largo plazo en los países
+dependientes del turismo, entre ellos España. A esto se suma la
+persistencia de la financiarización del sector inmobiliario español:
+Martínez y Gil \cite{martinez2024} evidencian que, más de una década
+después de la crisis de 2008, las causas estructurales de la crisis de
+asequibilidad no se han revertido, lo que ha derivado en movimientos
+sociales que exigen soluciones desde la base. Estos antecedentes sustentan
+la elección de una ciudad como Madrid, donde confluyen alta presión de
+demanda, actividad turística intensa y disponibilidad de fuentes de datos
+públicos idóneas para el análisis propuesto.
+
+Frente a esta problemática, distintos trabajos han explorado el uso de
+macrodatos y aprendizaje automático como herramienta para anticipar el
+comportamiento del mercado inmobiliario. Pérez-Rave, Correa-Morales y
+González-Echavarría \cite{perezrave2019} plantean que, si bien los modelos
+hedónicos tradicionales se han empleado principalmente con fines
+inferenciales, el aprendizaje automático aplicado a grandes volúmenes de
+datos posee un potencial considerable para la predicción, proponiendo un
+procedimiento de selección incremental de variables para mejorar la
+capacidad predictiva de dichos modelos. Retomando esta idea, el presente
+proyecto propone el desarrollo de un sistema de software que, mediante
+técnicas de Big Data y Machine Learning, integre fuentes públicas de datos
+inmobiliarios, catastrales y socioeconómicos de Madrid con el fin de
+estimar y anticipar la evolución de los precios de la vivienda por
+distrito y por barrio, replicando y extendiendo la lógica
+inferencial-predictiva planteada por dichos autores.
+
+Existen, no obstante, proyectos previos que han abordado objetivos
+similares y frente a los cuales este trabajo busca diferenciarse. Singh,
+Sharma y Dubey \cite{singh2020} desarrollaron un modelo de analítica de
+macrodatos para predecir precios inmobiliarios comparando regresión
+lineal, LASSO, random forest y gradient boosting, mientras que Ho, Tang y
+Wong \cite{ho2021} aplicaron support vector machines, random forest y
+gradient boosting machine sobre cerca de 40{,}000 transacciones en Hong
+Kong. Por su parte, Kang et al. \cite{kang2020} incorporaron múltiples
+fuentes de datos geoespaciales (geo-big-data) para explicar la
+revalorización de precios, y Adebowale, Akinwale y Ogundokun
+\cite{adebowale2022} realizaron un análisis comparativo de algoritmos
+supervisados orientado específicamente a este problema. A diferencia de
+estos antecedentes --centrados en su mayoría en mercados asiáticos,
+norteamericanos o en comparaciones puramente algorítmicas--, el presente
+proyecto se distingue por enfocarse en una ciudad española con fuentes de
+datos abiertos oficiales (Ayuntamiento de Madrid, INE, Catastro y
+Ministerio de Vivienda), por incorporar variables urbanas y de
+accesibilidad de forma geolocalizada, y por diseñarse como una herramienta
+de planeación replicable y escalable a otras ciudades, más allá de un
+ejercicio académico de comparación de algoritmos.
+
+En cuanto al alcance técnico, en esta primera fase el proyecto se plantea
+a corto plazo: el modelo predictivo estará diseñado para proyectar la
+evolución de los precios de vivienda hasta un horizonte máximo de un año,
+con incrementos mensuales, es decir, generando una estimación mes a mes
+en lugar de una única proyección anual agregada. Este alcance acotado
+permite validar el desempeño del modelo de forma progresiva y ajustarlo
+antes de considerar, en fases posteriores, horizontes de predicción más
+amplios. En el plano tecnológico, el desarrollo del sistema se realizará
+en Python, aprovechando su ecosistema de librerías para machine learning
+y procesamiento de datos, mientras que Power BI se empleará como
+herramienta de apoyo para la limpieza, transformación y visualización
+analítica de los datos previos al modelado. Finalmente, se busca que la
+interfaz final de la aplicación ofrezca una experiencia visual similar a
+la de plataformas de mapas interactivos como Google Maps, permitiendo al
+usuario explorar de manera intuitiva los precios actuales y las
+predicciones mensuales por distrito y barrio de la ciudad.
+
+Para estructurar la parte de ingeniería de datos, la construcción del
+\textit{data pipeline} se realiza de acuerdo con la guía del curso AWS
+Data Engineering \cite{awsde}, tomando como referencia los contenidos de
+sus módulos 1 a 6 (fundamentos de la ingeniería de datos, elementos de los
+datos, principios y patrones de diseño, seguridad y escalado, ingesta y
+preparación, e ingesta por lotes o por flujo). Cada decisión de diseño se
+formula como una de las preguntas que propone la guía y se responde para el
+caso de los precios de vivienda de Madrid. Los conceptos se aplican como
+criterio de diseño; las herramientas efectivamente empleadas son las de la
+sección de arquitectura tecnológica, y los servicios de AWS se mencionan
+como su equivalente conceptual cuando corresponde.
+
+En consecuencia, este documento presenta la planeación de un proyecto de
+software orientado a la predicción del alza de precios de vivienda en
+Madrid mediante técnicas de Big Data, tomando como base tanto la evidencia
+empírica sobre las causas estructurales del fenómeno como los avances
+metodológicos previos en modelos predictivos aplicados al sector
+inmobiliario. En las siguientes secciones se detallan los objetivos, la
+metodología, la construcción del \textit{data pipeline}, la arquitectura
+tecnológica y los resultados preliminares.
+
+
+\section{Objetivos}
+
+\subsection{Objetivo General}
+
+Desarrollar un sistema de software basado en técnicas de Big Data y
+Machine Learning que permita predecir el alza de los precios de vivienda
+en la ciudad de Madrid a corto plazo, con un horizonte máximo de un año y
+proyecciones mensuales, a través de una interfaz visual interactiva
+inspirada en plataformas de mapas como Google Maps.
+
+\subsection{Objetivos Específicos}
+\begin{itemize}
+    \item Recopilar y consolidar información pública sobre precios de
+    vivienda, datos catastrales y variables urbanas de Madrid,
+    provenientes de fuentes oficiales y abiertas.
+    \item Diseñar un proceso de limpieza y depuración de datos que
+    identifique y descarte la información irrelevante, incompleta o
+    inconsistente antes de alimentar el modelo predictivo.
+    \item Construir el \textit{data pipeline} del proyecto aplicando los
+    criterios de la guía AWS Data Engineering (módulos 1 a 6) y
+    documentando las decisiones de diseño tomadas.
+    \item Construir y entrenar un modelo de Machine Learning capaz de
+    proyectar la evolución mensual de los precios de vivienda por
+    distrito y por barrio, con un horizonte máximo de doce meses.
+    \item Emplear Power BI como herramienta de apoyo para la limpieza,
+    transformación y visualización analítica preliminar de los datos.
+    \item Diseñar y desarrollar una interfaz gráfica interactiva, con una
+    experiencia visual similar a la de Google Maps, que permita explorar
+    los precios actuales y las predicciones mes a mes por zona
+    geográfica.
+    \item Evaluar el desempeño del modelo predictivo mediante métricas de
+    error, con el fin de validar su precisión antes de considerar
+    horizontes de predicción más amplios en fases posteriores.
+\end{itemize}
+
+\section{Metodología y Fuentes de Datos}
+
+El desarrollo del proyecto se plantea en cuatro fases secuenciales, que se
+describen a continuación; la segunda y la tercera se detallan, con la guía
+del curso, en la Sección~\ref{sec:pipeline}.
+
+\subsection{Recolección de información}
+Consiste en la búsqueda, descarga y consolidación de los datos públicos
+disponibles sobre precios de vivienda, información catastral y variables
+urbanas de la ciudad de Madrid, provenientes de las fuentes oficiales
+identificadas en la Tabla \ref{tab:fuentes}.
+
+\subsection{Desecho de información no relevante}
+En esta fase se depura el conjunto de datos consolidado: se eliminan
+registros duplicados, incompletos o inconsistentes, se descartan variables
+que no aportan valor predictivo y se normalizan los formatos y unidades de
+medida entre las distintas fuentes, dejando un conjunto de datos limpio y
+homogéneo listo para el modelado.
+
+\subsection{Construcción del modelo predictivo}
+Con los datos ya depurados, se entrena el modelo de Machine Learning
+encargado de proyectar la evolución mensual de los precios de vivienda
+hasta un horizonte máximo de un año, evaluando su desempeño mediante
+métricas de error y ajustando sus parámetros de forma iterativa.
+
+El problema se plantea como \textit{aprendizaje supervisado de regresión}:
+a partir de variables calculadas en un mes de origen (ritmo del precio de
+venta a 1, 3, 6 y 12 meses, aceleración, ritmo del alquiler, rentabilidad
+bruta, precio relativo a la ciudad e indicador del periodo COVID), el
+modelo predice el cambio logarítmico del precio entre ese mes y $h$ meses
+después. Se usa una estrategia directa, con un modelo distinto por cada
+horizonte ($h=1,\dots,12$), entrenado con los 21 distritos de forma
+conjunta. Se comparan dos algoritmos: Ridge, una regresión lineal con
+regularización L2, y XGBoost, un conjunto de árboles de decisión de poca
+profundidad construidos de forma secuencial (\textit{gradient boosting}).
+
+Los datos del panel van de enero de 2015 a junio de 2026. Como las variables
+miran hasta doce meses hacia atrás, los ejemplos de entrenamiento comienzan
+en enero de 2016. La validación es temporal y nunca aleatoria: en cada
+origen de prueba solo se entrena con ejemplos cuyo resultado ya era conocido
+en esa fecha, y el desempeño se compara con tres líneas base (sin cambio,
+deriva de doce meses y deriva amortiguada).
+
+\subsection{Afinación de la parte visual}
+Finalmente, se diseña y ajusta la interfaz gráfica que mostrará los
+resultados del modelo, cuidando que la experiencia de usuario sea similar
+a la de plataformas de mapas interactivos como Google Maps, permitiendo
+explorar los precios y las predicciones por distrito y por barrio de
+manera intuitiva.
+
+\begin{table}[htbp]
+\caption{Fuentes de datos identificadas}
+\begin{center}
+\begin{tabular}{|p{2.4cm}|p{2.9cm}|p{1.3cm}|}
+\hline
+\textbf{Fuente} & \textbf{Tipo de dato} & \textbf{Frecuencia} \\
+\hline
+Banco de Datos del Ayuntamiento de Madrid & Precio de oferta de venta y de alquiler (EUR/m$^2$) por distrito y barrio & Mensual \\
+\hline
+Banco de Datos del Ayuntamiento de Madrid (estadística registral) & Transacciones, posesión de la vivienda, hipotecas y precio por barrio & Anual \\
+\hline
+INE (Instituto Nacional de Estadística) & Índice de Precios de Vivienda (IPV) & Trimestral \\
+\hline
+Ministerio de Vivienda y Agenda Urbana & Índice de precios de referencia de alquiler y compraventa & Trimestral \\
+\hline
+Sede Electrónica del Catastro & Datos catastrales (superficie, antigüedad, uso) & Continuo \\
+\hline
+Idealista / Fotocasa & Precios de oferta y series históricas & Trimestral \\
+\hline
+OpenStreetMap & Variables urbanas y de accesibilidad geolocalizadas & Continuo \\
+\hline
+\end{tabular}
+\label{tab:fuentes}
+\end{center}
+\end{table}
+
+\section{Construcción del Data Pipeline según la Guía AWS Data Engineering}
+\label{sec:pipeline}
+
+Esta sección responde, módulo por módulo, las preguntas de diseño que
+plantea la guía del curso \cite{awsde} para el caso del proyecto. La
+Tabla~\ref{tab:resumen} resume las respuestas y la Fig.~\ref{fig:pipeline}
+muestra el flujo completo.
+
+\subsection{Módulo 1: decisiones y datos necesarios}
+
+La guía parte de la premisa de que un \textit{pipeline} se construye para
+apoyar decisiones, y no al revés. Por ello, antes de recolectar datos se
+formularon las siguientes preguntas.
+
+\textbf{¿Qué decisiones se busca apoyar?} Las decisiones de interés son
+tres: (i) a qué distritos o barrios conviene dirigir una compra o una
+inversión inmobiliaria en los próximos doce meses, (ii) en qué zonas se
+espera una presión de precios que afecte la asequibilidad, y (iii) cuánta
+incertidumbre rodea cada estimación, de modo que la decisión no dependa de
+un único número.
+
+\textbf{¿Qué datos se necesitan?} Se necesitan series de precio de venta y
+de alquiler por unidad geográfica con la mayor profundidad histórica
+posible, indicadores del ciclo hipotecario y de la rotación de la vivienda
+(tiempo de posesión), y, en fases posteriores, variables catastrales y
+urbanas geolocalizadas. La unidad de análisis es el distrito (21 unidades
+más el total de la ciudad) y el barrio (131 unidades).
+
+\textbf{¿Cómo se analiza el flujo de datos?} Se parte de un inventario de
+fuentes y se traza el recorrido de cada una: origen, formato, frecuencia,
+transformaciones y destino. Este inventario se mantiene como parte de la
+documentación del proyecto y da lugar a la Fig.~\ref{fig:pipeline}.
+
+\subsection{Módulo 2: elementos de los datos}
+
+\textbf{Las cinco V.} La Tabla~\ref{tab:cincov} caracteriza los datos del
+proyecto. Una conclusión honesta de este análisis es que el volumen es
+moderado (decenas de miles de registros, no terabytes), de modo que el reto del proyecto
+es más de \textit{veracidad} y de \textit{variedad} que de capacidad de
+cómputo. Esto condiciona las decisiones de escalado de la
+Sección~\ref{sec:escalado}.
+
+\begin{table}[htbp]
+\caption{Las cinco V aplicadas a los datos del proyecto}
+\begin{center}
+\begin{tabular}{|p{1.5cm}|p{5.2cm}|}
+\hline
+\textbf{V} & \textbf{Caracterización} \\
+\hline
+Volumen & Moderado: decenas de miles de registros en los archivos originales, y miles de filas en los paneles de modelado. \\
+\hline
+Velocidad & Baja: actualización mensual (oferta) y anual (estadística registral). \\
+\hline
+Variedad & Series de venta y de alquiler, tablas anuales con categorías, y a futuro datos catastrales y geoespaciales. \\
+\hline
+Veracidad & Es la V crítica: valores ausentes, años copiados o incompletos, picos atípicos y diferencias entre series de distinto nivel. \\
+\hline
+Valor & Anticipar el precio a doce meses con una incertidumbre cuantificada. \\
+\hline
+\end{tabular}
+\label{tab:cincov}
+\end{center}
+\end{table}
+
+\textbf{¿Los datos son estructurados, semiestructurados o no
+estructurados?} Las series del Banco de Datos son datos estructurados
+(archivos CSV delimitados por punto y coma, con columnas de año, distrito,
+barrio, mes y valor). Los límites geográficos de distritos y barrios que
+requiere el mapa interactivo suelen distribuirse en formatos
+semiestructurados (GeoJSON). No se prevé el uso de datos no estructurados
+en esta fase.
+
+\textbf{¿Cómo se asegura el mejor valor de los datos?} El valor se protege
+con cuatro prácticas: controles de calidad en cada carga, conservación del
+dato original junto al corregido (con una columna de estado que indica si
+un valor es original, corregido o interpolado), comparación entre series
+que miden lo mismo con distinto detalle, y evaluación predictiva frente a
+una línea base, de modo que solo se conserve la información que mejora el
+pronóstico.
+
+\subsection{Módulo 3: principios y patrones de diseño}
+
+\textbf{¿Qué forma de movimiento de datos se usa?} La guía distingue el
+movimiento \textit{outside-in} (de fuentes externas hacia el almacén
+central), \textit{inside-out} (del almacén central hacia servicios
+especializados) y \textit{around the perimeter} (entre servicios
+periféricos, sin pasar por el centro). En el proyecto se emplean los dos
+primeros: la ingesta de los archivos públicos hacia la zona de datos
+originales es \textit{outside-in}, y la publicación de los conjuntos
+limpios y de los pronósticos hacia Power BI y hacia la interfaz de mapa es
+\textit{inside-out}. El patrón \textit{around the perimeter} no se emplea,
+porque todas las etapas dependen del almacén central.
+
+\textbf{Organización por zonas.} Los datos se organizan en tres zonas con
+una responsabilidad distinta: una zona de datos originales, inmutable
+(\texttt{raw}); una zona intermedia, regenerable, con los datos
+normalizados a formato largo (\texttt{interim}); y una zona de datos
+limpios, lista para el modelado y la visualización (\texttt{clean}). En
+una arquitectura en la nube estas zonas equivaldrían a prefijos de un
+almacén de objetos como Amazon S3.
+
+\subsection{Módulo 4: seguridad y escalado}
+\label{sec:escalado}
+
+\textbf{Seguridad.} Los datos provienen de fuentes públicas y están
+agregados por distrito y barrio; no contienen datos personales. Aun así,
+se aplican los principios de la guía: acceso con el mínimo privilegio,
+separación de los datos originales (solo lectura) respecto de los
+derivados, y control de versiones del código con Git/GitHub. En una
+migración a la nube, esto se traduciría en roles de acceso (IAM) y
+cifrado en reposo del almacén.
+
+\textbf{¿Se cuenta con alguna función de escalado?} En la implementación
+actual no: el procesamiento corre en una sola máquina porque el volumen no
+lo requiere. El diseño, sin embargo, es modular (una etapa por script, con
+entradas y salidas en archivos), lo que permite trasladar cada etapa a un
+servicio con escalado automático, por ejemplo trabajos de AWS Glue sobre
+datos en S3, sin rediseñar el flujo. Se considera que añadir escalado hoy
+sería sobredimensionar la solución.
+
+\subsection{Módulo 5: ingesta y preparación de los datos}
+
+\textbf{¿ETL o ELT?} El proyecto sigue un enfoque híbrido. Los datos se
+cargan primero sin modificar en la zona de originales (lo propio de ELT) y
+se transforman con código Python antes de ser publicados en la zona de
+datos limpios (lo propio de ETL). Se prefirió transformar antes de publicar
+porque los consumidores finales (modelo y Power BI) necesitan datos ya
+depurados y porque las reglas de limpieza son específicas del dominio.
+
+\textbf{\textit{Data wrangling}.} Las etapas propuestas por la guía
+(descubrimiento, estructuración, limpieza, enriquecimiento, validación y
+publicación) se aplican así:
+\begin{itemize}
+    \item \textbf{Descubrimiento:} informe de calidad por serie
+    (rango de fechas, duplicados, valores no positivos, cobertura y fecha
+    de inicio de cada distrito y barrio).
+    \item \textbf{Estructuración:} conversión de las cifras con punto como
+    separador de miles y coma decimal, separación del código y el nombre de
+    cada distrito o barrio, y paso de tablas anuales y mensuales a un
+    formato largo con un identificador único de serie.
+    \item \textbf{Limpieza:} los ceros se tratan como ausentes, los picos
+    atípicos que revierten al mes siguiente se corrigen, y los huecos de
+    hasta tres meses se interpolan; los huecos mayores quedan vacíos.
+    Cada valor conserva un estado (original, corregido, interpolado o
+    ausente).
+    \item \textbf{Enriquecimiento:} rentabilidad bruta (alquiler anualizado
+    entre precio de venta), indicador del periodo COVID y variables de
+    ritmo, aceleración y precio relativo a la ciudad.
+    \item \textbf{Validación:} control de coherencia de totales frente a la
+    suma de sus partes, comparación de series que miden lo mismo con
+    distinto nivel de detalle y detección de años copiados.
+    \item \textbf{Publicación:} paneles mensuales por distrito y por barrio
+    en la zona de datos limpios, consumidos por el modelo y por Power BI.
+\end{itemize}
+
+\subsection{Módulo 6: ingesta por lotes o por flujo}
+
+\textbf{¿Lotes o flujo?} La ingesta es por lotes. Ninguna de las fuentes
+emite eventos en tiempo real y la decisión a apoyar tiene un horizonte de
+meses, de modo que un esquema de flujo (como Amazon Kinesis) no aporta
+valor y añadiría complejidad.
+
+\textbf{¿Con qué frecuencia se reciben los datos?} Las series de oferta se
+publican mensualmente y las de estadística registral, anualmente. El
+\textit{pipeline} se ejecuta una vez por cada nueva publicación mensual.
+
+\textbf{¿Cuánto tiempo se almacenan los datos?} Los datos originales se
+conservan de forma permanente, porque son la base de la trazabilidad y de
+la reproducibilidad. Los datos intermedios y limpios se regeneran a
+demanda a partir de los originales, por lo que no requieren una política
+de retención propia.
+
+\textbf{¿Cuántos datos se procesan en una iteración?} En cada ejecución se
+reprocesa el histórico completo (recarga total): al tratarse de decenas de
+miles de registros, esto simplifica el diseño, evita errores de actualización
+incremental y permite que una corrección de una regla de limpieza se
+propague a toda la serie.
+
+\textbf{¿Cuántos datos debe mostrar una visualización?} Nunca los datos
+crudos. La visualización muestra el precio actual, el pronóstico a doce
+meses con su banda de incertidumbre y los escenarios de continuidad y de
+desaceleración, agregados por distrito (21) y por barrio (131). Esto
+mantiene la interfaz ágil y evita saturar al usuario.
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[
+  node distance=0.55cm,
+  caja/.style={draw, rounded corners=2pt, align=center, minimum height=1.0cm,
+               minimum width=2.1cm, font=\footnotesize},
+  flecha/.style={-{Stealth[length=2mm]}, thick},
+  etiqueta/.style={font=\scriptsize\itshape}
+]
+\node[caja] (fuentes) {Fuentes públicas\\(CSV, GeoJSON)};
+\node[caja, right=of fuentes] (raw) {Zona \texttt{raw}\\(originales)};
+\node[caja, right=of raw] (interim) {Zona \texttt{interim}\\(formato largo)};
+\node[caja, right=of interim] (clean) {Zona \texttt{clean}\\(paneles)};
+\node[caja, right=of clean] (modelo) {Modelos\\y pronóstico};
+\node[caja, right=of modelo] (salida) {Power BI\\y mapa interactivo};
+
+\draw[flecha] (fuentes) -- node[above, etiqueta]{outside-in} (raw);
+\draw[flecha] (raw) -- node[above, etiqueta]{wrangling} (interim);
+\draw[flecha] (interim) -- node[above, etiqueta]{limpieza} (clean);
+\draw[flecha] (clean) -- (modelo);
+\draw[flecha] (modelo) -- node[above, etiqueta]{inside-out} (salida);
+\end{tikzpicture}
+\caption{Flujo del \textit{data pipeline} por lotes del proyecto.}
+\label{fig:pipeline}
+\end{figure*}
+
+\begin{table*}[t]
+\caption{Resumen de decisiones de diseño según la guía del curso}
+\begin{center}
+\begin{tabular}{p{1.1cm}p{5.2cm}p{9.8cm}}
+\toprule
+\textbf{Módulo} & \textbf{Pregunta de diseño} & \textbf{Decisión en el proyecto} \\
+\midrule
+1 & Decisiones a apoyar y datos necesarios & Dónde invertir, dónde hay presión de precios y con cuánta incertidumbre; series de venta y alquiler por distrito y barrio. \\
+2 & Cinco V; tipo de dato; mejor valor & Volumen moderado y veracidad crítica; datos estructurados (CSV) y semiestructurados (GeoJSON); control de calidad y línea base. \\
+3 & Dirección del movimiento de datos & \textit{Outside-in} para la ingesta e \textit{inside-out} para la publicación; no se usa \textit{around the perimeter}. \\
+4 & Seguridad y función de escalado & Datos públicos y agregados; sin escalado hoy, pero diseño modular trasladable a servicios con escalado automático. \\
+5 & ETL o ELT; \textit{data wrangling} & Híbrido: carga sin modificar y transformación antes de publicar; seis etapas de \textit{wrangling}. \\
+6 & Lotes o flujo; frecuencia; retención; volumen por iteración; datos por visualización & Lotes; mensual y anual; originales permanentes; recarga total; datos agregados por distrito y barrio. \\
+\bottomrule
+\end{tabular}
+\label{tab:resumen}
+\end{center}
+\end{table*}
+
+\section{Arquitectura Tecnológica Propuesta}
+
+\begin{itemize}
+    \item Python
+    \item Pandas
+    \item NumPy
+    \item Scikit-learn
+    \item XGBoost
+    \item Power BI
+    \item Jupyter Notebook
+    \item SQL
+    \item Google Maps API
+    \item Git / GitHub
+\end{itemize}
+
+Los servicios de AWS mencionados en la sección anterior (Amazon S3,
+AWS Glue y Amazon Kinesis) se consideran una equivalencia conceptual
+para una eventual migración a la nube; el proyecto no los emplea hoy.
+
+\section{Resultados Preliminares}
+
+\subsection{Construcción del \textit{pipeline}}
+
+La construcción del \textit{pipeline} ha producido los siguientes
+resultados verificables:
+\begin{itemize}
+    \item Un panel mensual por distrito (ciudad y 21 distritos) desde
+    enero de 2015, y un panel mensual por barrio (131 barrios) desde enero
+    de 2023, ambos con el estado de cada valor.
+    \item La detección de problemas de veracidad en las series anuales,
+    entre ellos años incompletos y años cuyos valores aparecen copiados,
+    que se excluyen de los análisis.
+    \item Un esquema de evaluación con validación temporal, con cinco
+    orígenes de predicción separados tres meses entre sí y un horizonte de
+    doce meses.
+    \item Un pronóstico por barrio a doce meses con bandas de incertidumbre
+    del 80\,\% y dos escenarios (continuidad y desaceleración), al que se
+    añade como escenario adicional el pronóstico del modelo de aprendizaje
+    automático, aplicado por distrito.
+\end{itemize}
+
+\subsection{Desempeño de los modelos}
+
+La Tabla~\ref{tab:mape} muestra el error porcentual absoluto medio (MAPE)
+por horizonte en el origen principal (junio de 2025), el último con doce
+meses de realidad disponibles. \textbf{Los modelos de aprendizaje
+automático no superaron a las reglas simples.} A doce meses, XGBoost
+tiene un error de 6{,}4\,\% frente a 4{,}7\,\% de la deriva amortiguada.
+Al promediar los cinco orígenes la conclusión se mantiene: 9{,}3\,\% de
+XGBoost y 10{,}0\,\% de Ridge frente a 7{,}0\,\% de la deriva de doce
+meses. Ridge sí resulta competitivo a horizontes cortos (de uno a seis
+meses), pero se deteriora a medida que el horizonte se alarga. Por esta
+razón el pronóstico central por barrio se apoya en reglas, y el modelo
+queda como un escenario que el usuario puede comparar en el mapa.
+
+\begin{table}[htbp]
+\caption{MAPE (\%) por horizonte en el origen principal (junio de 2025)}
+\begin{center}
+\begin{tabular}{lrrrrrr}
+\toprule
+\textbf{Modelo} & \textbf{1} & \textbf{3} & \textbf{6} & \textbf{9} & \textbf{12} & \textbf{Media} \\
+\midrule
+Deriva amortiguada & 0{,}82 & 2{,}09 & 2{,}73 & 3{,}43 & 4{,}73 & 2{,}88 \\
+Ridge & 0{,}66 & 1{,}96 & 2{,}44 & 3{,}53 & 5{,}60 & 2{,}95 \\
+XGBoost & 1{,}02 & 2{,}32 & 3{,}57 & 5{,}13 & 6{,}35 & 3{,}83 \\
+Deriva 12 meses & 0{,}83 & 2{,}85 & 4{,}06 & 5{,}93 & 8{,}68 & 4{,}54 \\
+Sin cambio & 1{,}37 & 2{,}67 & 6{,}09 & 8{,}81 & 10{,}76 & 6{,}36 \\
+\bottomrule
+\end{tabular}
+\label{tab:mape}
+\end{center}
+\end{table}
+
+\subsection{Limitaciones}
+
+\textbf{Historia corta y datos ausentes en los barrios.} Las series por
+barrio comienzan en enero de 2023, es decir, cubren poco más de tres años
+y no un ciclo completo del mercado. Por eso a ese nivel solo se usan reglas
+simples y no modelos de aprendizaje automático. Además, no todos los barrios
+tienen datos de venta fiables: 115 de los 131 cuentan con pronóstico y el
+resto queda sin estimar. Los valores nulos se interpolan solo en huecos
+cortos, y el empalme entre series de distinto nivel de detalle en 2023
+introduce diferencias que se controlaron pero no se eliminan por completo.
+
+\textbf{Elección de la regla.} La regla del pronóstico por barrio se elige
+con los mismos datos con los que se evalúa, de modo que el error real
+futuro puede ser algo mayor que el informado.
+
+\textbf{Factores no considerados.} El modelo se alimenta únicamente de
+series de precios y de alquiler. No incorpora otras variables que afectan
+al mercado, como los efectos de la pandemia (que solo se marcan con una
+variable indicadora), los cambios de gobierno nacional y de alcaldía, los
+tipos de interés o la regulación del alquiler.
+
+\section{Conclusiones}
+
+La guía del curso permitió convertir un conjunto de scripts en un
+\textit{pipeline} documentado, en el que cada decisión (tipo de ingesta,
+organización por zonas, estrategia ETL/ELT, frecuencia, retención y
+volumen por iteración) responde a una pregunta explícita y a una necesidad
+del proyecto. El análisis de las cinco V mostró que el reto principal no
+es el volumen sino la veracidad de los datos, lo que justifica el énfasis
+en el \textit{data wrangling} y en los controles de calidad. En la
+evaluación, los modelos de aprendizaje automático no superaron a las reglas
+simples a doce meses, un resultado legítimo que orienta el diseño: con una
+historia corta y pocas variables, la inercia reciente del precio es difícil
+de mejorar. El diseño modular deja abierta la migración a servicios de nube con escalado
+automático si en fases posteriores crecen el volumen o la frecuencia de
+los datos.
+
+\begin{thebibliography}{00}
+
+\bibitem{findeisen2022}
+F. Findeisen, ``The Housing Crisis in Superstar Cities: Labour Markets,
+Price Inflation, and Financialization,'' \emph{European Journal of
+Sociology}, vol. 63, no. 3, pp. 363--392, 2022.
+
+\bibitem{wetzstein2017}
+S. Wetzstein, ``The global urban housing affordability crisis,''
+\emph{Urban Studies}, vol. 54, no. 14, 2017.
+
+\bibitem{garcialopez2020}
+M. À. Garcia-López, J. Jofre-Monseny, R. Martínez-Mazza, and M. Segú, ``Do
+short-term rental platforms affect housing markets? Evidence from Airbnb
+in Barcelona,'' \emph{Journal of Urban Economics}, vol. 119, p. 103278,
+2020.
+
+\bibitem{cro2024}
+S. Cró and A. M. Martins, ``Tourism activity affects house price
+dynamics? Evidence for countries dependent on tourism,'' \emph{Current
+Issues in Tourism}, vol. 27, no. 9, pp. 1362--1380, 2024.
+
+\bibitem{martinez2024}
+M. A. Martínez and J. Gil, ``Grassroots struggles challenging housing
+financialization in Spain,'' \emph{Housing Studies}, vol. 39, no. 6, pp.
+1516--1536, 2024.
+
+\bibitem{perezrave2019}
+J. I. Pérez-Rave, J. C. Correa-Morales, and F. González-Echavarría, ``A
+machine learning approach to big data regression analysis of real estate
+prices for inferential and predictive purposes,'' \emph{Journal of
+Property Research}, vol. 36, no. 1, pp. 59--96, 2019.
+
+\bibitem{singh2020}
+A. Singh, A. Sharma, and G. Dubey, ``Big data analytics predicting real
+estate prices,'' \emph{International Journal of System Assurance
+Engineering and Management}, vol. 11, suppl. 2, pp. 208--219, 2020.
+
+\bibitem{ho2021}
+W. K. Ho, B.-S. Tang, and S. W. Wong, ``Predicting property prices with
+machine learning algorithms,'' \emph{Journal of Property Research}, vol.
+38, no. 1, pp. 48--70, 2021.
+
+\bibitem{kang2020}
+Y. Kang, F. Zhang, W. Peng, S. Gao, J. Rao, F. Duarte, and C. Ratti,
+``Understanding house price appreciation using multi-source big geo-data
+and machine learning,'' \emph{Land Use Policy}, vol. 111, p. 104919, 2020.
+
+\bibitem{adebowale2022}
+K. R. Adebowale, A. O. Akinwale, and O. A. Ogundokun, ``Comparative
+analysis of supervised learning algorithms for real estate price
+prediction,'' \emph{Journal of Big Data}, vol. 9, no. 1, pp. 1--15, 2022.
+
+\bibitem{awsde}
+Amazon Web Services, ``AWS Data Engineering,'' curso en línea, módulos 1
+a 6.
+
+\end{thebibliography}
+
+\end{document}
