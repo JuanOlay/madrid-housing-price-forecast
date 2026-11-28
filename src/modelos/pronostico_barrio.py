@@ -1,32 +1,3 @@
-"""
-Pronostico del precio de venta por BARRIO a 12 meses, con bandas de incertidumbre.
-
-Ubicacion: src/modelos/pronostico_barrio.py
-Uso (desde cualquier carpeta), despues de construir_panel.py:
-    python src/modelos/pronostico_barrio.py
-
-Entradas:
-    data/clean/panel_barrio_mensual.csv
-    data/clean/panel_distrito_mensual.csv
-Salidas:
-    reports/tablas/pronostico_barrio_evaluacion.csv   errores por origen, regla y horizonte
-    reports/tablas/pronostico_barrio_bandas.csv       bandas empiricas por horizonte
-    data/clean/pronostico_barrio_12m.csv              pronostico final (para Power BI)
-
-Metodo:
-  Cada regla define un ritmo de crecimiento anual g que se aplica al precio actual del barrio:
-      precio(h) = precio_actual * exp(g * h / 12)
-  La evaluacion simula varios origenes (el modelo solo ve datos hasta ese mes) y compara
-  con lo que realmente ocurrio. La regla final minimiza el "peor arrepentimiento": la
-  distancia al mejor metodo vista desde el origen principal Y desde el promedio de origenes.
-  Asi no se premia a la regla que solo funciono bien en una fase del ciclo.
-  Las bandas salen de los cocientes real/pronostico observados con esa regla.
-  El archivo final incluye dos escenarios: continuidad (ritmo actual del distrito) y
-  desaceleracion (la mitad de ese ritmo).
-
-  Aviso: la regla se elige con los mismos datos con los que se evalua, asi que el error
-  real futuro puede ser algo mayor que el informado.
-"""
 from pathlib import Path
 
 import numpy as np
@@ -147,6 +118,25 @@ def main():
     bandas.to_csv(TABLAS / "pronostico_barrio_bandas.csv", encoding="utf-8")
     print(f"\nBandas del {int((Q_ALTO - Q_BAJO) * 100)}% (cociente real/pronostico) por horizonte:")
     print(bandas.loc[HORIZONTES_TABLA].round(3).to_string())
+
+    # Error historico por barrio de cada escenario que muestra el mapa.
+    # Los escenarios del mapa son reglas evaluadas arriba: continuidad = distrito_deriva_12m y
+    # desaceleracion = distrito_amortiguada. mape_12m usa solo h = 12; mape_medio promedia h = 1..12.
+    escenarios = {"central": mejor, "desaceleracion": "distrito_amortiguada",
+                  "continuidad": "distrito_deriva_12m"}
+    filas_err = []
+    for esc, regla in escenarios.items():
+        r_ = res[res["modelo"] == regla]
+        e = pd.concat([r_.groupby("id_serie")["ape"].mean().rename("mape_medio"),
+                       r_[r_["h"] == HORIZONTE].groupby("id_serie")["ape"].mean().rename("mape_12m")],
+                      axis=1).reset_index()
+        e.insert(1, "escenario", esc)
+        filas_err.append(e)
+    err = pd.concat(filas_err, ignore_index=True)
+    err.to_csv(CLEAN / "pronostico_barrio_error.csv", index=False, encoding="utf-8")
+    c = err[err["escenario"] == "central"]
+    print(f"\nError por barrio de la regla central ({mejor}): mediana a 12 meses "
+          f"{c['mape_12m'].median() * 100:.1f}% | media 1-12 meses {c['mape_medio'].median() * 100:.1f}%")
 
     # Pronostico final desde el ultimo mes con datos
     rb, rd = ritmos(Pb, Pd, dist_de, ultimo)

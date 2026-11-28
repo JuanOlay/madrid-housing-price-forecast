@@ -15,6 +15,7 @@
 html,body{height:100%;margin:0}
 body{font:14px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--fg)}
 #map{position:fixed;inset:0;background:#e8eef3}
+.leaflet-tile-pane{filter:saturate(.35) brightness(1.06)}  /* apaga el mapa base para que resalten los colores de los datos */
 .panel{position:fixed;z-index:1000;background:var(--bg);border-radius:12px;box-shadow:var(--sombra);padding:14px 16px}
 .muted{color:var(--muted)}
 h1{font-size:16px;margin:0 0 2px}
@@ -62,7 +63,7 @@ input[type=range]:focus-visible{outline:2px solid #9cc2ee;outline-offset:3px;bor
 .leyenda-t i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
 
 /* panel de detalle */
-#detalle{top:12px;right:12px;width:350px;max-height:calc(100vh - 150px);overflow:auto;display:none}
+#detalle{top:12px;right:12px;width:440px;max-height:calc(100vh - 150px);overflow:auto;display:none}
 #detalle.on{display:block}
 #cerrar{position:absolute;top:8px;right:10px;border:0;background:transparent;font-size:22px;line-height:1;cursor:pointer;color:var(--muted)}
 .kpi{margin:10px 0 2px}
@@ -70,6 +71,9 @@ input[type=range]:focus-visible{outline:2px solid #9cc2ee;outline-offset:3px;bor
 table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
 td{padding:4px 0;border-top:1px solid var(--line)}
 td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+table.t3 td:nth-child(2){text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+table.t3 td:nth-child(3){width:78px;padding-left:8px;white-space:nowrap}
+table.t3 tr.enc td{font-size:11.5px;color:var(--muted);font-weight:600;border-top:0}
 .aviso{background:#fff6e5;border:1px solid #f3d9a4;border-radius:8px;padding:8px 10px;font-size:12.5px;margin-top:10px}
 svg text{font:10.5px system-ui,sans-serif;fill:#5f6b7a}
 
@@ -91,14 +95,6 @@ svg text{font:10.5px system-ui,sans-serif;fill:#5f6b7a}
 <section class="panel" id="controles" aria-label="Controles del mapa">
   <h1>Precios de vivienda en Madrid</h1>
   <div class="sub">Pronóstico a 12 meses por barrio · desliza el tiempo abajo</div>
-
-  <div class="grupo">
-    <label class="t">Mostrar en el mapa</label>
-    <div class="seg" role="radiogroup" aria-label="Medida">
-      <label><input type="radio" name="modo" value="precio" checked><span>Precio €/m²</span></label>
-      <label><input type="radio" name="modo" value="yoy"><span>Variación anual</span></label>
-    </div>
-  </div>
 
   <div class="grupo">
     <label class="t" for="selEsc">Escenario de pronóstico</label>
@@ -225,8 +221,8 @@ function color(modo,v){
 
 /* ---------- mapa ---------- */
 const map=L.map('map',{minZoom:10,maxZoom:18,zoomControl:true}).setView([40.4168,-3.7038],11);
-L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',{
-  attribution:'© OpenStreetMap · © CARTO · Límites: Ayuntamiento de Madrid',subdomains:'abcd',maxZoom:19
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
+  attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · Límites: Ayuntamiento de Madrid',maxZoom:19
 }).addTo(map);
 
 const capas={};
@@ -249,10 +245,6 @@ function tooltip(cod){
   h+='<br>'+etiqueta(i)+(esPron(i)?' · pronóstico':' · dato real');
   if(v==null) return h+'<br><span class="muted">'+(b.fiable?'sin dato este mes':'sin dato fiable, sin pronóstico')+'</span>';
   h+='<br><b>'+eur(v)+'</b>'+(y!=null?' · '+pct(y)+' anual':'');
-  if(esPron(i)&&state.esc==='central'&&b.bajo){
-    const k=i-NR;
-    h+='<br><span class="muted">banda 80 %: '+nf.format(b.bajo[k])+' – '+nf.format(b.alto[k])+'</span>';
-  }
   return h;
 }
 const capa=L.geoJSON(GEO,{
@@ -270,7 +262,7 @@ map.fitBounds(capa.getBounds(),{padding:[20,20]});
 /* ---------- gráfico del detalle ---------- */
 function grafico(b){
   const W=318,H=172,P={l:46,r:10,t:10,b:22};
-  const series=[b.real,b.pred,b.bajo,b.alto,b.cont,b.desac,b.ml], vals=[];
+  const series=[b.real,b.pred,b.cont,b.desac,b.ml], vals=[];
   series.forEach(s=>{if(s) s.forEach(v=>{if(v!=null) vals.push(v);});});
   if(!vals.length) return '<div class="muted">Sin datos para graficar.</div>';
   let lo=Math.min.apply(null,vals), hi=Math.max.apply(null,vals);
@@ -292,14 +284,6 @@ function grafico(b){
       s+='<text x="'+X(i).toFixed(1)+'" y="'+(H-6)+'" text-anchor="middle">'+m.slice(0,4)+'</text>';
     }
   });
-  if(b.bajo&&b.alto){
-    let pts=[];
-    if(ancla!=null) pts.push([NR-1,ancla]);
-    b.bajo.forEach((v,k)=>pts.push([NR+k,v]));
-    for(let k=b.alto.length-1;k>=0;k--) pts.push([NR+k,b.alto[k]]);
-    if(ancla!=null) pts.push([NR-1,ancla]);
-    s+='<path d="M'+pts.map(p=>X(p[0]).toFixed(1)+' '+Y(p[1]).toFixed(1)).join('L')+'Z" fill="#e8801b" opacity=".22"/>';
-  }
   if(b.desac) s+='<path d="'+trazo(desdeAncla(b.desac),NR-1)+'" fill="none" stroke="#e8801b" stroke-width="1.2" stroke-dasharray="3 3" opacity=".8"/>';
   if(b.cont)  s+='<path d="'+trazo(desdeAncla(b.cont),NR-1)+'" fill="none" stroke="#e8801b" stroke-width="1.2" stroke-dasharray="3 3" opacity=".8"/>';
   if(b.ml)    s+='<path d="'+trazo(desdeAncla(b.ml),NR-1)+'" fill="none" stroke="#7b3fa0" stroke-width="1.8" stroke-dasharray="6 3"/>';
@@ -325,14 +309,21 @@ function detalle(){
   if(b.fiable&&b.pred){
     const k=11, u=b.real[NR-1];
     const fin=(a)=>a?a[k]:null, ult=etiqueta(NR-1), lf=etiqueta(NR+k);
-    h+='<table>';
-    h+='<tr><td>Último dato real ('+ult+')</td><td>'+eur(u)+'</td></tr>';
-    h+='<tr><td>Central en '+lf+'</td><td>'+eur(fin(b.pred))+(u?' ('+pct(fin(b.pred)/u-1)+')':'')+'</td></tr>';
-    h+='<tr><td>Banda del 80 %</td><td>'+nf.format(fin(b.bajo))+' – '+nf.format(fin(b.alto))+'</td></tr>';
-    h+='<tr><td>Desaceleración</td><td>'+eur(fin(b.desac))+(u?' ('+pct(fin(b.desac)/u-1)+')':'')+'</td></tr>';
-    h+='<tr><td>Continuidad</td><td>'+eur(fin(b.cont))+(u?' ('+pct(fin(b.cont)/u-1)+')':'')+'</td></tr>';
-    if(b.ml) h+='<tr><td>Modelo ML ('+html(DATA.meta.ml_modelo||'')+')</td><td>'+eur(fin(b.ml))+(u?' ('+pct(fin(b.ml)/u-1)+')':'')+'</td></tr>';
+    /* error medio (MAPE, %) de cada método en este barrio, promediando los horizontes 1-12 y todos los orígenes */
+    const conErr=!!b.err;
+    const fe=c=>{const e=b.err&&b.err[c]; const v=e?e[0]:null;
+      return v==null?'—':v.toLocaleString('es-ES',{minimumFractionDigits:1,maximumFractionDigits:1})+' %';};
+    const fila=(txt,val,c)=>'<tr><td>'+txt+'</td><td>'+val+'</td>'+(conErr?'<td>'+(c?fe(c):'')+'</td>':'')+'</tr>';
+    const v=(a)=>eur(fin(a))+(u?' ('+pct(fin(a)/u-1)+')':'');
+    h+='<table class="t3">';
+    if(conErr) h+='<tr class="enc"><td></td><td>Precio y variación</td><td>Error medio</td></tr>';
+    h+=fila('Real, '+ult,eur(u));
+    h+=fila('Central en '+lf,v(b.pred),'central');
+    h+=fila('Desaceleración',v(b.desac),'desaceleracion');
+    h+=fila('Continuidad',v(b.cont),'continuidad');
+    if(b.ml) h+=fila('Modelo ML ('+html(DATA.meta.ml_modelo||'')+')',v(b.ml),'ml');
     h+='</table>';
+    if(conErr) h+='<div class="sub" style="margin-top:6px">Error medio: promedio de lo que se equivocó cada método en este barrio en evaluaciones pasadas (menor es mejor). El del modelo ML es el de su distrito.</div>';
   }else{
     h+='<div class="aviso">Sin pronóstico: este barrio tiene menos del 80 % de los meses con precio de venta fiable, así que no se estima.</div>';
   }
@@ -409,7 +400,6 @@ $('btnPlay').addEventListener('click',()=>{
 });
 
 /* controles */
-document.querySelectorAll('input[name=modo]').forEach(r=>r.addEventListener('change',e=>{ state.modo=e.target.value; leyenda(); repintar(); }));
 $('selEsc').addEventListener('change',e=>{ state.esc=e.target.value; repintar(); });
 $('cerrar').addEventListener('click',()=>{ const p=state.sel; state.sel=null; if(p!=null&&capas[p]) capas[p].setStyle(estilo(capas[p].feature)); $('selBarrio').value=''; detalle(); });
 

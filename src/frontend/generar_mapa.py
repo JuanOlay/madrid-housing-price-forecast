@@ -1,28 +1,3 @@
-"""
-Genera el mapa interactivo (un unico archivo HTML) con el historial y el pronostico por barrio.
-
-Ubicacion: src/frontend/generar_mapa.py   (junto a plantilla_mapa.html)
-Uso (desde cualquier carpeta), despues de pronostico_barrio.py:
-    python src/frontend/generar_mapa.py
-Despues abre reports/mapa_pronostico.html con doble clic (necesita internet para el
-mapa base y la libreria Leaflet).
-
-Entradas:
-    data/reference/barrios_madrid.geojson     limites de los 131 barrios (campo 'cod')
-    data/clean/panel_barrio_mensual.csv       historial mensual por barrio
-    data/clean/pronostico_barrio_12m.csv      pronostico a 12 meses
-    data/clean/pronostico_distrito_ml_12m.csv (opcional) pronostico del modelo ML por distrito,
-                                              generado por src/modelos/pronostico_ml_distrito.py
-    src/frontend/plantilla_mapa.html          plantilla de la pagina
-Salida:
-    reports/mapa_pronostico.html
-
-El cruce entre datos y poligonos usa el codigo oficial del barrio: id_serie 'B011' -> 11.
-
-Escenario "Modelo ML": si existe el CSV del modelo, a cada barrio se le aplica el factor de
-cambio que el modelo predice para su distrito (ml[h] = ultimo precio real * factor[h]).
-Si el CSV no existe, el mapa se genera igual, sin ese escenario.
-"""
 import json
 import unicodedata
 from pathlib import Path
@@ -34,6 +9,8 @@ GEO = RAIZ / "data" / "reference" / "barrios_madrid.geojson"
 FORE = RAIZ / "data" / "clean" / "pronostico_barrio_12m.csv"
 PANEL = RAIZ / "data" / "clean" / "panel_barrio_mensual.csv"
 ML = RAIZ / "data" / "clean" / "pronostico_distrito_ml_12m.csv"
+ERR = RAIZ / "data" / "clean" / "pronostico_barrio_error.csv"            # lo escribe pronostico_barrio.py
+ML_EVAL = RAIZ / "reports" / "tablas" / "modelos_predicciones.csv"      # lo escribe model.py
 PLANTILLA = Path(__file__).with_name("plantilla_mapa.html")
 SALIDA = RAIZ / "reports" / "mapa_pronostico.html"
 
@@ -97,6 +74,35 @@ def cargar_factores_ml(h_max):
     return out
 
 
+def pct1(x):
+    """Fraccion -> porcentaje con un decimal (None si falta)."""
+    return None if pd.isna(x) else round(float(x) * 100, 1)
+
+
+def cargar_errores_barrio():
+    """{(id_serie, escenario): (mape_medio, mape_12m)} de las reglas por barrio, o None."""
+    if not ERR.exists():
+        print(f"AVISO: no existe {ERR.name}; el detalle saldra sin errores por barrio. "
+              "Vuelve a ejecutar src/modelos/pronostico_barrio.py")
+        return None
+    e = pd.read_csv(ERR)
+    return {(r.id_serie, r.escenario): (r.mape_medio, r.mape_12m) for r in e.itertuples()}
+
+
+def cargar_error_ml():
+    """{id_serie de distrito: (mape_medio, mape_12m)} del modelo ML elegido, o None."""
+    if not ML_EVAL.exists():
+        return None
+    m = pd.read_csv(ML_EVAL)
+    m = m[m["modelo"] == MODELO_ML].copy()
+    if m.empty:
+        return None
+    m["ape"] = (m["pred"] - m["real"]).abs() / m["real"]
+    medio = m.groupby("id_serie")["ape"].mean()
+    a12 = m[m["h"] == 12].groupby("id_serie")["ape"].mean()
+    return {sid: (medio[sid], a12.get(sid, float("nan"))) for sid in medio.index}
+
+
 def main():
     for p in (GEO, FORE, PANEL, PLANTILLA):
         if not p.exists():
@@ -120,6 +126,8 @@ def main():
             f"pronostico_barrio.py para que ambos archivos esten alineados.")
     h_max = len(pron)
     factores = cargar_factores_ml(h_max)
+    errores = cargar_errores_barrio()
+    error_ml = cargar_error_ml() if factores else None
 
     P = panel.pivot(index="fecha", columns="id_serie", values="precio_venta_m2").reindex(reales)
     meta = panel.drop_duplicates("id_serie").set_index("id_serie")
@@ -146,18 +154,37 @@ def main():
             ancla = P[sid].iloc[-1]
             if fct is not None and pd.notna(ancla):
                 barrios[str(cod)]["ml"] = [entero(ancla * x) for x in fct]
+        # Error historico (MAPE, %) de cada escenario en este barrio: [medio 1-12 m, a 12 m]
+        if errores and tiene:
+            err = {}
+            for esc in ("central", "desaceleracion", "continuidad"):
+                v = errores.get((sid, esc))
+                if v:
+                    err[esc] = [pct1(v[0]), pct1(v[1])]
+            if error_ml and "ml" in barrios[str(cod)]:
+                v = error_ml.get("D" + str(meta.loc[sid, "id_distrito"]))
+                if v:
+                    err["ml"] = [pct1(v[0]), pct1(v[1])]
+            if err:
+                barrios[str(cod)]["err"] = err
 
     metodo = str(fore["metodo"].iloc[0]) if "metodo" in fore.columns else "desconocido"
     desc = DESCRIPCION_METODO.get(metodo, metodo)
     acerca = (
         "Los precios son precios de oferta de venta (€/m²) del Banco de Datos del Ayuntamiento de "
         f"Madrid (tablas 4.3.15), hasta {etiqueta_mes(ultimo_real)}. El pronóstico central aplica al "
-        f"precio actual de cada barrio {desc}. La banda del 80 % sale de los errores que tuvo esa regla "
-        "en evaluaciones pasadas. El escenario «desaceleración» usa la mitad del ritmo de su distrito y "
+        f"precio actual de cada barrio {desc}. "
+        "El escenario «desaceleración» usa la mitad del ritmo de su distrito y "
         "«continuidad» el ritmo completo de los últimos 12 meses. Los barrios en gris no tienen datos de "
         "venta suficientes. Es un ejercicio académico, no asesoramiento financiero."
     )
 
+    if errores:
+        acerca += (" La columna «Error medio» del detalle muestra el error porcentual medio (MAPE) que tuvo "
+                   "cada método al pronosticar ese barrio en evaluaciones pasadas, promediando todos los "
+                   "horizontes de 1 a 12 meses y todos los orígenes de evaluación. Menor es mejor. Como los "
+                   "barrios solo tienen datos desde 2023, son pocas observaciones por barrio, así que es una "
+                   "guía y no una garantía.")
     meta_mapa = {"metodo": metodo, "acerca": acerca}
     if factores:
         nom = NOMBRE_ML[MODELO_ML]
@@ -188,6 +215,8 @@ def main():
     con_pron = sum(1 for b in barrios.values() if b["pred"])
     print(f"Meses reales: {reales[0]:%Y-%m} a {ultimo_real:%Y-%m} | pronostico: {pron[0]:%Y-%m} a {pron[-1]:%Y-%m}")
     con_ml = sum(1 for b in barrios.values() if b.get("ml"))
+    con_err = sum(1 for b in barrios.values() if b.get("err"))
+    print(f"Barrios con error historico: {con_err}")
     print(f"Barrios en los datos: {len(barrios)} | con pronostico: {con_pron} | "
           f"con pronostico ML: {con_ml} | poligonos: {len(cods_geo)}")
     sin_poligono = sorted(cods_datos - cods_geo)

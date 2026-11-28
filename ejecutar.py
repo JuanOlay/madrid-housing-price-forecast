@@ -1,16 +1,11 @@
 """
 Lanzador del proyecto: instala las librerias que falten y ejecuta el pipeline.
 
-Ubicacion: raiz del proyecto (junto a requirements.txt)
-Uso (no necesita que pip este en el PATH, solo Python):
+Ubicacion: raiz del proyecto 
+Uso :
     python ejecutar.py                 # instala lo que falte y corre todo el pipeline
     python ejecutar.py --mapa          # instala lo que falte y solo regenera el mapa
     python ejecutar.py --solo-instalar # solo instala las librerias
-En Windows tambien sirve:  py ejecutar.py
-
-Las librerias se instalan con "<este Python> -m pip install ...", que funciona aunque el
-comando "pip" no este en el PATH. Si pip no existe, se intenta activarlo con ensurepip.
-Se instalan en el Python que ejecuta este archivo (si usas un entorno virtual, en ese).
 """
 import importlib.util
 import subprocess
